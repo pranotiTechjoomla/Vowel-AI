@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset addfieldpath="/components/com_multiagency/models/fields">
+		<field name="id"
+			type="hidden"/>
+
+		<field name="ordering" type='hidden'/>
+
+		<field name="name" type="text" required="true" label="COM_MULTIAGENCY_FORM_LBL_MULTIAGENCY_FIRSTNAME" description="COM_MULTIAGENCY_FORM_DESC_MULTIAGENCY_FIRSTNAME" hint="COM_MULTIAGENCY_FORM_LBL_MULTIAGENCY_FIRSTNAME" />
+		<field name="email" type="text" required="true" label="COM_MULTIAGENCY_FORM_LBL_MULTIAGENCY_EMAIL" description="COM_MULTIAGENCY_FORM_DESC_MULTIAGENCY_EMAIL" hint="COM_MULTIAGENCY_FORM_LBL_MULTIAGENCY_EMAIL" />
+		<field name="multiagency_id"
+			required="true"
+			type="sql"
+			query="select id, title from #__tjmultiagency_multiagency"
+			key_field="id"
+			value_field="title"
+			label="COM_MULTIAGENCY_FORM_LBL_LICENCE_MULTIAGENCY_ID"
+			description="COM_MULTIAGENCY_FORM_DESC_LICENCE_MULTIAGENCY_ID">
+			<option value="">COM_MULTIAGENCY_SELECT</option>
+		</field>
+		<field
+		name="agency_role"
+		type="sql"
+		query="SELECT '' AS `id`, '- Select Role -' AS `name` UNION SELECT `id`, `name` FROM `#__tjsu_roles`  WHERE `client` = 'com_multiagency'"
+		key_field="id"
+		value_field="name"
+		default="0"
+		required="true"
+		label="COM_MULTIAGENCY_AGENCY_ROLE"
+		description="COM_MULTIAGENCY_AGENCY_ROLE_DESC" />
+	</fieldset>
+</form>

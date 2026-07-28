@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="5.0" type="plugin" group="system" method="upgrade">
+    <name>PLG_SYSTEM_APISESSION</name>
+    <author>Joomla! Project</author>
+    <creationDate>2024-01-01</creationDate>
+    <copyright>Copyright (C) 2024 Open Source Matters, Inc. All rights reserved.</copyright>
+    <license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+    <authorEmail>admin@joomla.org</authorEmail>
+    <authorUrl>www.joomla.org</authorUrl>
+    <version>1.0.0</version>
+    <description>PLG_SYSTEM_APISESSION_XML_DESCRIPTION</description>
+    <files>
+        <filename plugin="apisession">apisession.php</filename>
+    </files>
+    <languages>
+        <language tag="en-GB">language/en-GB/plg_system_apisession.ini</language>
+    </languages>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field
+                    name="disable_for_api"
+                    type="radio"
+                    label="PLG_SYSTEM_APISESSION_DISABLE_FOR_API_LABEL"
+                    description="PLG_SYSTEM_APISESSION_DISABLE_FOR_API_DESC"
+                    class="btn-group btn-group-yesno"
+                    default="1">
+                    <option value="1">JYES</option>
+                    <option value="0">JNO</option>
+                </field>
+            </fieldset>
+        </fields>
+    </config>
+</extension>

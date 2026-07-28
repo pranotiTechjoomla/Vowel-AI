@@ -1,0 +1,14 @@
+.view-certificates{
+    #sbox-window{
+      transform: translate(-50%, -50%);
+      top: 50% !important;
+      left: 50% !important;    
+      @media only screen and (min-width: 991px) {
+        width:75% !important;
+        height: 571px !important;
+      }
+      @media only screen and(max-width:600px){
+        width:90% !important;
+      }
+    }
+}

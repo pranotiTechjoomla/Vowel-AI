@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fieldset name="social_messenger">
+        <field name="social_messenger_enabled"
+               type="radio"
+               label="COM_JFBCONNECT_SOCIAL_MESSENGER_ENABLED_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_MESSENGER_ENABLED_DESC"
+               default="0"
+               class="btn-group"
+               filter="boolean"
+               >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="social_messenger_page_id"
+               type="text"
+               label="COM_JFBCONNECT_SOCIAL_MESSENGER_PAGEID_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_MESSENGER_PAGEID_DESC"
+               default=""
+               length="20"
+               filter="string"
+               />
+        <field name="social_messenger_theme_color"
+               type="text"
+               label="COM_JFBCONNECT_SOCIAL_MESSENGER_THEME_COLOR_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_MESSENGER_THEME_COLOR_DESC"
+               default=""
+               length="20"
+               filter="string"
+               />
+        <field name="social_messenger_logged_in_greeting"
+               type="text"
+               label="COM_JFBCONNECT_SOCIAL_MESSENGER_LOGGEDIN_GREETING_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_MESSENGER_LOGGEDIN_GREETING_DESC"
+               default=""
+               length="20"
+               filter="string"
+               />
+        <field name="social_messenger_logged_out_greeting"
+               type="text"
+               label="COM_JFBCONNECT_SOCIAL_MESSENGER_LOGGEDOUT_GREETING_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_MESSENGER_LOGGEDOUT_GREETING_DESC"
+               default=""
+               length="20"
+               filter="string"
+               />
+        <field name="social_messenger_greeting_dialog_display"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_MESSENGER_GREETING_DIALOGDISPLAY_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_MESSENGER_GREETING_DIALOGDISPLAY_DESC"
+               default="show"
+               filter="string"
+               >
+            <option value="show">COM_JFBCONNECT_SOCIAL_MESSENGER_GREETING_DIALOGDISPLAY_OPTION_SHOW</option>
+            <option value="hide">COM_JFBCONNECT_SOCIAL_MESSENGER_GREETING_DIALOGDISPLAY_OPTION_HIDE</option>
+            <option value="fade">COM_JFBCONNECT_SOCIAL_MESSENGER_GREETING_DIALOGDISPLAY_OPTION_FADE</option>
+        </field>
+        <field name="social_messenger_greeting_dialog_delay"
+               type="text"
+               label="COM_JFBCONNECT_SOCIAL_MESSENGER_GREETING_DIALOGDELAY_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_MESSENGER_GREETING_DIALOGDELAY_DESC"
+               default="0"
+               filter="integer"
+               />
+
+
+
+    </fieldset>
+</form>

@@ -1,0 +1,10 @@
+{
+    "config": {
+        "platform": {
+            "php": "7.4.33"
+        }
+    },
+    "require": {
+        "aws/aws-sdk-php": "3.185"
+    }
+}

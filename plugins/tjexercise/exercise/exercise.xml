@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="3.0" type="plugin" group="tjexercise" method="upgrade">
+	<name>PLG_TJEXERCISE_EXERCISE</name>
+	<author>Techjoomla</author>
+	<creationDate>20th May 2024</creationDate>
+	<copyright>Copyright (C) 2014 - 2024 Techjoomla. All rights reserved.</copyright>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<authorEmail>extensions@techjoomla.com</authorEmail>
+	<authorUrl>https://techjoomla.com</authorUrl>
+	<version>5.0.0</version>
+	<description>PLG_TJEXERCISE_EXERCISE_DESCRIPTION</description>
+
+	<files>
+		<file plugin="exercise">exercise.php</file>
+		<file>index.html</file>
+		<folder>tmpl</folder>
+		<folder>assets</folder>
+	</files>
+	<languages folder="language">
+			<language tag="en-GB">en-GB/en-GB.plg_tjexercise_exercise.ini</language>
+			<language tag="en-GB">en-GB/en-GB.plg_tjexercise_exercise.sys.ini</language>
+	</languages>
+
+	<config name="params">
+		<fields name="params">
+		<fieldset name="basic" label="PLG_EXERCISE_FORM_PARAMETER" >
+			<field name="show_resume" type="hidden" default="0" label="PLG_TJEXERCISE_EXERCISE_SHOW_RESUME_LABEL" description="PLG_TJEXERCISE_EXERCISE_SHOW_RESUME_DESC" class="btn-group">
+				<option value="1">JYES</option>
+				<option value="0">JNO</option>
+			</field>
+			<field name="assessment" type="hidden" default="1" label="PLG_TJEXERCISE_EXERCISE_FORM_ASSESMENT_LABEL" description="PLG_TJEXERCISE_EXERCISE_FORM_ASSESMENT_LABEL_DESC" class="btn-group" />
+		</fieldset>
+		</fields>
+	</config>
+</extension>

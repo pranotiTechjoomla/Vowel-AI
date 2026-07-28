@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="library" method="upgrade">
+    <name>SourceCoast Extensions Library</name>
+    <libraryname>sourcecoast</libraryname>
+    <version>9.1.55</version>
+    <creationDate>2023/11/27</creationDate>
+    <author>SourceCoast | www.sourcecoast.com</author>
+    <authorEmail>support@sourcecoast.com</authorEmail>
+    <authorUrl>http://www.sourcecoast.com</authorUrl>
+    <copyright>Copyright (C) 2012-2023 SourceCoast. All rights reserved.</copyright>
+    <license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+    <description>This library provides common functionality to the SourceCoast Social Extensions (JFBConnect, JLinked, etc)</description>
+    <files>
+        <filename>adminHelper.php</filename>
+        <filename>articleContent.php</filename>
+        <filename>openGraph.php</filename>
+        <filename>openGraphPlugin.php</filename>
+        <filename>sourcecoast.xml</filename>
+        <filename>plugins/jfbconnectPlugin.php</filename>
+        <filename>plugins/providerPlugin.php</filename>
+        <filename>plugins/socialprofile.php</filename>
+    </files>
+</extension>

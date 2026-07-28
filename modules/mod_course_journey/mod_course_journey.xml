@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" version="4.0" client="site" method="upgrade">
+    <name>Course Journey Builder</name>
+    <version>1.0.0</version>
+    <description>Create and manage course journeys.</description>
+    <author>VowelLMS</author>
+    <files>
+        <filename module="mod_course_journey">mod_course_journey.php</filename>
+        <filename>helper.php</filename>
+        <folder>tmpl</folder>
+    </files>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field name="title" type="text" label="Journey Title" description="Enter the title for the journey." required="true" />
+                <field name="description" type="textarea" label="Description" description="Enter a description for the journey." />
+            </fieldset>
+        </fields>
+    </config>
+</extension>

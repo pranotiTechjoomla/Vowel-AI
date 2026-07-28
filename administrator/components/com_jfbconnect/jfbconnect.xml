@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" method="upgrade" client="site">
+    <name>COM_JFBCONNECT</name>
+    <version>9.1.55</version>
+    <creationDate>2023/11/27</creationDate>
+    <author>SourceCoast | www.sourcecoast.com</author>
+    <authorEmail>support@sourcecoast.com</authorEmail>
+    <authorUrl>http://www.sourcecoast.com</authorUrl>
+    <copyright>Copyright (C) 2009-2023 SourceCoast. All rights reserved.</copyright>
+    <license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+    <description>JFBConnect package for complete social integration</description>
+    <scriptfile>install.php</scriptfile>
+    <install>
+        <sql>
+            <file driver="mysql" charset="utf8">install/sql/install.jfbconnect.sql</file>
+            <file driver="postgresql" charset="utf8">install/sql/install.jfbconnect.postgre.sql</file>
+        </sql>
+    </install>
+    <media folder="media" destination="sourcecoast">
+        <folder>css</folder>
+        <folder>images</folder>
+        <folder>js</folder>
+        <folder>themes</folder>
+    </media>
+    <files folder="frontend">
+        <filename>autoloader.php</filename>
+        <filename>controller.php</filename>
+        <filename>jfbconnect.php</filename>
+        <folder>assets</folder>
+        <folder>controllers</folder>
+        <folder>includes</folder>
+        <folder>libraries</folder>
+        <folder>models</folder>
+        <folder>views</folder>
+    </files>
+    <languages folder="translations/frontend">
+        <language tag="ar-AA">ar-AA/com_jfbconnect.ini</language>
+        <language tag="bg-BG">bg-BG/com_jfbconnect.ini</language>
+        <language tag="ca-ES">ca-ES/com_jfbconnect.ini</language>
+        <language tag="cs-CZ">cs-CZ/com_jfbconnect.ini</language>
+        <language tag="da-DK">da-DK/com_jfbconnect.ini</language>
+        <language tag="de-DE">de-DE/com_jfbconnect.ini</language>
+        <language tag="el-GR">el-GR/com_jfbconnect.ini</language>
+        <language tag="en-GB">en-GB/com_jfbconnect.ini</language>
+        <language tag="es-ES">es-ES/com_jfbconnect.ini</language>
+        <language tag="fa-IR">fa-IR/com_jfbconnect.ini</language>
+        <language tag="fr-FR">fr-FR/com_jfbconnect.ini</language>
+        <language tag="he-IL">he-IL/com_jfbconnect.ini</language>
+        <language tag="hu-HU">hu-HU/com_jfbconnect.ini</language>
+        <language tag="is-IS">is-IS/com_jfbconnect.ini</language>
+        <language tag="it-IT">it-IT/com_jfbconnect.ini</language>
+        <language tag="lt-LT">lt-LT/com_jfbconnect.ini</language>
+        <language tag="nb-NO">nb-NO/com_jfbconnect.ini</language>
+        <language tag="nl-NL">nl-NL/com_jfbconnect.ini</language>
+        <language tag="pl-PL">pl-PL/com_jfbconnect.ini</language>
+        <language tag="pt-BR">pt-BR/com_jfbconnect.ini</language>
+        <language tag="pt-PT">pt-PT/com_jfbconnect.ini</language>
+        <language tag="ro-RO">ro-RO/com_jfbconnect.ini</language>
+        <language tag="ru-RU">ru-RU/com_jfbconnect.ini</language>
+        <language tag="sr-YU">sr-YU/com_jfbconnect.ini</language>
+        <language tag="sv-SE">sv-SE/com_jfbconnect.ini</language>
+        <language tag="th-TH">th-TH/com_jfbconnect.ini</language>
+        <language tag="tr-TR">tr-TR/com_jfbconnect.ini</language>
+        <language tag="vi-VN">vi-VN/com_jfbconnect.ini</language>
+        <language tag="zh-TW">zh-TW/com_jfbconnect.ini</language>
+    </languages>
+    <administration>
+        <menu img="components/com_jfbconnect/assets/images/jfbconn_icon.png">COM_JFBCONNECT</menu>
+        <submenu>
+            <menu view="jfbconnect">COM_JFBCONNECT_MENU_OVERVIEW</menu>
+            <menu view="config">COM_JFBCONNECT_MENU_CONFIGURATION</menu>
+            <menu view="providers">COM_JFBCONNECT_MENU_PROVIDERS</menu>
+            <menu view="opengraph">COM_JFBCONNECT_MENU_OPENGRAPH</menu>
+            <menu view="social">COM_JFBCONNECT_MENU_SOCIAL</menu>
+            <menu view="profiles">COM_JFBCONNECT_MENU_PROFILES</menu>
+            <menu view="usermap">COM_JFBCONNECT_MENU_USER_MAP</menu>
+            <menu view="channels">COM_JFBCONNECT_MENU_CHANNELS</menu>
+            <menu view="channelhistory">COM_JFBCONNECT_MENU_CHANNELHISTORY</menu>
+        </submenu>
+        <files folder="administrator">
+            <file>access.xml</file>
+            <file>config.xml</file>
+            <file>controller.php</file>
+            <file>jfbconnect.php</file>
+            <folder>assets</folder>
+            <folder>controllers</folder>
+            <folder>includes</folder>
+            <folder>install</folder>
+            <folder>models</folder>
+            <folder>tables</folder>
+            <folder>views</folder>
+        </files>
+        <languages folder="translations/backend">
+            <language tag="ar-AA">ar-AA/com_jfbconnect.sys.ini</language>
+            <language tag="ar-AA">ar-AA/com_jfbconnect.ini</language>
+            <language tag="bg-BG">bg-BG/com_jfbconnect.sys.ini</language>
+            <language tag="bg-BG">bg-BG/com_jfbconnect.ini</language>
+            <language tag="ca-ES">ca-ES/com_jfbconnect.sys.ini</language>
+            <language tag="ca-ES">ca-ES/com_jfbconnect.ini</language>
+            <language tag="cs-CZ">cs-CZ/com_jfbconnect.sys.ini</language>
+            <language tag="cs-CZ">cs-CZ/com_jfbconnect.ini</language>
+            <language tag="de-DE">de-DE/com_jfbconnect.sys.ini</language>
+            <language tag="de-DE">de-DE/com_jfbconnect.ini</language>
+            <language tag="el-GR">el-GR/com_jfbconnect.sys.ini</language>
+            <language tag="el-GR">el-GR/com_jfbconnect.ini</language>
+            <language tag="en-GB">en-GB/com_jfbconnect.sys.ini</language>
+            <language tag="en-GB">en-GB/com_jfbconnect.ini</language>
+            <language tag="es-ES">es-ES/com_jfbconnect.sys.ini</language>
+            <language tag="es-ES">es-ES/com_jfbconnect.ini</language>
+            <language tag="fa-IR">fa-IR/com_jfbconnect.sys.ini</language>
+            <language tag="fa-IR">fa-IR/com_jfbconnect.ini</language>
+            <language tag="fr-FR">fr-FR/com_jfbconnect.sys.ini</language>
+            <language tag="fr-FR">fr-FR/com_jfbconnect.ini</language>
+            <language tag="he-IL">he-IL/com_jfbconnect.sys.ini</language>
+            <language tag="hu-HU">hu-HU/com_jfbconnect.sys.ini</language>
+            <language tag="is-IS">is-IS/com_jfbconnect.sys.ini</language>
+            <language tag="it-IT">it-IT/com_jfbconnect.sys.ini</language>
+            <language tag="it-IT">it-IT/com_jfbconnect.ini</language>
+            <language tag="lt-LT">lt-LT/com_jfbconnect.sys.ini</language>
+            <language tag="lt-LT">lt-LT/com_jfbconnect.ini</language>
+            <language tag="nb-NO">nb-NO/com_jfbconnect.sys.ini</language>
+            <language tag="nl-NL">nl-NL/com_jfbconnect.sys.ini</language>
+            <language tag="nl-NL">nl-NL/com_jfbconnect.ini</language>
+            <language tag="pl-PL">pl-PL/com_jfbconnect.sys.ini</language>
+            <language tag="pl-PL">pl-PL/com_jfbconnect.ini</language>
+            <language tag="pt-BR">pt-BR/com_jfbconnect.sys.ini</language>
+            <language tag="pt-BR">pt-BR/com_jfbconnect.ini</language>
+            <language tag="pt-PT">pt-PT/com_jfbconnect.sys.ini</language>
+            <language tag="pt-PT">pt-PT/com_jfbconnect.ini</language>
+            <language tag="ro-RO">ro-RO/com_jfbconnect.sys.ini</language>
+            <language tag="ro-RO">ro-RO/com_jfbconnect.ini</language>
+            <language tag="ru-RU">ru-RU/com_jfbconnect.sys.ini</language>
+            <language tag="ru-RU">ru-RU/com_jfbconnect.ini</language>
+            <language tag="sl-SI">sl-SI/com_jfbconnect.ini</language>
+            <language tag="sr-YU">sr-YU/com_jfbconnect.sys.ini</language>
+            <language tag="sr-YU">sr-YU/com_jfbconnect.ini</language>
+            <language tag="sv-SE">sv-SE/com_jfbconnect.sys.ini</language>
+            <language tag="sv-SE">sv-SE/com_jfbconnect.ini</language>
+            <language tag="th-TH">th-TH/com_jfbconnect.sys.ini</language>
+            <language tag="th-TH">th-TH/com_jfbconnect.ini</language>
+            <language tag="tr-TR">tr-TR/com_jfbconnect.sys.ini</language>
+            <language tag="tr-TR">tr-TR/com_jfbconnect.ini</language>
+            <language tag="vi-VN">vi-VN/com_jfbconnect.sys.ini</language>
+            <language tag="vi-VN">vi-VN/com_jfbconnect.ini</language>
+            <language tag="zh-TW">zh-TW/com_jfbconnect.sys.ini</language>
+            <language tag="zh-TW">zh-TW/com_jfbconnect.ini</language>
+        </languages>
+    </administration>
+    <updateservers>
+        <server type="extension" priority="1" name="JFBConnect Updates"><![CDATA[http://www.sourcecoast.com/updates/jfbconnect.xml]]></server>
+    </updateservers>
+</extension>

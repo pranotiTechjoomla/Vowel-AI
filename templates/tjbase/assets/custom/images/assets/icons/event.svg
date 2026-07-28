@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="14px" height="16px" viewBox="0 0 14 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: sketchtool 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>3F7498B9-5427-4811-8A0F-35ECC522F05D</title>
+    <desc>Created with sketchtool.</desc>
+    <defs>
+        <path d="M10.75,9 L7,9 L7,12.75 L10.75,12.75 L10.75,9 Z M10,0.75 L10,2.25 L4,2.25 L4,0.75 L2.5,0.75 L2.5,2.25 L1.75,2.25 C0.9175,2.25 0.2575,2.925 0.2575,3.75 L0.25,14.25 C0.25,15.075 0.9175,15.75 1.75,15.75 L12.25,15.75 C13.075,15.75 13.75,15.075 13.75,14.25 L13.75,3.75 C13.75,2.925 13.075,2.25 12.25,2.25 L11.5,2.25 L11.5,0.75 L10,0.75 Z M12.25,14.25 L1.75,14.25 L1.75,6 L12.25,6 L12.25,14.25 Z" id="path-1"></path>
+    </defs>
+    <g id="Desktop-website" stroke="#95A3B7" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Learning-nuggets_Table" transform="translate(-350.000000, -969.000000)">
+            <g id="Learning-nuggets" transform="translate(330.000000, 490.000000)">
+                <g id="course-1">
+                    <g id="1-copy-4" transform="translate(19.000000, 476.000000)">
+                        <g id="ic_event" transform="translate(1.000000, 3.000000)">
+                            <mask id="mask-2" fill="white">
+                                <use xlink:href="#path-1"></use>
+                            </mask>
+                            <use id="Shape" fill="#95A3B7" xlink:href="#path-1"></use>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

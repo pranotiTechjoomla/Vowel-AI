@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+	<fieldset label="COM_MULTIAGENCY" name="multiagency" addfieldpath="/administrator/components/com_multiagency/elements">
+		<field name="multiagency_manager_group" type="usergrouplist" default="0" label="COM_MULTIAGENCY_MULTIAGENCY_MANAGER_GROUP_LBL" description="COM_MULTIAGENCY_MULTIAGENCY_MANAGER_GROUP_DESC" />
+		<field name="multiagency_user_group" type="usergrouplist" default="0" label="COM_MULTIAGENCY_MULTIAGENCY_USER_GROUP_LBL" description="COM_MULTIAGENCY_MULTIAGENCY_USER_GROUP_DESC" />
+		<field name="social_integration" class="btn-group" default="joomla" type="integration" label="COM_MULTIAGENCY_INTERATION" description="COM_MULTIAGENCY_INTERATION_DESC">
+		</field>
+		<field name="agency_manager_role" type="sql" query="SELECT 'Select Role' AS `id`, '- Select Role -' AS `name` UNION SELECT `id`, `name` FROM `#__tjsu_roles`  WHERE `client` = 'com_multiagency'" key_field="id" value_field="name" default="0" label="COM_MULTIAGENCY_MULTIAGENCY_AGENCY_MANAGER_ROLE_LBL" description="COM_MULTIAGENCY_MULTIAGENCY_MANAGER_GROUP_DESC" />
+		<field name="agency_user_role" type="sql" query="SELECT 'Select Role' AS `id`, '- Select Role -' AS `name` UNION SELECT `id`, `name` FROM `#__tjsu_roles`  WHERE `client` = 'com_multiagency'" key_field="id" value_field="name" default="0" label="COM_MULTIAGENCY_MULTIAGENCY_AGENCY_USER_ROLE_LBL" description="COM_MULTIAGENCY_MULTIAGENCY_AGENCY_USER_ROLE_DESC" />
+	</fieldset>
+	<fieldset name="permissions" description="JCONFIG_PERMISSIONS_DESC" label="JCONFIG_PERMISSIONS_LABEL">
+		<field name="rules" type="rules" component="com_multiagency" class="inputbox" filter="rules" validate="rules" label="JCONFIG_PERMISSIONS_LABEL" section="component" />
+	</fieldset>
+</config>

@@ -1,0 +1,36 @@
+{
+  "template1": {
+    "id": "",
+    "client": "com_multiagency",
+    "key": "agency-user-registration",
+    "title": "Agency user registration",
+    "email_body": "<p>Hello {user.name}, <br /> You have successfully added to the Organization '{agency.name}'.</p>",
+    "sms_body": "",
+    "push_body": "",
+    "web_body": "",
+    "email_subject": "Sucessfully added to Agency",
+    "sms_subject": "",
+    "push_subject": "",
+    "web_subject": "",
+    "email_status": 1,
+    "sms_status": 0,
+    "push_status": 0,
+    "web_status": 0,
+    "user_control": 1,
+    "core": 1,
+    "replacement_tags": [
+      {
+        "name": "course_author.id",
+        "description": "Course author id"
+      },
+      {
+        "name": "course_author.name",
+        "description": "Course author name"
+      },
+      {
+        "name": "course_author.username",
+        "description": "Course author username"
+      }
+    ]
+  }
+}

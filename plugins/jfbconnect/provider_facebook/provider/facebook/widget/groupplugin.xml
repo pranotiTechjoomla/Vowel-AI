@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields name="params">
+        <fields name="widget_settings">
+            <fieldset name="widget_settings">
+                <field name="href" type="text" label="COM_JFBCONNECT_WIDGET_FACEBOOK_GROUPPLUGIN_HREF_LABEL" description="COM_JFBCONNECT_WIDGET_FACEBOOK_GROUPPLUGIN_HREF_DESCRIPTION" default=""/>
+                <field name="show_social_context" type="radio" class="btn-group" label="COM_JFBCONNECT_WIDGET_FACEBOOK_GROUPPLUGIN_SHOWSOCIALCONTEXT_LABEL" description="COM_JFBCONNECT_WIDGET_FACEBOOK_GROUPPLUGIN_SHOWSOCIALCONTEXT_DESCRIPTION" default="1">
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+                <field name="show_metadata" type="radio" class="btn-group" label="COM_JFBCONNECT_WIDGET_FACEBOOK_GROUPPLUGIN_SHOWMETADATA_LABEL" description="COM_JFBCONNECT_WIDGET_FACEBOOK_GROUPPLUGIN_SHOWMETADATA_DESCRIPTION" default="0">
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+                <field name="lazy" type="radio" class="btn-group" label="COM_JFBCONNECT_WIDGET_FACEBOOK_LAZY_LABEL" description="COM_JFBCONNECT_WIDGET_FACEBOOK_LAZY_DESCRIPTION" default="0">
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+                <field name="width" type="text" class="btn-group" label="COM_JFBCONNECT_SOCIAL_WIDTH_LABEL" description="COM_JFBCONNECT_SOCIAL_WIDTH_DESC" default="" />
+                <field name="skin" type="list" label="COM_JFBCONNECT_WIDGET_FACEBOOK_GROUPPLUGIN_SKIN_LABEL" description="COM_JFBCONNECT_WIDGET_FACEBOOK_GROUPPLUGIN_SKIN_DESCRIPTION" default="0">
+                    <option value="light">COM_JFBCONNECT_SOCIAL_COLOR_SCHEME_LIGHT</option>
+                    <option value="dark">COM_JFBCONNECT_SOCIAL_COLOR_SCHEME_DARK</option>
+                </field>
+            </fieldset>
+        </fields>
+    </fields>
+</form>

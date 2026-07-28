@@ -1,0 +1,117 @@
+{
+  "repo" : [
+    {
+      "name": "Social Network Providers",
+      "providers": [
+        {
+          "name": "Amazon",
+          "description": "Amazon authentication and basic profile import. Also compatible with a separate Amazon Pay plugin for J2Store.",
+          "systemName": "amazon",
+          "link": "https://www.sourcecoast.com/products/amazon"
+        },
+        {
+          "name": "Azure",
+          "description": "Azure AD (Office 365, Hotmail, etc) authentication and profile import.",
+          "systemName": "azure",
+          "link": "https://www.sourcecoast.com/products/microsoft"
+        },
+        {
+          "name": "Battle.net",
+          "description": "Battle.net authentication and profile import.",
+          "systemName": "battlenet",
+          "link": "https://www.sourcecoast.com/products/gaming"
+        },
+        {
+          "name": "Discord",
+          "description": "Discord authentication and profile import.",
+          "systemName": "discord",
+          "link": "https://www.sourcecoast.com/products/gaming"
+        },
+        {
+          "name": "EventBrite",
+          "description": "EventBrite authentication and profile import.",
+          "systemName": "eventbrite",
+          "link": "https://www.sourcecoast.com/products/eventbrite-and-meetup"
+        },
+        {
+          "name": "Facebook",
+          "description": "Facebook authentication, profile import, social widgets, Page Tab integration, Messenger, Pixel integration and more.",
+          "systemName": "facebook",
+          "link": "https://www.sourcecoast.com/joomla-facebook"
+        },
+        {
+          "name": "Facebook Business",
+          "description": "Facebook manual / auto-posting of content to Pages and Groups. Also includes display feeds from Pages.",
+          "systemName": "facebookbusiness",
+          "link": "https://www.sourcecoast.com/joomla-facebook"
+        },
+        {
+          "name": "GitHub",
+          "description": "GitHub authentication and profile import.",
+          "systemName": "github",
+          "link": "https://www.sourcecoast.com/products/github"
+        },
+        {
+          "name": "Google",
+          "description": "Google authentication and profile import.",
+          "systemName": "google",
+          "link": "https://www.sourcecoast.com/joomla-facebook"
+        },
+        {
+          "name": "Instagram",
+          "description": "Instagram authentication and profile import.",
+          "systemName": "instagram",
+          "link": "https://www.sourcecoast.com/products/photo-sharing"
+        },
+        {
+          "name": "LinkedIn",
+          "description": "LinkedIn authentication and profile import.",
+          "systemName": "linkedin",
+          "link": "https://www.sourcecoast.com/joomla-facebook"
+        },
+        {
+          "name": "Meetup",
+          "description": "Meetup authentication and profile import.",
+          "systemName": "meetup",
+          "link": "https://www.sourcecoast.com/products/eventbrite-and-meetup"
+        },
+        {
+          "name": "Pinterest",
+          "description": "Pinterest authentication and profile import.",
+          "systemName": "pinterest",
+          "link": "https://www.sourcecoast.com/products/photo-sharing"
+        },
+        {
+          "name": "Twitch",
+          "description": "Twitch authentication and profile import.",
+          "systemName": "twitch",
+          "link": "https://www.sourcecoast.com/products/gaming"
+        },
+        {
+          "name": "Twitter",
+          "description": "Twitter authentication and profile import.",
+          "systemName": "twitter",
+          "link": "https://www.sourcecoast.com/joomla-facebook"
+        },
+        {
+          "name": "VK.com",
+          "description": "VK.com authentication and profile import.",
+          "systemName": "vk",
+          "link": "https://www.sourcecoast.com/products/vk"
+        },
+        {
+          "name": "Windows Live",
+          "description": "Windows Live authentication and profile import. No longer developed - Migrate to Azure AD instead",
+          "systemName": "windowslive",
+          "link": "https://www.sourcecoast.com/products/microsoft"
+        },
+        {
+          "name": "Yahoo",
+          "description": "Yahoo authentication and profile import.",
+          "systemName": "yahoo",
+          "link": "https://www.sourcecoast.com/jfbconnect/providers/yahoo"
+        }
+      ]
+    }
+  ]
+}

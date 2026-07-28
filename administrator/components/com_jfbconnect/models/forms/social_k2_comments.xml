@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fieldset name="social_comment_k2item">
+        <field name="social_k2_comment_item_view"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_SHOW_K2_ITEM_VIEW_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SHOW_K2_ITEM_VIEW_DESC"
+               default="0"
+               filter="integer"
+               >
+            <option value="1">COM_JFBCONNECT_SOCIAL_TOP_LABEL</option>
+            <option value="2">COM_JFBCONNECT_SOCIAL_BOTTOM_LABEL</option>
+            <option value="3">COM_JFBCONNECT_SOCIAL_BOTH_LABEL</option>
+            <option value="4">COM_JFBCONNECT_SOCIAL_AFTER_TITLE_LABEL</option>
+            <option value="0">COM_JFBCONNECT_SOCIAL_NONE_LABEL</option>
+        </field>
+        <field name="social_k2_item_comment_max_num"
+               type="text"
+               label="COM_JFBCONNECT_SOCIAL_COMMENTS_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_COMMENTS_DESC3"
+               default=""
+               length="20"
+               filter="string"
+               showon="social_k2_comment_item_view:1[OR]social_k2_comment_item_view:2[OR]social_k2_comment_item_view:3[OR]social_k2_comment_item_view:4"
+                />
+        <field name="social_k2_item_comment_width"
+               type="text"
+               label="COM_JFBCONNECT_SOCIAL_WIDTH_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_WIDTH_DESC5"
+               default=""
+               length="20"
+               filter="string"
+               showon="social_k2_comment_item_view:1[OR]social_k2_comment_item_view:2[OR]social_k2_comment_item_view:3[OR]social_k2_comment_item_view:4"
+               />
+        <field name="social_k2_item_comment_color_scheme"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_COLOR_SCHEME_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_COLOR_SCHEME_DESC4"
+               default="light"
+               filter="string"
+               showon="social_k2_comment_item_view:1[OR]social_k2_comment_item_view:2[OR]social_k2_comment_item_view:3[OR]social_k2_comment_item_view:4"
+               >
+            <option value="light">COM_JFBCONNECT_SOCIAL_COLOR_SCHEME_LIGHT</option>
+            <option value="dark">COM_JFBCONNECT_SOCIAL_COLOR_SCHEME_DARK</option>
+        </field>
+        <field name="social_k2_item_comment_order_by"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_ORDERBY_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_ORDERBY_DESC"
+               default="time"
+               filter="string"
+               showon="social_k2_comment_item_view:1[OR]social_k2_comment_item_view:2[OR]social_k2_comment_item_view:3[OR]social_k2_comment_item_view:4"
+               >
+            <option value="social">COM_JFBCONNECT_SOCIAL_ORDERBY_SOCIAL</option>
+            <option value="reverse_time">COM_JFBCONNECT_SOCIAL_ORDERBY_REVERSETIME</option>
+            <option value="time">COM_JFBCONNECT_SOCIAL_ORDERBY_TIME</option>
+        </field>
+        <field name="social_k2_item_comment_intro_text"
+               type="textarea"
+               label="COM_JFBCONNECT_SOCIAL_INTRO_TEXT_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_INTRO_TEXT_DESC"
+               default=""
+               filter="string"
+               showon="social_k2_comment_item_view:1[OR]social_k2_comment_item_view:2[OR]social_k2_comment_item_view:3[OR]social_k2_comment_item_view:4"
+               />
+    </fieldset>
+    <fieldset name="social_comment_k2blog">
+        <field name="social_k2_comment_category_view"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_SHOW_K2_CATEGORY_VIEW_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SHOW_K2_CATEGORY_VIEW_DESC"
+               default="0"
+               filter="integer"
+        >
+            <option value="1">COM_JFBCONNECT_SOCIAL_TOP_LABEL</option>
+            <option value="2">COM_JFBCONNECT_SOCIAL_BOTTOM_LABEL</option>
+            <option value="3">COM_JFBCONNECT_SOCIAL_BOTH_LABEL</option>
+            <option value="4">COM_JFBCONNECT_SOCIAL_AFTER_TITLE_LABEL</option>
+            <option value="0">COM_JFBCONNECT_SOCIAL_NONE_LABEL</option>
+        </field>
+        <field name="social_k2_comment_tag_view"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_SHOW_K2_TAG_VIEW_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SHOW_K2_TAG_VIEW_DESC"
+               default="0"
+               filter="integer"
+        >
+            <option value="1">COM_JFBCONNECT_SOCIAL_TOP_LABEL</option>
+            <option value="2">COM_JFBCONNECT_SOCIAL_BOTTOM_LABEL</option>
+            <option value="3">COM_JFBCONNECT_SOCIAL_BOTH_LABEL</option>
+            <option value="4">COM_JFBCONNECT_SOCIAL_AFTER_TITLE_LABEL</option>
+            <option value="0">COM_JFBCONNECT_SOCIAL_NONE_LABEL</option>
+        </field>
+        <field name="social_k2_comment_userpage_view"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_SHOW_K2_USERPAGE_VIEW_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SHOW_K2_USERPAGE_VIEW_DESC"
+               default="0"
+               filter="integer"
+        >
+            <option value="1">COM_JFBCONNECT_SOCIAL_TOP_LABEL</option>
+            <option value="2">COM_JFBCONNECT_SOCIAL_BOTTOM_LABEL</option>
+            <option value="3">COM_JFBCONNECT_SOCIAL_BOTH_LABEL</option>
+            <option value="4">COM_JFBCONNECT_SOCIAL_AFTER_TITLE_LABEL</option>
+            <option value="0">COM_JFBCONNECT_SOCIAL_NONE_LABEL</option>
+        </field>
+        <field name="social_k2_comment_latest_view"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_SHOW_K2_LATEST_VIEW_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SHOW_K2_LATEST_VIEW_LABEL"
+               default="0"
+               filter="integer"
+        >
+            <option value="1">COM_JFBCONNECT_SOCIAL_TOP_LABEL</option>
+            <option value="2">COM_JFBCONNECT_SOCIAL_BOTTOM_LABEL</option>
+            <option value="3">COM_JFBCONNECT_SOCIAL_BOTH_LABEL</option>
+            <option value="4">COM_JFBCONNECT_SOCIAL_AFTER_TITLE_LABEL</option>
+            <option value="0">COM_JFBCONNECT_SOCIAL_NONE_LABEL</option>
+        </field>
+
+        <field name="social_k2_blog_comment_max_num"
+               type="text"
+               label="COM_JFBCONNECT_SOCIAL_COMMENTS_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_COMMENTS_DESC2"
+               default=""
+               length="20"
+               filter="string"
+               showon="social_k2_comment_category_view:1[OR]social_k2_comment_category_view:2[OR]social_k2_comment_category_view:3[OR]social_k2_comment_category_view:4[OR]social_k2_comment_tag_view:1[OR]social_k2_comment_tag_view:2[OR]social_k2_comment_tag_view:3[OR]social_k2_comment_tag_view:4[OR]social_k2_comment_userpage_view:1[OR]social_k2_comment_userpage_view:2[OR]social_k2_comment_userpage_view:3[OR]social_k2_comment_userpage_view:4[OR]social_k2_comment_latest_view:1[OR]social_k2_comment_latest_view:2[OR]social_k2_comment_latest_view:3[OR]social_k2_comment_latest_view:4"
+        />
+        <field name="social_k2_blog_comment_width"
+               type="text"
+               label="COM_JFBCONNECT_SOCIAL_WIDTH_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_WIDTH_DESC2"
+               default=""
+               length="20"
+               filter="string"
+               showon="social_k2_comment_category_view:1[OR]social_k2_comment_category_view:2[OR]social_k2_comment_category_view:3[OR]social_k2_comment_category_view:4[OR]social_k2_comment_tag_view:1[OR]social_k2_comment_tag_view:2[OR]social_k2_comment_tag_view:3[OR]social_k2_comment_tag_view:4[OR]social_k2_comment_userpage_view:1[OR]social_k2_comment_userpage_view:2[OR]social_k2_comment_userpage_view:3[OR]social_k2_comment_userpage_view:4[OR]social_k2_comment_latest_view:1[OR]social_k2_comment_latest_view:2[OR]social_k2_comment_latest_view:3[OR]social_k2_comment_latest_view:4"
+        />
+        <field name="social_k2_blog_comment_color_scheme"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_COLOR_SCHEME_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_COLOR_SCHEME_DESC"
+               default="light"
+               filter="string"
+               showon="social_k2_comment_category_view:1[OR]social_k2_comment_category_view:2[OR]social_k2_comment_category_view:3[OR]social_k2_comment_category_view:4[OR]social_k2_comment_tag_view:1[OR]social_k2_comment_tag_view:2[OR]social_k2_comment_tag_view:3[OR]social_k2_comment_tag_view:4[OR]social_k2_comment_userpage_view:1[OR]social_k2_comment_userpage_view:2[OR]social_k2_comment_userpage_view:3[OR]social_k2_comment_userpage_view:4[OR]social_k2_comment_latest_view:1[OR]social_k2_comment_latest_view:2[OR]social_k2_comment_latest_view:3[OR]social_k2_comment_latest_view:4"
+        >
+            <option value="light">COM_JFBCONNECT_SOCIAL_COLOR_SCHEME_LIGHT</option>
+            <option value="dark">COM_JFBCONNECT_SOCIAL_COLOR_SCHEME_DARK</option>
+        </field>
+        <field name="social_k2_blog_comment_order_by"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_ORDERBY_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_ORDERBY_DESC"
+               default="time"
+               filter="string"
+               showon="social_k2_comment_category_view:1[OR]social_k2_comment_category_view:2[OR]social_k2_comment_category_view:3[OR]social_k2_comment_category_view:4[OR]social_k2_comment_tag_view:1[OR]social_k2_comment_tag_view:2[OR]social_k2_comment_tag_view:3[OR]social_k2_comment_tag_view:4[OR]social_k2_comment_userpage_view:1[OR]social_k2_comment_userpage_view:2[OR]social_k2_comment_userpage_view:3[OR]social_k2_comment_userpage_view:4[OR]social_k2_comment_latest_view:1[OR]social_k2_comment_latest_view:2[OR]social_k2_comment_latest_view:3[OR]social_k2_comment_latest_view:4"
+        >
+            <option value="social">COM_JFBCONNECT_SOCIAL_ORDERBY_SOCIAL</option>
+            <option value="reverse_time">COM_JFBCONNECT_SOCIAL_ORDERBY_REVERSETIME</option>
+            <option value="time">COM_JFBCONNECT_SOCIAL_ORDERBY_TIME</option>
+        </field>
+        <field name="social_k2_blog_comment_intro_text"
+               type="textarea"
+               label="COM_JFBCONNECT_SOCIAL_INTRO_TEXT_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_INTRO_TEXT_DESC"
+               default=""
+               filter="string"
+               showon="social_k2_comment_category_view:1[OR]social_k2_comment_category_view:2[OR]social_k2_comment_category_view:3[OR]social_k2_comment_category_view:4[OR]social_k2_comment_tag_view:1[OR]social_k2_comment_tag_view:2[OR]social_k2_comment_tag_view:3[OR]social_k2_comment_tag_view:4[OR]social_k2_comment_userpage_view:1[OR]social_k2_comment_userpage_view:2[OR]social_k2_comment_userpage_view:3[OR]social_k2_comment_userpage_view:4[OR]social_k2_comment_latest_view:1[OR]social_k2_comment_latest_view:2[OR]social_k2_comment_latest_view:3[OR]social_k2_comment_latest_view:4"
+        />
+    </fieldset>
+    <fieldset name="social_comment_k2category" addfieldpath="/administrator/components/com_jfbconnect/models/fields/">
+        <field name="social_k2_comment_cat_include_type"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_K2_CATEGORY_SETTING"
+               description="COM_JFBCONNECT_SOCIAL_K2_CATEGORY_SETTING_DESC"
+               default="0"
+               filter="integer"
+               >
+            <option value="0">COM_JFBCONNECT_SOCIAL_ALL_LABEL</option>
+            <option value="1">COM_JFBCONNECT_SOCIAL_INCLUDE_LABEL</option>
+            <option value="2">COM_JFBCONNECT_SOCIAL_EXCLUDE_LABEL</option>
+        </field>
+        <field name="k2_comment_cat_ids"
+               type="k2categories"
+               extension="com_k2"
+               label="Select a category"
+               description="Select one or more categories"
+               show_root="false"
+               multiple="multiple"
+               showon="social_k2_comment_cat_include_type:1[OR]social_k2_comment_cat_include_type:2"
+        />
+        <field name="social_k2_comment_item_exclude_ids"
+               type="text"
+               label="COM_JFBCONNECT_SOCIAL_INCLUDE_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_K2_ITEM_INCLUDE_DESC"
+               default=""
+               length="100"
+               filter="string"
+               showon="social_k2_comment_cat_include_type:1[OR]social_k2_comment_cat_include_type:2"
+               />
+        <field name="social_comment_article_exclude_ids"
+               type="text"
+               label="COM_JFBCONNECT_SOCIAL_EXCLUDE_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_K2_ITEM_EXCLUDE_DESC"
+               default=""
+               length="100"
+               filter="string"
+               showon="social_k2_comment_cat_include_type:1[OR]social_k2_comment_cat_include_type:2"
+        />
+    </fieldset>
+</form>

@@ -1,0 +1,321 @@
+<?php
+/**
+ * @package     Joomla.Administrator
+ * @subpackage  Templates.isis
+ * @copyright   Copyright (C) 2005 - 2015 Open Source Matters, Inc. All rights reserved.
+ * @license     GNU General Public License version 2 or later; see LICENSE.txt
+ * @since       3.0
+ */
+
+defined('_JEXEC') or die;
+
+use Joomla\CMS\Factory;
+use Joomla\CMS\Router\Route;
+use Joomla\CMS\Language\Text;
+use Joomla\CMS\HTML\HTMLHelper;
+use Joomla\CMS\Helper\ModuleHelper;
+
+$app             = Factory::getApplication();
+$doc             = Factory::getDocument();
+$lang            = Factory::getLanguage();
+$this->language  = $doc->language;
+$this->direction = $doc->direction;
+$input           = $app->input;
+$user            = Factory::getUser();
+HTMLHelper::_('jquery.framework');
+$doc = Factory::getDocument();
+
+// Add JavaScript Frameworks
+HTMLHelper::_('bootstrap.framework');
+$doc->addScript($this->baseurl . '/templates/' . $this->template . '/js/bootstrap.min.js');
+$doc->addScript('https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js');
+// Load template.js
+$doc->addScript($this->baseurl . '/templates/' . $this->template . '/js/template.js');
+
+// Load custom.js
+$doc->addScript($this->baseurl . '/templates/' . $this->template . '/js/custom.js');
+
+// Load custom.css
+$file = 'templates/' . $this->template . '/css/custom.css';
+// Load version5 bootstrap.min.css
+$file2 = 'templates/' . $this->template . '/css/bootstrap.min.css';
+// Load artficier.css
+$file1 = 'templates/' . $this->template . '/css/artficier.css';
+
+
+// Add Stylesheets
+$doc->addStyleSheet($this->baseurl . '/templates/' . $this->template . '/css/template' . ($this->direction == 'rtl' ? '-rtl' : '') . '.css');
+
+if (is_file($file))
+{
+	$doc->addStyleSheet($file);
+}
+
+if (is_file($file1))
+{
+	$doc->addStyleSheet($file1);
+}
+
+if (is_file($file2))
+{
+	$doc->addStyleSheet($file2);
+}
+// Load specific language related CSS
+$file = 'language/' . $lang->getTag() . '/' . $lang->getTag() . '.css';
+
+// Detecting Active Variables
+$option   = $input->get('option', '');
+$view     = $input->get('view', '');
+$layout   = $input->get('layout', '');
+$task     = $input->get('task', '');
+$itemid   = $input->get('Itemid', '');
+$sitename = htmlspecialchars($app->get('sitename', ''), ENT_QUOTES, 'UTF-8');
+$cpanel   = ($option === 'com_cpanel');
+
+$hidden = Factory::getApplication()->input->get('hidemainmenu');
+$showSubmenu          = false;
+$this->submenumodules = ModuleHelper::getModules('left-sidebar');
+
+foreach ($this->submenumodules as $submenumodule)
+{
+	$output = ModuleHelper::renderModule($submenumodule);
+
+	if (strlen($output))
+	{
+		$showSubmenu = true;
+      	break;
+	}
+}
+
+// Template Parameters
+$displayHeader = $this->params->get('displayHeader', '1');
+$statusFixed   = $this->params->get('statusFixed', '1');
+$stickyToolbar = $this->params->get('stickyToolbar', '1');
+
+	function colorIsLight($color)
+	{
+		$r = hexdec(substr($color, 1, 2));
+		$g = hexdec(substr($color, 3, 2));
+		$b = hexdec(substr($color, 5, 2));
+		$yiq = (($r * 299) + ($g * 587) + ($b * 114)) / 1000;
+
+		return $yiq >= 200;
+	}
+
+?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="<?php echo $this->language; ?>" lang="<?php echo $this->language; ?>"
+dir="<?php echo $this->direction; ?>">
+<head>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<jdoc:include type="head" />
+
+	<!-- Template color -->
+	<?php if ($this->params->get('templateColor')) : ?>
+		<style type="text/css">
+			.navbar-inner, .navbar-inverse .navbar-inner, .dropdown-menu li > a:hover, .dropdown-menu .active > a, .dropdown-menu .active > a:hover, .navbar-inverse .nav li.dropdown.open > .dropdown-toggle, .navbar-inverse .nav li.dropdown.active > .dropdown-toggle, .navbar-inverse .nav li.dropdown.open.active > .dropdown-toggle, #status.status-top {
+				background: <?php echo $this->params->get('templateColor'); ?>;
+			}
+		</style>
+	<?php endif; ?>
+	<!-- Template header color -->
+	<?php if ($displayHeader && $this->params->get('headerColor')) : ?>
+		<style type="text/css">
+			.header {
+				background: <?php echo $this->params->get('headerColor'); ?>;
+			}
+		</style>
+	<?php endif; ?>
+
+	<!-- Sidebar background color -->
+	<?php if ($this->params->get('sidebarColor')) : ?>
+		<style type="text/css">
+			.nav-list > .active > a, .nav-list > .active > a:hover {
+				background: <?php echo $this->params->get('sidebarColor'); ?>;
+			}
+		</style>
+	<?php endif; ?>
+
+	<!-- Link color -->
+	<?php if ($this->params->get('linkColor')) : ?>
+		<style type="text/css">
+			a, .j-toggle-sidebar-button
+			{
+				color: <?php echo $this->params->get('linkColor'); ?>;
+			}
+		</style>
+	<?php endif; ?>
+
+	<!--[if lt IE 9]>
+	<script src="<?php echo JUri::root(true); ?>/media/jui/js/html5.js"></script>
+	<![endif]-->
+
+	<script src="https://unpkg.com/driver.js/dist/driver.min.js"></script>
+	<link rel="stylesheet" href="https://unpkg.com/driver.js/dist/driver.min.css">
+	<link rel="stylesheet" type="text/css" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
+</head>
+<body id="my-div" class="admin <?php echo $option . ' view-' . $view . ' layout-' . $layout . ' task-' . $task . ' itemid-' . $itemid; ?>">
+         <!-- Header -->
+         <?php if ($displayHeader) : ?>
+         <?php endif; ?>
+         <?php if ((!$statusFixed) && ($this->countModules('status'))) : ?>
+         <!-- Begin Status Module -->
+         <div id="status" class="navbar status-top hidden-phone">
+            <div class="btn-toolbar">
+               <jdoc:include type="modules" name="status" style="no" />
+            </div>
+            <div class="clearfix"></div>
+         </div>
+         <!-- End Status Module -->
+         <?php endif; ?>
+         <?php if (!$cpanel) : ?>
+         <!-- Subheader -->
+
+         <?php else : ?>
+         <?php endif; ?>
+         <!-- container-fluid -->
+        <div class="container-fluid  pl-0 pr-0">
+			<section id="content">
+            <!-- Begin Content -->
+            <div class="row main-container">
+               <?php if ($showSubmenu) : ?>
+
+               <div class="col-md-2 vertical-sidebar inner-scroll" id="vertical-sidebar">
+					<div class="row main-header">
+						<div class="header-logo">
+							<div class="module top-right-menu">
+								<!-- Logo image -->
+								<?php 
+								if ($this->params->get('logoFile')) : ?>
+										<div class="header-left logo-main">
+											<a href="index.php">
+											<img src="<?php echo $logo = JUri::root() . $this->params->get('logoFile'); ?>" alt="<?php echo $sitename . JText::_(" Logo");?>">
+											</a>
+										</div>
+								<?php endif;?>
+								
+								<!-- Logo Collapse image -->
+								<?php 
+								if ($this->params->get('logoCollapseFile')) : ?>
+										<div class="header-left logo-collapse hidden">
+											<a href="index.php">
+											<img class="img-fluid" src="<?php echo $logo = JUri::root() . $this->params->get('logoCollapseFile'); ?>" alt="<?php echo $sitename . JText::_(" Logo Collapse image ");?>">
+											</a>
+										</div>
+								<?php endif;?>
+							</div>
+						</div>
+					</div>
+
+					<jdoc:include type="modules" name="left-sidebar" style="none" />
+               </div>
+
+               <div class="<?php if ($this->countModules('right-sidebar')) {echo "col-md-8"; }else{echo "col-md-10";}?> main-content" id="main-content">
+                  <div class="lms-sidebar-toggle-btn"><img title="Hide/ Show Menus" src="../administrator/templates/vowel/images/icons/arrow-open.png" alt="Hide/ Show Menus">
+                  </div>
+                  
+					<!-- Top Navigation -->
+					<div class="row main-header bg-white">
+					    <div class="col-md-5 text-left pt-10">
+						   <jdoc:include type="modules" name="header-right-menu" style="no" />
+						</div>
+						<div class="col-md-7 text-right pt-25 pb-10 log-out">
+						   <jdoc:include type="modules" name="header-left-menu" style="no" />
+						</div>
+					</div>
+	 
+                  <div class="row visited-block bg-white b1-liGrey">
+                     <div class="col-md-12">
+                        <jdoc:include type="modules" name="content-above1" style="none" />
+                     </div>
+                  </div>
+                  <div class="main-block">
+                  <div class="row">
+   					  <a class="btn btn-subhead d-none" data-toggle="collapse" data-target=".subhead-collapse">Toolbar
+   					  <span class="icon-wrench"></span></a>
+   					  <div class="subhead-collapse collapse">
+   						 <div class="subhead">
+   							   <div id="container-collapse" class="container-collapse"></div>
+   							   <div class="row">
+   								  <div class="col-md-12 toolbar">
+   									   <jdoc:include type="modules" name="toolbar" style="none" />
+   								  </div>
+   							   </div>
+   							</div>
+   						 </div>
+   					</div>
+					   	   <?php if (!$cpanel) : ?>
+            <?php // Subheader ?>
+            <?php HTMLHelper::_('bootstrap.collapse', '.toggler-toolbar'); ?>
+            <button class="navbar-toggler toggler-toolbar toggler-burger collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#subhead-container" aria-controls="subhead-container" aria-expanded="false" aria-label="<?php echo Text::_('TPL_ATUM_TOOLBAR'); ?>">
+                <span class="toggler-toolbar-icon"></span>
+            </button>
+            <div id="subhead-container" class="subhead mb-3">
+                <div class="row">
+                    <div class="col-md-12">
+                        <jdoc:include type="modules" name="toolbar" style="none" />
+                    </div>
+                </div>
+            </div>
+        <?php endif; ?>
+					 <?php if ($cpanel){?>
+                     <div class="row">
+                        <jdoc:include type="modules" name="middle-top-content" style="none" />
+                     </div>
+                     <div class="row">
+                        <jdoc:include type="modules" name="content-middle" style="none" />
+                     </div>
+                     <div class="row course-completion-section">
+                        <div class="col-md-6">
+                           <jdoc:include type="modules" name="middle-left-content" style="none" />
+                        </div>
+                        <div class="col-md-6">
+                           <jdoc:include type="modules" name="middle-right-content" style="none" />
+                        </div>
+                     </div>
+                     <?php } ?>
+                     <?php else : ?>
+                     <div class="col-md-12">
+                        <?php endif; ?>
+   					<jdoc:include type="message" />
+                        <?php
+                           // Show the page title here if the header is hidden
+							if (!$displayHeader) : ?>
+                        <h1 class="content-title"><?php echo HTMLHelper::_('string.truncate', $app->JComponentTitle, 0, false, false); ?></h1>
+                        <?php endif; ?>
+                        <jdoc:include type="component" />
+                        <jdoc:include type="modules" name="content-below" style="none" />
+                     </div>
+                     <div class="clearfix"></div>
+                  </div>
+   				<?php if ($this->countModules('right-sidebar')) : ?>
+				  <div class="col-md-12">
+                     <jdoc:include type="modules" name="right-sidebar" style="none" />
+                  </div>
+				   <?php endif; ?>
+			   </div>
+               <?php if ($this->countModules('bottom')) : ?>
+               <jdoc:include type="modules" name="bottom" style="xhtml" />
+               <?php endif; ?>
+               <!-- End Content -->
+			</section>
+			<?php if (!$this->countModules('status') || (!$statusFixed && $this->countModules('status'))) : ?>
+			<?php endif; ?>
+		</div>
+         <!--/row-fluid-->
+         <?php if (($statusFixed) && ($this->countModules('status'))) : ?>
+         <!-- Begin Status Module -->
+         <!-- End Status Module -->
+         <?php endif; ?>
+         <?php if ($stickyToolbar) : ?>
+         <?php endif; ?>
+        <footer class="footer">
+            <p align="center" class="mt-10">
+               <jdoc:include type="modules" name="footer" style="no" />
+			   &copy; <?php echo $sitename; ?> <?php echo date('Y'); ?>
+			</p>
+        </footer>
+                 <script type="text/javascript" nonce="{place_your_nonce_value_here}" src="https://desk.zoho.in/portal/api/web/inapp/39171000000552003?orgId=60008437203" defer > </script>           
+</body>
+</html>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(0.0585938,0,0,0.0585938,1,1)">
+        <path d="M512,107.52C512,48.178 463.822,0 404.48,0L107.52,0C48.178,0 0,48.178 0,107.52L0,404.48C0,463.822 48.178,512 107.52,512L404.48,512C463.822,512 512,463.822 512,404.48L512,107.52Z" style="fill:rgb(8,102,255);"/>
+    </g>
+    <g transform="matrix(1.7265,0,0,1.99735,-5.60917,-5.71942)">
+        <rect x="7.721" y="5.735" width="9.498" height="12.594" style="fill:white;"/>
+    </g>
+    <g transform="matrix(0.06,0,0,0.06,31,15.8901)">
+        <path d="M0,1.831C0,-136.24 -111.929,-248.169 -250,-248.169C-388.071,-248.169 -500,-136.24 -500,1.831C-500,119.076 -419.285,217.453 -310.394,244.469L-310.394,78.227L-361.946,78.227L-361.946,1.831L-310.394,1.831L-310.394,-31.088C-310.394,-116.18 -271.886,-155.62 -188.346,-155.62C-172.508,-155.62 -145.179,-152.515 -133.999,-149.409L-133.999,-80.155C-139.9,-80.776 -150.148,-81.087 -162.881,-81.087C-203.874,-81.087 -219.713,-65.559 -219.713,-25.187L-219.713,1.831L-138.054,1.831L-152.082,78.227L-219.713,78.227L-219.713,250C-95.927,235.049 0,129.649 0,1.831" style="fill:rgb(8,102,255);fill-rule:nonzero;"/>
+    </g>
+    <g id="Layer1">
+        <g transform="matrix(1.01082,0,0,1,-0.0835024,0)">
+            <rect x="7.721" y="28.47" width="4.604" height="2.53" style="fill:rgb(8,102,255);"/>
+        </g>
+        <rect x="17.91" y="28.47" width="6.677" height="2.42" style="fill:rgb(8,102,255);"/>
+    </g>
+</svg>

@@ -1,0 +1,150 @@
+/* Exercise -*/
+.quiz__content--inner {
+    margin: 3% 8%;
+}
+/* Quiz */
+.quiz-card {
+    margin: 6% auto;
+	//height: 37.63%;
+    width: 61.82%;
+    padding: 3%;
+	border-radius: 3px;
+	background-color: #FFFFFF;
+	box-shadow: 0 10px 20px 0 rgba(0,0,0,0.2);
+}
+.quiz-card-alert {
+    margin: 3% auto;
+    height: 37.63%;
+    width: 61.82%;
+}
+.quiz-card p {
+    font-size: 13px;
+}
+.feeback-form label,
+.question-paper span {
+    color: #374252;
+    font-size: 12px;
+    font-weight: 600;
+    margin: 20px 0;
+}
+.feeback-form .form-control {
+    margin-top: 2px;
+    padding: .375rem 0;
+    border-color: #ced4da;
+    border-style: solid;
+    box-shadow: none;
+    border-width: 0 0 1px 0;
+    border-radius: 0;
+    color: #000;
+    font-size: 18px;
+    font-weight: 200;
+}
+.feeback-form .form-control:focus {
+    border-bottom: 1px solid #66afe9;
+    outline: 0;
+    -webkit-box-shadow: none;
+    box-shadow: none;
+}
+i.fa.fa-star-o:hover::before {
+    color: red;
+    -webkit-text-fill-color: inherit;
+}
+.quiz-format {
+    display: inline-flex;
+}
+.quiz-format div {
+    margin-right: 30px;
+    font-size: 18px;
+    text-transform: capitalize;
+    color: #4b5463;
+}
+.question {
+	height: 15px;
+    width: 88px;
+    font-size: 16px;
+	line-height: 15px;
+}
+.question-options .form-check {
+    display: inline-block;
+    box-sizing: border-box;
+    width: 46%;
+    border: 1px solid #EBEDF8;
+    border-radius: 5px;
+    background-color: #FFFFFF;
+    box-shadow: 0 2px 8px 0 rgba(0,0,0,0.1);
+    padding: 10px;
+    margin: 10px;
+}
+.marks {
+    float: right;
+}
+.form-check-input,
+.form-check-label {
+    cursor: pointer;
+}
+.question-options .form-check.option-selected {
+    border-color: #3299ffbf;
+    box-shadow: 0 5px 10px 0 rgba(0,0,0,0.2);
+}
+.question-options label {
+    font-weight: normal;
+    font-size: 16px;
+    color: #5C6D87;
+}
+.btn.btn-quiz {
+    padding: 10px 30px !important;
+    text-transform: uppercase;
+}
+.footer {
+    z-index: 2;
+    background: #fff;
+    bottom: 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,.7);
+    left: 0;
+    position: fixed;
+    padding: 1% 6%;
+    width: 100%;
+}
+.tjBs3 .quiz-time {
+	color: #3398fc;
+	font-size: 22px;
+	font-weight: 600;
+    line-height: 18px;
+    vertical-align: middle;
+}
+@media (max-width: 640px) { 
+    .quiz-card,
+    .quiz-card-alert {
+        height: auto;
+        width: 90%;
+    }
+    .quiz-format {
+        display: block;
+    }
+    .question-options .form-check {
+        display: block;
+        width: 100%;
+    }
+    .question-paper .marks {
+        float: unset;
+    }
+}
+@media (max-width: 812px) { 
+    .LeftNavOpen {
+        height: auto;
+        background-color: #FAFAFA !important;
+    }
+    .lesson .footer {
+        padding: 2% 6%;
+    }
+}
+div#mySidebar {
+    transition: left 5s ease-in-out 4s !important;
+    overflow-y: auto;
+}
+#tmt_test #jlikeToolbar_content {
+    height: 50px;
+}
+.brown-text {
+    font-size: 16px;
+}

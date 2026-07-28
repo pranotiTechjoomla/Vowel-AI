@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="3.0" method="upgrade">
+	<name>com_tjlogin</name>
+	<creationDate>10th Aug 2020</creationDate>
+	<copyright>Copyright (C) 2009 - 2020 Techjoomla. All rights reserved.</copyright>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<author>Techjoomla</author>
+	<authorEmail>extensions@techjoomla.com</authorEmail>
+	<authorUrl>https://techjoomla.com</authorUrl>
+	<version>1.0.0</version>
+	<description>COM_TJLOGIN_XML_DESCRIPTION</description>
+
+	<install>
+		<sql>
+			<file driver="mysql" charset="utf8">sql/install.mysql.utf8.sql</file>
+		</sql>
+	</install>
+	<update>
+		<schemas>
+			<schemapath type="mysql">sql/updates/mysql</schemapath>
+		</schemas>
+	</update>
+
+	<administration>
+		<menu>COM_TJLOGIN</menu>
+		<submenu>
+			<menu link="option=com_tjlogin&amp;view=dashboard" view="dashboard" alt="Dashboard">COM_TJLOGIN_TITLE_DASHBOARD</menu>
+		</submenu>
+		<files folder="administrator">
+			<filename>access.xml</filename>
+			<filename>config.xml</filename>
+			<filename>controller.php</filename>
+			<filename>index.html</filename>
+			<filename>tjlogin.php</filename>
+			<folder>controllers</folder>
+			<folder>helpers</folder>
+			<folder>models</folder>
+			<folder>sql</folder>
+			<folder>views</folder>
+		</files>
+		<languages folder="administrator/languages">
+			<language tag="en-GB">en-GB/en-GB.com_tjlogin.ini</language>
+			<language tag="en-GB">en-GB/en-GB.com_tjlogin.sys.ini</language>
+		</languages>
+	</administration>
+
+	<files folder="site">
+		<filename>controller.php</filename>
+		<filename>index.html</filename>
+		<filename>router.php</filename>
+		<filename>tjlogin.php</filename>
+		<folder>controllers</folder>
+		<folder>helpers</folder>
+		<folder>libraries</folder>
+		<folder>models</folder>
+		<folder>views</folder>
+	</files>
+
+	<languages folder="site/languages">
+		<language tag="en-GB">en-GB/en-GB.com_tjlogin.ini</language>
+	</languages>
+
+	<media destination="com_tjlogin" folder="media">
+		<folder>css</folder>
+		<folder>js</folder>
+		<folder>dist</folder>
+		<file>index.html</file>
+		<filename>package.json</filename>
+		<filename>webpack.common.js</filename>
+		<filename>webpack.dev.js</filename>
+		<filename>webpack.prod.js</filename>
+	</media>
+
+	<config>
+		<fields name="params">
+			<field name="register_show_name" default="1" />
+			<field name="register_show_email" default="1" />
+			<field name="phonenumber_as_username" default="0" />
+			<field name="register_edit_countrycode" default="0" />
+			<field name="default_country_dialcode" default="+91" />
+			<field name="validation_regex" default="^([0|\+[0-9]{1,5})?([7-9][0-9]{9})$" />
+			<field name="login_using_password" default="1" />
+			<field name="login_using_otp" default="0" />
+			<field name="email_verification" default="1" />
+			<field name="otp_verification" default="0" />
+			<field name="dummy_email_pattern" default="{username}@localhost.com" />
+			<field name="auto_login" default="0" />
+			<field name="otp_resend_time" default="60" />
+			<field name="totp_period" default="300" />
+			<field name="totp_length" default="6" />
+		</fields>
+	</config>
+</extension>

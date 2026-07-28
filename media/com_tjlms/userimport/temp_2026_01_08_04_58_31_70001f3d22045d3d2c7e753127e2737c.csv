@@ -1,0 +1,2 @@
+user_match_key,id,firstname,lastname,password,username,email,disable_user?,timezone,add_courses,remove_courses,assignment_start(yyyy-mm-dd),assignment_due(yyyy-mm-dd),add_groups,remove_groups,course_status,course_start_date(yyyy-mm-dd),course_end_date(yyyy-mm-dd),subscription_end_date(yyyy-mm-dd)
+email,,,,,,pranoti.patil@vowellms.com,,,61,,,,,,,2026-01-01,2026-01-31,

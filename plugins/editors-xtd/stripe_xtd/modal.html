@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="ISO-8859-1">
+	<title>Stripe</title>
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+	<script>
+		jQuery(function () {
+			$('#_currencyList').change(function () {
+				$('#_currency').val($('#_currencyList').val());
+			})
+			$('#_variableAmount').change(function () {
+				if (($('#_variableAmount').val() == 'fixed')) {
+					$('#_amount,#_amountlbl').show();
+					$('#_default,#_defaultlbl,#_placeholder,#_placeholderlbl').hide();
+				} else {
+					$('#_amount,#_amountlbl').hide();
+					$('#_default,#_defaultlbl,#_placeholder,#_placeholderlbl').show();
+				}
+			})
+			$('#_variableAmount').change();
+		})
+
+		function insertStripeParent() {
+			if (window.parent) {
+				_description = jQuery('#_description').val();
+				_currency = jQuery('#_currency').val();
+				_variableAmount = jQuery('#_variableAmount').val();
+				_amount = jQuery('#_amount').val();
+				_default = jQuery('#_default').val();
+				_placeholder = jQuery('#_placeholder').val();
+				_returnUrl = jQuery('#_returnUrl').val();
+
+
+				if (_description.trim() == "")
+					alert('Description is required')
+				else if (_currency.trim() == "")
+					alert('Currency is required')
+				else if (_variableAmount.trim() == "fixed" && _amount.trim() == "")
+					alert('Fixed amount is required')
+				else if (isNaN(_amount)) {
+					alert('Amount is not a number, required syntax: 10.50')
+				} else {
+					_description = _description.replace('"', "'");
+					window.parent.insertStripe(prepareStripe(_description, _currency, _variableAmount, _amount, _default, _placeholder, _returnUrl));
+				}
+			}
+		}
+
+		function prepareStripe(_description, _currency, _variableAmount, _amount, _default, _placeholder, _returnUrl) {
+			/*
+			[stripe initialHalfmove=16 autoplayMode=none] [Event"World championship"] [Site"Moscow URS"] [Date"1985.10.15"] [Round"16"] [White"Karpov"] [Black"Kasparov"] [Result"0-1"] 1. e4 c5 2.Nf3 e6 3. d4 cxd4 4.Nxd4 Nc6 5.Nb5 d6 6. c4 Nf6 7. N1c3 a6 8. Na3 d5 9. cxd5 exd5 10. exd5 Nb4 11.Be2 Bc5 12. O-O O-O 13.Bf3 Bf5 14. Bg5 Re8 15.Qd2 b5 16.Rad1 Nd3 17.Nab1 h6 18.Bh4 b4 19.Na4 Bd6 20.Bg3 Rc8 21. b3 g5 22.Bxd6 Qxd6 23. g3 Nd7 24.Bg2 Qf6 25. a3 a5 26. axb4 axb4 27.Qa2 Bg6 28. d6 g4 29.Qd2 Kg7 30. f3 Qxd6 31. fxg4 Qd4+ 32.Kh1 Nf6 33. Rf4 Ne4 34.Qxd3 Nf2+ 35.Rxf2 Bxd3 36.Rfd2 Qe3 37.Rxd3 Rc1 38.Nb2 Qf2 39.Nd2 Rxd1+ 40.Nxd1 Re1+ 0-1 [/stripe]
+			*/
+
+			var amount = ' amount="' + _amount + '"';
+			var ddefault = '';
+			var placeholder = '';
+			if (_variableAmount == 'variable') {
+				amount = '';
+				ddefault = ' default="' + _default + '"';
+				placeholder = ' placeholder="' + _placeholder + '"';
+			}
+
+			return ('{stripe-button ' + amount + ddefault + placeholder + ' currency="' + _currency + '"" returnUrl="' + _returnUrl + '" description="' + _description + '"}');
+		}
+
+		function tryButton() {
+			if (window.parent) {
+				$('.stripe-button-output').hide();
+				_description = jQuery('#_description').val();
+				_currency = jQuery('#_currency').val();
+				_variableAmount = jQuery('#_variableAmount').val();
+				_amount = jQuery('#_amount').val();
+				_default = jQuery('#_default').val();
+				_placeholder = jQuery('#_placeholder').val();
+				_returnUrl = jQuery('#_returnUrl').val();
+				console.debug('_descrip', _description);
+				if (_description.trim() == "")
+					alert('Description is required')
+				else if (_currency.trim() == "")
+					alert('Currency is required')
+				else if (_variableAmount.trim() == "fixed" && _amount.trim() == "")
+					alert('Fixed amount is required')
+				else if (isNaN(_amount)) {
+					alert('Amount is not a number, required syntax: 10.50')
+				} else {
+					_description = _description.replace('"', "'");
+
+					console.debug('_descrip2', _description);
+					var url = '?action=stripebutton_render&description=' + _description + '&currency=' + _currency + '&default=' + _default + '&placeholder=' + _placeholder + '&returnUrl=' + _returnUrl;
+					if (_variableAmount.trim() == "fixed") {
+						url = url + "&amount=" + _amount.trim();
+						jQuery('#fixed-output').text('...').show();
+						jQuery.get(url, function (data, err) {
+							jQuery('#fixed-output').html(data).show();
+						});
+
+					} else {
+
+						jQuery('#variable-output').data('stripeurl', url).show();
+						jQuery("#variable-output button").unbind('click').click(function () {
+							var amount = jQuery("#test_amount").val();
+							if (isNaN(amount)) {
+								alert("Insert a numeric amount such as 12.50 please.");
+							} else {
+								var url = jQuery('#variable-output').data('stripeurl') + "&amount=" + amount + "&default=" + _default + "&placeholder=" + _placeholder + "&returnUrl=" + _returnUrl;
+								console.log('url', url);
+								jQuery.get(url, function (data, err) {
+									jQuery("#variable-output-button").html(data);
+								});
+							}
+						});
+					}
+
+
+				}
+			}
+		}
+
+	</script>
+	<style>
+		body {
+			font-family: sans-serif;
+			background: linear-gradient(112deg, rgba(226, 226, 226, 1) 0%, rgba(219, 219, 219, 1) 50%, rgba(209, 209, 209, 1) 51%, rgba(254, 254, 254, 1) 100%);
+			background-size: 100vw 100vh;
+		}
+
+		label {
+			display: inline-block;
+			width: 150px;
+		}
+
+		input,
+		select {
+			padding: 5px;
+			width: 150px;
+		}
+
+		select {
+			width: 162px;
+		}
+
+		textarea {
+			height: 150px;
+			width: 720px;
+		}
+
+		button.btn {
+			background-color: #468d2f;
+			background-image: linear-gradient(to bottom, #468d2f, #8E918D);
+			color: #FFFFFF;
+			line-height: 22px;
+			text-shadow: none;
+			box-shadow: 1px 1px 1px #808080;
+			display: inline-block;
+			padding: 8px 3rem;
+			text-decoration: none;
+			transition: 1s ease-in-out all;
+		}
+
+		button.btn:hover {
+			background-image: linear-gradient(to bottom, #63c542, #3f3f3f);
+		}
+
+		button.btn.cancel {
+			background-image: linear-gradient(to bottom, #cc943a, #7a5e11);
+		}
+
+		button.btn.cancel:hover {
+			background-image: linear-gradient(to bottom, #ceab74, #413002);
+		}
+
+		button.btn.test {
+			background-image: linear-gradient(to bottom, #3a99cc, #11347a);
+		}
+
+		button.btn.test:hover {
+			background-image: linear-gradient(to bottom, #7bb2cf, #091f4b);
+		}
+
+		.icon-save:before,
+		.icon-cancel:before {
+			font-family: 'Wingdings2';
+			font-style: normal;
+			font-size: 14px;
+		}
+
+		#_currencyList {
+			width: 80px;
+		}
+
+		#_currency {
+			width: 62px;
+		}
+
+		.icon-stripe {
+			background: url(/plugins/system/stripe_button/assets/images/s.png);
+			width: 32px;
+			height: 32px;
+			vertical-align: baseline;
+			display: inline-block;
+			background-size: 100%;
+		}
+
+		.buttons {
+			text-align: center;
+		}
+
+		#variable-output,
+		#fixed-output {
+			display: none;
+
+
+		}
+
+		.stripe-button-output {
+			margin: 0 auto;
+			min-height: 140px;
+			width: 500px;
+			height: 250px;
+
+			padding: 2rem 4rem;
+			/*display:flex;
+			justify-content:center;
+			align-content:center;
+			*/
+		}
+
+		.stripe-button-output {
+
+			background: radial-gradient(ellipse at center, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 50%);
+
+		}
+
+		#_returnUrl {
+			width: 473px;
+		}
+
+		/*.icon-save:before {
+	content:"R";
+}
+.icon-cancel:before {
+	content:"O";
+}*/
+	</style>
+</head>
+
+<body>
+	<h3><i class="icon-stripe"></i>Insert Stripe Payment Shortcode</h3>
+	<form id="stripe-shortcode">
+		<fieldset>
+			<label for="_description">Payment Description</label>
+			<input id="_description" placeholder="Your goods' description" />
+
+			<label for="_currency">Currency</label>
+			<select id="_currencyList">
+				<option value="">-currency-</option>
+				<option value="EUR">Euro</option>
+				<option value="GBP">UK Pound</option>
+				<option value="USD">US Dollars</option>
+
+			</select>
+			<input id="_currency" placeholder="The payment's currency 3-letter code, i.e. EUR, USD, GPB..." />
+		</fieldset>
+		<fieldset>
+			<label for="_variableAmount">Payment type</label>
+			<select id="_variableAmount" value="fixed">
+				<option value="fixed">Fixed price</option>
+				<option value="variable">Variable Amount</option>
+			</select>
+
+			<label for="_amount" id="_amountlbl">Amount</label>
+			<input id="_amount" placeholder="Amount i.e. 10.00" />
+
+			<label for="_default" id="_defaultlbl">Default</label>
+			<input id="_default"
+				placeholder="Default amount text i.e. 10.00 or a string such as 'insert your donation amount'" />
+
+			<label for="_placeholder" id="_placeholderlbl">Placeholder text</label>
+			<input id="_placeholder" placeholder="The text shown in the input box when left empty" />
+		</fieldset>
+		<fieldset>
+
+			<label for="_returnUrl" id="_returnUrllbl">Return Url</label>
+			<input id="_returnUrl" placeholder="Leave empty for current page, or type the url to redirect to after payment" />
+
+		</fieldset>
+
+	</form>
+	<!-- /*
+	 * Plugin to embed a shortcode
+	 *
+	 * Example: {stripe-button amount="12.25" currency="EUR" description="buy you a beer"}
+	 *
+	 */-->
+	<div class="buttons">
+		<button class="btn test" onclick="tryButton();">
+			<span class="icon-save"></span>
+			Try
+		</button>
+		<button class="btn" onclick="insertStripeParent();">
+			<span class="icon-save"></span>
+			Insert
+		</button>
+		<button class="btn cancel" onclick="window.parent.closeBox();">
+			<span class="icon-cancel"></span>
+			Cancel</button>
+	</div>
+	<div id="fixed-output" class="stripe-button-output">
+	</div>
+	<div id="variable-output" class="stripe-button-output">
+		<div class="stripe-button-container">
+			<input type="text" id="test_amount" value="10.00">
+			<button>Click to Pay</button>
+		</div>
+		<div id="variable-output-button">
+
+		</div>
+	</div>
+</body>
+
+</html>

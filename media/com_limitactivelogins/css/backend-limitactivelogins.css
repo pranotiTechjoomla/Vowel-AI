@@ -1,0 +1,168 @@
+/* ======================================================
+ # Limit Active Logins for Joomla! - v1.0.3 (free version)
+ # -------------------------------------------------------
+ # For Joomla! CMS (v3.x)
+ # Author: Web357 (Yiannis Christodoulou)
+ # Copyright (©) 2014-2021 Web357. All rights reserved.
+ # License: GNU/GPLv3, http://www.gnu.org/licenses/gpl-3.0.html
+ # Website: https:/www.web357.com
+ # Demo: https://limitactivelogins.web357.com/
+ # Support: support@web357.com
+ # Last modified: Wednesday 02 June 2021, 11:32:54 AM
+ ========================================================= */
+ 
+a {
+    cursor: pointer;
+}
+
+/* Icons */
+.icon-48-limitactivelogins {
+	background-image: url("../icons/limitactivelogins.png");
+}
+
+/* Notification Boxes (http://www.cssportal.com/blog/css-notification-boxes/) */
+.alert-box {
+	color:#555;
+	border-radius:10px;
+	font-family:Tahoma,Geneva,Arial,sans-serif;font-size:11px;
+	padding:10px 36px;
+	margin:10px;
+}
+.alert-box span {
+	font-weight:bold;
+	text-transform:uppercase;
+}
+.error {
+	background:#ffecec url("../icons/error.png") no-repeat 10px 50%;
+	border:1px solid #f5aca6;
+}
+.success {
+	background:#e9ffd9 url("../icons/success.png") no-repeat 10px 50%;
+	border:1px solid #a6ca8a;
+}
+.warning {
+	background:#fff8c4 url("../icons/warning.png") no-repeat 10px 50%;
+	border:1px solid #f2c779;
+}
+.notice {
+	background:#e3f7fc url("../icons/notice.png") no-repeat 10px 50%;
+	border:1px solid #8ed9f6;
+}
+.dottedUnderline {
+    border-bottom: 1px dotted;
+}
+
+/* Alignment */
+.center {
+    text-align: center;
+}
+
+/**
+ * CPanel icons
+ */
+
+/************* Control Panel *************/
+.table#logList th, 
+.table#logList td {
+    vertical-align: middle;
+}
+td { 
+	word-break: break-all;
+}
+.w357-cpanel-icons {
+    list-style: none;
+    float: left;
+    margin: 0;
+    padding: 0;
+    margin-left: -5px;
+    margin-right: -5px;
+}
+.w357-cpanel-icons li {
+	float: left;
+    margin: 5px;
+
+}
+.w357-cpanel-icons li a {
+	display: block;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: center;
+    width: 110px;
+    height: 85px;
+}
+.w357-cpanel-icons li a:link,
+.w357-cpanel-icons li a:visited,
+.w357-cpanel-icons li a:hover,
+.w357-cpanel-icons li a:active {
+    text-decoration: none;
+}
+
+.w357-cpanel-icons span[class*="icon"] {
+    display: block;
+    min-height: 44px;
+    font-size: 40px;
+    height: auto;
+    line-height: 1;
+    margin: 0 auto 10px 0;
+    width: auto;
+    color: inherit;
+    color: #296A36;
+}
+.w357-cpanel-icons a:hover span[class*="icon"] {
+    color: #4CB663;
+}
+.w357-cpanel-icons li a:hover {
+    border-color: #4CB663;
+}
+.w357-cpanel-icons .icon-new:before {
+	color: #07597A;
+}
+.w357-cpanel-icons .icon-notification:before {
+	color: #ED2939;
+}
+.w357-cpanel-icons .icon-notification-circle:before {
+	color: #FB1C26;
+}
+.w357-cpanel-icons .icon-link:before {
+	color: #43705C;
+}
+.w357-cpanel-icons .icon-bars:before {
+	color: #513661;
+}
+.w357-cpanel-icons .icon-expired:before {
+	color: #7F1424 !important;
+}
+.w357-cpanel-icons .icon-user:before {
+	color: #21435f;
+}
+.w357-cpanel-icons .icon-options:before {
+	color: #21050C;
+}
+.w357-cpanel-icons .icon-book:before {
+	color: #DFDD8A;
+}
+/* stats */
+.w357-cpanel-stats h3 {
+    border-bottom: 1px dotted;
+    margin-bottom: 25px;
+    display: inline-block;
+}
+/* Hide joomla's copyright text in the footer */
+footer.footer {
+    display: none;
+}
+/* Gravatar */
+.w357-gravatar { 
+    max-width: 40px; 
+    margin-right: 10px; 
+}
+
+/* fix responsive issues */
+@media (max-width: 1900px){
+    .w357-col-span.span6 {
+       float: none !important;
+       width: 100% !important;
+       margin-left: 0 !important;
+    }
+}

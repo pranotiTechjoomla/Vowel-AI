@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<social type="apps" group="user">
+	<name>TjCompetency Skills</name>
+	<author>TechJoomla</author>
+	<url>www.techjoomla.com</url>
+	<copyright>Copyright(C)2012-13 TechJoomla</copyright>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<creationDate>18th June 2021</creationDate>
+	<version>1.0.0</version>
+	<description>TjCompetency Skills</description>
+	<core>false</core>
+	<element>tjcompetencyskills</element>
+	<installable>true</installable>
+	<widget>true</widget>
+	<files>
+		<folder>themes</folder>
+		<folder>views</folder>
+		<folder>config</folder>
+		<folder>widgets</folder>
+		<file>tjcompetencyskills.php</file>
+		<file>tjcompetencyskills.xml</file>
+		<file>index.html</file>
+	</files>
+	<languages>
+		<language type="en-GB">en-GB.plg_app_user_tjcompetencyskills.ini</language>
+	</languages>
+	<updates>
+	</updates>
+</social>

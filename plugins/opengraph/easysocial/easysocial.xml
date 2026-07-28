@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension  type="plugin" group="opengraph" method="upgrade" client="site">
+    <name>Open Graph - EasySocial</name>
+    <version>9.1.55</version>
+    <creationDate>2023/11/27</creationDate>
+    <author>SourceCoast | www.sourcecoast.com</author>
+    <authorEmail>support@sourcecoast.com</authorEmail>
+    <authorUrl>http://www.sourcecoast.com</authorUrl>
+    <copyright>Copyright (C) 2010-2023 SourceCoast. All rights reserved.</copyright>
+    <license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+    <description>EasySocial Open Graph and Twitter Card plugin for JFBConnect</description>
+    <files>
+        <filename plugin="easysocial">easysocial.php</filename>
+    </files>
+</extension>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="3.1" type="plugin" group="tjwhatsapp" method="upgrade">
+	<name>plg_tjwhatsapp_twilio</name>
+	<description>PLG_TJWHATSAPP_TWILIO_XML_DESCRIPTION</description>
+	<author>Techjoomla</author>
+	<authorEmail>contact@techjoomla.com</authorEmail>
+	<authorUrl>https:/techjoomla.com</authorUrl>
+	<creationDate>Nov 17, 2022</creationDate>
+	<copyright>Copyright (C) 2009 - 2022 Techjoomla. All rights reserved.</copyright>
+	<license>http:/www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<version>1.0.0</version>
+
+	<files>
+		<filename plugin="twilio">twilio.php</filename>
+		<filename>index.html</filename>
+		<folder>vendor</folder>
+	</files>
+
+	<languages folder="language">
+		<language tag="en-GB">en-GB/en-GB.plg_tjwhatsapp_twilio.ini</language>
+		<language tag="en-GB">en-GB/en-GB.plg_tjwhatsapp_twilio.sys.ini</language>
+	</languages>
+
+	<config>
+		<fields name="params">
+			<fieldset name="basic">
+				<field name="account_sid" type="text"
+					label="PLG_TJWHATSAPP_TWILIO_ACCOUNT_SID_LABEL"
+					description="PLG_TJWHATSAPP_TWILIO_ACCOUNT_SID_DESC"
+					hint="PLG_TJWHATSAPP_TWILIO_ACCOUNT_SID_DESC"
+					default=""
+					class="input-xxlarge"
+					filter="string" />
+				<field name="api_key" type="text"
+					label="PLG_TJWHATSAPP_TWILIO_API_KEY_LABEL"
+					description="PLG_TJWHATSAPP_TWILIO_API_KEY_DESC"
+					hint="PLG_TJWHATSAPP_TWILIO_API_KEY_DESC"
+					default=""
+					class="input-xxlarge"
+					filter="string" />
+				<field name="from" type="text"
+					label="PLG_TJWHATSAPP_TWILIO_FROM"
+					description="PLG_TJWHATSAPP_TWILIO_FROM_DESC"
+					hint="PLG_TJWHATSAPP_TWILIO_FROM_DESC"
+					filter="string" />
+				<field name="allowShortUrl"
+					type="radio"
+					label="PLG_TJWHATSAPP_TWILIO_ALLOW_SHORT_URL"
+					description="PLG_TJWHATSAPP_TWILIO_ALLOW_SHORT_URL_DESC"
+					class="btn-group btn-group-yesno"
+					default="false"
+					>
+					<option value="true">JYES</option>
+			        <option value="false">JNO</option>
+				</field>
+				<field name="messagingServiceid"
+					type="text"
+					label="PLG_TJWHATSAPP_TWILIO_MESSAGE_SERVICE_ID"
+					description="PLG_TJWHATSAPP_TWILIO_MESSAGE_SERVICE_ID_DESC"
+					filter="string"
+					class="input-xxlarge"
+					showon='allowShortUrl:true'/>
+			</fieldset>
+		</fields>
+	</config>
+
+</extension>

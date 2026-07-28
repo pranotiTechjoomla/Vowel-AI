@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset>
+		<!-- <field name="name" type="text" size="40" class="inputbox"
+			label="COM_MULTIAGENCY_MULTIAGENCES_MANAGER_NAME"
+			description="COM_MULTIAGENCY_MULTIAGENCES_MANAGER_NAME"
+			hint="COM_MULTIAGENCY_MULTIAGENCES_MANAGER_NAME"
+			filter="safehtml"
+			required="true" /> -->
+
+		<field name="email" type="text" size="40" class="inputbox validate-email"
+			label="COM_MULTIAGENCY_FORM_LBL_MULTIAGENCY_EMAIL"
+			description="COM_MULTIAGENCY_FORM_DESC_USER_EMAIL"
+			hint="COM_MULTIAGENCY_FORM_DESC_USER_EMAIL"
+			required="true"
+			filter="safehtml" />
+
+		<!-- Added for ES fields -->
+		<field name="first_name" type="text" size="40" class="inputbox"
+			label="COM_MULTIAGENCY_FORM_LBL_MULTIAGENCY_FIRST_NAME"
+			description="COM_MULTIAGENCY_FORM_DESC_FIRST_NAME"
+			hint="COM_MULTIAGENCY_FORM_DESC_FIRST_NAME"
+			filter="safehtml"
+			required="true" />
+
+		<field name="last_name" type="text" size="40" class="inputbox"
+			label="COM_MULTIAGENCY_FORM_LBL_MULTIAGENCY_LAST_NAME"
+			description="COM_MULTIAGENCY_FORM_DESC_USER_LAST_NAME"
+			hint="COM_MULTIAGENCY_FORM_DESC_USER_LAST_NAME"
+			filter="safehtml"/>
+		<!-- End added for ES fields -->
+
+	</fieldset>
+</form>

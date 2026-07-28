@@ -1,0 +1,139 @@
+
+@media (max-width: 991px) {
+	.study-layout {
+		#sp-menu .login-module {
+		   display: none;
+		}
+		.tjmasshead,
+		.sidebar-module_inner {
+			position: relative !important;
+		}
+		.tjBs3 .sidebar-module_inner.fixed,
+		.tjBs3 .fixed-positions .course-body {
+			margin-top: 0;
+		}
+		.tjBs3 .tjlms-course-header .tabs {
+			display: flex;
+		}
+		.tjBs3 .tjlms-course-header .nav-tabs {
+			height: 95px;
+			overflow: scroll;
+		}
+	}
+}
+/*
+@media (min-width: 1200px) {
+	.container {
+		width: 1295px !important;
+	}
+}
+*/
+@media only screen and (max-width: 767px){
+	.study-layout {
+		.tjlms-wrapper .tjlms-filters .input-group.search_courses {
+		  border-bottom: none;
+		}
+		#billing-info-tab .section-billing {
+		  padding: 0 !important;
+		}
+		.tjlms-filters .section-line {
+		  border-right: 0 solid transparent;
+		}
+	}
+}
+@media only screen and (min-device-width: 320px) and (max-device-width: 479px) {
+	.study-layout {
+	  .tjlms-filters #filter-bar input#filter_search, .com_tjlms .tjlms-wrapper #coupon_plan_div input[type=text]{
+			width: 100% !important;
+	  }
+	   #filter-bar .filter_search .search_courses button.btn, .tjlms-filters #filter-bar .filter_search button {
+			width: auto;
+	   }
+	  .btn-medium#coup_button {
+			margin-top: 10px;
+	  }
+	  .com_tjlms .tjBs3 .btn-primary, .btn-primary, .tjBs3 .btn-primary, .btn-danger,.com_tjlms .btn-small {
+			width:100%;
+	  }
+	  #login-modal.sourcecoast {
+			width: 318px !important;
+	  }
+	  .scrollup {
+		   right: 30px;
+		   border: 1px solid #ddd;
+		   background-color: #e1e7ea;
+	  }
+	  .tjBs3 .tjlms-course-header h1 {
+			color: #fff;
+			margin-top: 0;
+			font-size: 25px!important;
+	  }
+	  .tjBs3 .course-body {
+			padding: 10px !important;
+	  }
+	  .tjBs3 .custom-toc {
+			display: block !important;
+	  }
+	}
+}
+@media screen and (max-width: 768px) and (orientation: portrait)  {
+	/*
+	#login-modal.sourcecoast .modal-body {
+		min-height: auto;
+		max-height: unset;
+		overflow-y: auto;
+	}
+	*/
+	.study-layout .tjBs3 .tjlms-course-header h1 {
+		  color: #fff;
+		  margin-top: 0;
+		  font-size: 30px;
+	}
+}
+@media screen and (max-width: 767px) and (orientation: portrait) {
+	.study-layout .tjlms-wrapper .col-xxs-6 {
+		display: block !important;
+		width: 100% !important;
+		padding: 0;
+    }
+}
+@media screen and (max-width: 823px) and (orientation: landscape) {
+	/*
+	#login-modal.sourcecoast .modal-body {
+		min-height: auto;
+		max-height: 265px;
+		overflow-y: auto;
+	}
+	*/
+    .study-layout .tjBs3 .tjlms-course-header h1 {
+      color: #fff;
+      margin-top: 0;
+      font-size: 25px;
+  	}
+}
+@media (min-width: 576px) {
+	.study-layout .tjBs3 .d-sm-inline-flex {
+		display: -webkit-inline-box !important;
+		display: -webkit-inline-flex !important;
+		display: -ms-inline-flexbox !important;
+		display: inline-flex !important;
+	}
+}
+@media screen and (min-width: 992px) {
+	.study-layout {
+		.tjmasshead {
+			height: 340px !important;
+			transition: height 0.5s ease-out;
+		}
+		.tjBs3 {
+			.thumbnail {
+				.pin {
+					.btn.btn-primary {
+						width: 170px;
+					}
+				}
+			}
+		}
+	}
+}
+

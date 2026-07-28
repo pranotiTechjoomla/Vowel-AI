@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="package" version="3" method="upgrade">
+	<name>Stripe Button</name>
+	<author>FasterJoomla</author>
+	<creationDate>January 2019</creationDate>
+ 	<packagename>stripebutton</packagename>
+	 <version>3.7.0</version>
+	 <url>https://www.fasterjoomla.com</url>
+	 <packager>Riccardo Zorn</packager>
+	 <packagerurl>https://www.fasterjoomla.com</packagerurl>
+	 <license>GNU/GPLv2 www.gnu.org/licenses/gpl-2.0.html</license>
+	 <description>Add a Stripe Payment button to your Joomla site</description>
+
+	 <files folder="packages">
+		 <file type="plugin" id="stripe_button" group="system">plg_stripe_button.zip</file>
+		 <file type="plugin" id="stripe_xtd" group="editors-xtd">plg_stripe_xtd.zip</file>
+	 </files>
+
+	<updateservers>
+		<!-- Note: No spaces or linebreaks allowed between the server tags -->
+		<server type="extension" priority="1" name="Stripe Button Update Site">https://www.fasterjoomla.com/?option=com_ars&amp;view=update&amp;task=stream&amp;format=xml&amp;id=13&amp;dummy=stripebutton.xml</server>
+	</updateservers>
+</extension>

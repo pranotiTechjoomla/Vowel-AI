@@ -1,0 +1,483 @@
+/* Lesson View */
+.lesson {
+    background-color: #fff;
+    position: relative;
+}
+.lesson__header {
+    padding: 15px 12px;
+	border-radius: 0 0 5px 5px;
+	background-color: #FFFFFF;
+	box-shadow: 0 3px 5px 0 rgba(96,96,96,0.2);
+}
+.lesson__content,
+.quiz__content {
+    position: relative;
+}
+.lesson__content--inner {
+    margin: 20px 40px;
+}
+.lesson-title,
+h3.lesson-title {
+    display: inline-block;
+	font-size: 18px;
+	font-weight: 300;
+	line-height: 26px;
+}
+.right-panel {
+    float: right;
+}
+.right-panel ul li {
+    text-align: center;
+    margin: 0 5px;
+}
+.small {
+    font-size: 12px;
+}
+.LeftNavOpen {
+    position: absolute;
+    left: 0;
+    top: 0;
+	height: 100vh;
+	width: 338px;
+	border-radius: 0 3px 3px 0;
+	background-color: #FAFAFA;
+    box-shadow: 0 5px 10px 0 rgba(0,0,0,0.1);
+    z-index: 2;
+}
+.tjlms-lesson .tjlms-lesson__playlist-container,
+.tjBs3 .tjlms-lesson .panel {
+	background-color: #FAFAFA;
+}
+.tjBs3 .tjlms-lesson__playlist-container .panel {
+    box-shadow: 0 0px 1px 0px rgba(177, 177, 177, 0.61);
+	border-radius: 0;
+	margin-top: 0 !important;
+}
+.LeftNav__header {
+    padding: 20px 12px;
+    height: 60px;
+}
+.LeftNav-list ul li {
+    padding: 10px 25px 10px 20px;
+}
+.LeftNav-list .accordion-toggle span{
+	color: #424B52;
+    font-size: 14px;
+    text-transform: capitalize;
+    font-weight: 600;
+}
+.disabled {
+    color: #CCCCCC;
+}
+.higlight-title {
+    color: #3299FF;
+}
+.RightNavOpen {
+    position: fixed;
+    right: 0;
+    top: 40%;
+	width: 36px;
+	border-radius: 3px 0 0 3px;
+	background-color: #FAFAFA;
+/*	box-shadow: 0 3px 5px 0 rgba(0,0,0,0.1);*/
+	box-shadow: 0 3px 5px 0 rgba(0, 0, 0, 0.21);
+}
+.RightNavOpen ul li {
+    padding: 7px;
+}
+.RightNavOpen img {
+    width: 22px;
+}
+.tjBs3 #scorm_object {
+    border: none;
+}
+
+#jlikeToolbar .RightNavOpen .toolbar_buttons {
+    padding: 0;
+    cursor: pointer;
+    margin-left: 0;
+    border-right: none;
+    display: block;
+    text-align: center;
+}
+#jlikeToolbar .RightNavOpen .toolbar_buttons.active {
+    background-color: transparent !important;
+    color: #317da7;
+}
+/* The sidebar menu */
+.LeftNav-sidebar {
+    background-color: #fafafa; /* Black*/
+}
+/* The Right sidebar - associate files, notes, comments */
+.LeftNav-sidebar a.closebtn {
+    padding: 28px 8px;
+    text-decoration: none;
+    color: #818181;
+    display: flex;
+    transition: 0.3s;
+    position: fixed;
+    top: 50%;
+    margin-left: -44px;
+    background-color: #fafafa;
+    border: 1px solid #eee;
+    border-right: none;
+}
+.content-box {
+    border: 1px solid #eee;
+    background-color: #fff;
+    padding: 10px;
+    margin-top: 10px;
+}
+.LeftNav-sidebar .nav-tabs > li > span.active,
+.LeftNav-sidebar .nav-tabs > li > span.active:hover,
+.LeftNav-sidebar .nav-tabs > li > span.active:focus {
+    background-color: transparent;
+    border: unset;
+    border-bottom: 2px solid cornflowerblue;
+    padding: 8px 8px;
+}
+.LeftNav-sidebar .nav > li > span {
+    padding: 10px 8px;
+}
+.lesson .lesson__header .fa-thumbs-up:before,
+.lesson .lesson__header .fa-download:before,
+.lesson .fa-star-o:before {
+    font-size: 20px;
+}
+.lesson .fa-edit:before,
+.lesson .fa-pencil-square-o:before,
+.lesson .fa-comments-o:before,
+.lesson .fa-file-text-o:before,
+.lesson .fa-check-circle-o:before {
+    font-size: 18px;
+}
+.lesson .fa-comments-o:before,
+.lesson .fa-pencil-square-o:before,
+.lesson .fa-file-text-o:before {
+    vertical-align: top;
+    color: #337ab7;
+    padding: 3px;
+}
+.lesson .fa-comments-o,
+.lesson .fa-file-text-o {
+    font-size: 10px;
+    vertical-align: super;
+    color: #d11919;
+}
+
+
+/*--- Small devices (iphone landscape and down) --*/
+@media (max-width: 1024px) {
+	.tjBs3 
+	{
+		.LeftNavOpen .lesson-title_wrap {
+			max-width: 130px;
+		}
+		.quiz-format div {
+			font-size: 12px;
+		}
+	}
+}
+@media (max-width: 812px) { 
+	.tjBs3 {
+		.LeftNav-sidebar .nav > li {
+			width: 100%;
+		}
+		.lesson-title {
+			width: 62%;
+		}
+		.toolbar_heading .lesson-title {
+			width: 100%;
+		}
+		.lesson-title,
+		h3.lesson-title,
+		.jlike-comment-author {
+			font-size: 15px;
+		}
+		.test__timer .quiz-time {
+			font-size: 13px;
+		}
+		.quiz-format {
+			display: block;
+		}
+		.active-lessontitle {
+			width: 65%;
+			text-overflow: ellipsis;
+			overflow: hidden;
+			white-space: nowrap;
+		}
+	}
+}
+/* Active Lesson Title */
+@media (max-width: 600px) { 
+    #jlikeToolbar .active-lessontitle{
+        width: 200px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+}
+
+.nav-tabs .lesson-plan-li img{
+	vertical-align: inherit;
+}
+
+.tjlms-wrapper #jlikeToolbar {
+    border-radius: 0 0 5px 5px;
+    background-color: #FFFFFF;
+    box-shadow: 0 3px 5px 0 rgba(96,96,96,0.2);
+    height: auto;
+    border: none;
+}
+.tjBs3 .tjlms-test-section__title {
+	text-transform: uppercase;
+    padding: 30px;
+}
+#tmt_test .tmt-qno {
+    background-color: #3398fc;
+    color: #fff;
+}
+.questions_container .media_image,
+.questions_container .media_video,
+.questions_container .media_audio,
+.questions_container .media_file {
+    padding-left: 0;
+}
+.tjBs3 .test-question__answers-options img {
+    height: 155px;
+}
+.tjBs3 .questions_container {
+    background: #F3F3F3;
+    border: 1px solid #e9e9e9;
+    box-shadow: inset 1px -1px 5px 0px #b1adad;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+#tmt_test .tmt-que-marks, .assessment-param__marks, .tmt-test-review .test-review-q-marks {
+    border: none;
+    font-size: 16px;
+    color: #15426f;
+}
+.attempted_qlist_container--wrapper.slide-panel {
+    background: #fdfdfd;
+    box-shadow: 0px 2px 4px 0px #b1adad;
+    border-radius: 10px;
+}
+.lesson-title_wrap {
+	max-width: 72%;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    display: inline-block;
+    font-weight: 500;
+    font-size: 15px;
+}
+.tjlms-lesson .tjlms-lesson__playlist-container .tjlms-lesson__playlist__lesson,
+.tjlms-lesson .tjlms-lesson__playlist-container,
+.tjBs3 .borderb-none,
+.tjBs3 .tjlms-course-toc .panel-default>.panel-heading+.panel-collapse>.panel-body>.lessons-module_inner:not(:last-child) {
+	border: none;
+}
+.tjlms-lesson {
+    margin-top: 55px;
+}
+@media (min-width: 768px) {
+	.tjlms-lesson .tjlms-lesson__toolbar-content {
+	    border-color: transparent !important;
+		box-shadow: 0 5px 7px 0px rgba(0,0,0,0.1);
+	}
+}
+.tjBs3 .jlike_comment_padding_top img {
+	vertical-align: baseline;
+}
+/*===============* Course  - Discussions Section Tab* ===============*/
+.jlike-comments .jlike_media_body {
+    padding-left: 10px;
+}
+.jlike_comments div.jlike_commentingArea {
+    padding: 20px 10px;;
+}
+#jlikeToolbar .jlike-container .like-snippet-btn.meunlike {
+    color: #123ea2;
+}
+#jlikeToolbar .jlike-container .like-snippet-btn.meundislike {
+    color: #DD3636;
+}
+#jlikeToolbar .jlike-container .like-snippet-btn,
+#jlikeToolbar .jlike-container .like-snippet-btn.meunlike,
+#jlikeToolbar .jlike-container .like-snippet-btn.meundislike {
+    background: none;
+    box-sizing: unset;
+    border: none;
+    font-size: 15px;
+    padding: 0;
+    margin: 0 15px 0px 0px;
+}
+.techjoomla-bootstrap.native-jlike #jlike-container a.melike,
+.techjoomla-bootstrap.native-jlike #jlike-container a.medislike,
+.techjoomla-bootstrap.native-jlike #jlike-container a.meunlike,
+.techjoomla-bootstrap.native-jlike #jlike-container a.meundislike {
+    background: none !important;
+    border: none !important;
+    background-color: unset !important;
+}
+#jlike-container .techjoomla-bootstrap.native-jlike #jlike-container .like-snippet-text {
+    padding-left: 5px;
+    vertical-align: middle;
+    font-weight: 200;
+    font-size: 12px;
+}
+.techjoomla-bootstrap.native-jlike .jlike_count_box:after {
+    content: none !important;
+}
+#jlikeToolbar .toolbar_buttons.bars-top {
+	padding-top: 15px;
+}
+#jlikeToolbar .toolbar_buttons {
+    padding: 5px 16px;
+    border-right: none;
+    text-align: center;
+    margin-left: 0;
+}
+#total_comments {
+	margin-left: 10px;
+}
+/*.discussions {
+    margin: 20px 0 35px;
+}
+.discussion_inner {
+    padding: 20px;
+}
+*/
+.discussions h6 {
+    text-transform: uppercase;
+    font-weight: 600;
+    display: inline-block;
+}
+.discussions hr {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.comment {
+    padding-top: 20px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #eee;
+}
+.panel-title.accordion-toggle a {
+    width: calc(100% - 40px);
+}
+.jlike-comment-author {
+    font-size: 18px;
+    font-weight: 600;
+    color: #656464;
+}
+div.jlike_text_decoration {
+    margin-bottom: 10px;
+}
+div.media.row-fluid.jlike_commentingArea,
+.media.jlike_commentingArea.jlike_commentBox {
+    background: #fff;
+    margin-top: 0;
+    border-top: 1px solid #ffffff;
+}
+.techjoomla-bootstrap.native-jlike .jlike_count_box {	
+    background: transparent;
+    border-color: none;
+    border: none;
+    color: #0a9bfb;
+    font-weight: 500;
+    font-size: 12px;
+}
+.jlike_comments div:not(:first-child).jlike_commentingArea {
+    margin-top: 0;
+    border-top: 1px solid #646e7624;
+}
+.techjoomla-bootstrap.native-jlike .jlike_textarea {
+    background-color: transparent !important;
+    border-bottom: 1px solid #cecece !important;
+    border: none;
+}
+.jlike_comments .media.jlike_commentingArea {
+    margin-left: 0 !important;
+    margin-right: 0;
+    width: 100% !important;
+}
+/* Newly added */
+@media (min-width: 768px) { 
+	.tjlms-lesson__playlist-container.col-sm-3.LeftNavOpen {
+		width: 22%;
+	}
+	.tjlms_lesson__player.tjlms-lesson-player.col-sm-5 {
+		width: 55.666%;
+	}
+	div#mySidebar.col-sm-4 {
+		width: 22.33%;
+	}
+	.tjlms-lesson .tjlms_lesson__player.col-sm-8 {
+		width: 77.666667%;
+	}
+}
+.tjBs3 .nav-tabs > li > a.toolbar_buttons {
+    padding: 10px 8px;
+}
+.techjoomla-bootstrap .jlike-comments-notes .jlike_comments_container .jlike_comments {
+    padding: 10px 0;
+}
+.tjlms-lesson__playlist__lesson .disabled_div,
+.tjlms-lesson__playlist__lesson .disabled_div a{
+	opacity: 0.6;
+	cursor: not-allowed;
+}
+.fs-11 {
+	font-size: 11px;
+}
+.active-lessontitle {
+    width: 80%;
+    text-overflow: ellipsis;
+    font-size: 18px;
+    color: #5C6D87;
+    margin-top: 12px !important;
+    margin-bottom: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+}
+/* Video landscape Issue */
+.mobile{
+    .tjlms-lesson.video{
+        .video-tracking{
+            height:75vh !important;
+         }
+         &.resumeWindow-0{
+            background-color: #000;
+         }
+    }
+}
+.tjBs3 .tjlms-lesson__playlist-container {
+	.tjlms_toc__lesson-title {
+		.lesson-title_wrap {
+			font-size: 13px;
+		}
+	}
+	h5.panel-title {
+		padding: 5px;
+	}
+	a {
+		color: #767677;
+	}
+	a.acess-lesson_div {
+		&:focus,
+		&:hover,
+		&:active {
+			outline: none;
+			background-color: #eef8ff;
+		}
+	}
+	.active a.acess-lesson_div {
+		color: #42A1FF;
+	}
+	.tjlms_toc__lesson-title>a {
+		display: block;
+		width: 100%;
+		padding: 5px 5px 5px 20px;
+	}
+}

@@ -1,0 +1,165 @@
+/* ======================================
+ * 			Scroll to top
+ * ===================================== */
+.scrollToTop {
+  position: fixed;
+  right: 30px;
+  bottom: 30px;
+  display: none;
+  width: 30px;
+  height: 30px;
+  color: #fff;
+  font-weight: bold;
+  font-size: 30px;
+  line-height: 30px;
+  text-align: center;
+  vertical-align: middle;
+  background: $base-color;
+  border: 2px solid #fff;
+  border-radius: 2px;
+  box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+
+/* =======================
+			footer
+========================= */
+footer {
+  .tjbase-footer {
+    background-color: #222;
+    padding: 1.5rem 0;
+    color: #EEEFF4;
+    background-image: url(../../../images/logos/footer-bg-logo.png);
+    background-repeat: no-repeat;
+    background-position: bottom right;
+
+    .footer-menu {
+
+      h5 {
+        font-weight: 700;
+        font-size: $text-lg;
+        line-height: 21px;
+        margin: 0 0 0.5rem 0;
+      }
+
+      .mod-menu {
+        .nav-item {
+          display: inline-block;
+          width: 100%;
+
+          a,
+          span {
+            color: #EEEFF4;
+            text-decoration: none;
+            font-weight: 400;
+            font-size: $text-xs;
+            line-height: 14px;
+            margin-bottom: 0.75rem;
+            display: inline-block;
+
+            &:after {
+              display: inline-block;
+              font: normal normal normal 14px/1 FontAwesome;
+              font-size: inherit;
+              text-rendering: auto;
+              -webkit-font-smoothing: antialiased;
+              content: "\f105";
+              padding: 0 0 0 5px;
+              font-size: 16px;
+              vertical-align: middle;
+            }
+          }
+
+          &.active {
+            a,
+            span {
+              font-weight: 700;
+              font-size: 1rem;
+              text-decoration: underline;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .social-links {
+    .icon {
+      font-size: 1rem;
+      margin-right: 1rem;
+      color: #fff;
+
+      &.facebook:hover {
+        color: #0B81EC;
+      }
+
+      &.twitter:hover {
+        color: #1D9BF0;
+      }
+
+      &.linkedin:hover {
+        color: #0B66C2;
+      }
+
+      &.youtube:hover {
+        color: #FA423B;
+      }
+    }
+  }
+
+  .copyright {
+    background: #000;
+    color: #fff;
+    text-align: center;
+    font-size: $text-xs;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  footer {
+    .social-links {
+      .icon {
+        font-size: 1.125rem;
+        margin-right: 0.75rem;
+      }
+    }
+  }
+}
+
+
+@media screen and (min-width: 1200px) {
+  footer {
+    .tjbase-footer {
+      padding: 2rem 0;
+
+      .footer-menu {
+        h5 {
+          font-size: $text-1-5xl;
+          line-height: 21px;
+          margin: 0 0 1.5rem 0;
+        }
+
+        .mod-menu {
+          .nav-item {
+            a,
+            span {
+              font-size: 0.93rem;
+              line-height: 16px;
+              margin-bottom: 1.5rem;
+            }
+          }
+        }
+      }
+    }
+
+    .social-links {
+      .icon {
+        font-size: 1.25rem;
+        margin-right: 1rem;
+      }
+    }
+    .copyright {
+      font-size: $text-sm;
+    }
+  }
+}

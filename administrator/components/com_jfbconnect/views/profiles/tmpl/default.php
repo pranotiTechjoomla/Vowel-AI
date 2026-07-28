@@ -1,0 +1,48 @@
+<?php
+/**
+ * @package         JFBConnect
+ * @copyright (c)   2009-2023 by SourceCoast - All Rights Reserved
+ * @license         http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL
+ * @version         Release v9.1.55
+ * @build-date      2023/11/27
+ */
+
+defined('_JEXEC') or die;
+
+use Joomla\CMS\Language\Text;
+use Joomla\CMS\HTML\HTMLHelper;
+
+?>
+<div class="sourcecoast ns-bs5">
+
+    <form method="post" id="adminForm" name="adminForm" class="form-horizontal">
+
+        <?php echo Text::_('COM_JFBCONNECT_PROFILES_DESC'); ?>
+        <?php
+        if (count($this->profilePlugins) > 0)
+        {
+            $this->tabsStart('profileTabs', $this->profilePlugins[0]->getName());
+            foreach ($this->profilePlugins as $p)
+            {
+                $this->tabStart('profileTabs', $p->getName(), Text::_($p->getName()));
+                $this->formDisplay($p->getName());
+
+                echo $p->getFieldMappingHtml();
+
+                $this->tabEnd();
+            }
+            $this->tabsEnd();
+        }
+        else
+        {
+            echo Text::_('COM_JFBCONNECT_PROFILES_NO_PROFILE_PLUGINS');
+        }
+        ?>
+
+        <input type="hidden" name="option" value="com_jfbconnect" />
+        <input type="hidden" name="controller" value="profiles" />
+        <input type="hidden" name="task" value="" />
+        <?php echo HTMLHelper::_('form.token'); ?>
+
+    </form>
+</div>

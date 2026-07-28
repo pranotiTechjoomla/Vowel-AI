@@ -1,0 +1,39 @@
+/*=====================================
+ * Default Reset
+ * ====================================*/
+
+body,
+#es,
+#ed {
+    font-family: "Titillium Web" !important;
+    font-size: 16px;
+    line-height: normal;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: #004595;
+}
+
+a.noDecoration:hover,
+a.noDecoration:active,
+a.noDecoration:focus {
+    text-decoration: none;
+}
+
+.decorationOnHover:hover {
+    text-decoration: underline;
+}
+
+.wrapper {
+    width: 100%;
+    height: 100%;
+}
+
+html {
+    overflow-x: hidden;
+}

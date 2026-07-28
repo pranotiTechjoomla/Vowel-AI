@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="3.7.0" type="plugin" group="tjcertificateupload" method="upgrade">
+	<name>PLG_TJCERTIFICATEUPLOAD_TJCERTIFICATEUPLOAD</name>
+	<author>Techjoomla</author>
+	<creationDate>18th May 2026</creationDate>
+	<copyright>Copyright (C) 2014 - 2026 Techjoomla. All rights reserved.</copyright>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<authorEmail>extensions@techjoomla.com</authorEmail>
+	<authorUrl>https://techjoomla.com</authorUrl>
+	<version>1.0.0</version>
+	<description>PLG_TJCERTIFICATEUPLOAD_TJCERTIFICATEUPLOAD_DESC</description>
+
+	<files>
+		<file plugin="tjcertificateupload">tjcertificateupload.php</file>
+		<folder>tmpl</folder>
+	</files>
+
+	<languages folder="language">
+		<language tag="en-GB">en-GB/en-GB.plg_tjcertificateupload_tjcertificateupload.ini</language>
+		<language tag="en-GB">en-GB/en-GB.plg_tjcertificateupload_tjcertificateupload.sys.ini</language>
+	</languages>
+
+	<config name="params">
+		<fields name="params">
+			<fieldset name="basic" label="PLG_TJCERTIFICATEUPLOAD_TJCERTIFICATEUPLOAD_PARAMS_LABEL">
+
+				<field name="plugin_name"
+					type="text"
+					default="Certificate Upload"
+					label="PLG_TJCERTIFICATEUPLOAD_TJCERTIFICATEUPLOAD_PLUGIN_NAME_LABEL"
+					description="PLG_TJCERTIFICATEUPLOAD_TJCERTIFICATEUPLOAD_PLUGIN_NAME_DESC"
+				/>
+
+				<field name="assessment"
+					type="hidden"
+					default="0"
+					label="PLG_TJCERTIFICATEUPLOAD_TJCERTIFICATEUPLOAD_ASSESSMENT_LABEL"
+					description="PLG_TJCERTIFICATEUPLOAD_TJCERTIFICATEUPLOAD_ASSESSMENT_DESC"
+				/>
+
+			</fieldset>
+		</fields>
+	</config>
+
+</extension>

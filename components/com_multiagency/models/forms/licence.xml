@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset addfieldpath="/components/com_multiagency/models/fields">
+		<field name="id"
+			type="hidden"/>
+
+		<field name="ordering" type='hidden'/>
+
+		<field 
+			name="state"
+			default="1"
+			type="hidden"
+		/>
+
+		<field name="checked_out"
+			type="hidden"
+			filter="unset"
+		/>
+
+		<field name="checked_out_time"
+			default="0000-00-00 00:00:00"
+			type="hidden"
+			filter="unset"
+		/>
+
+		<field name="multiagency_id"
+			required="true"
+			type="agencies"
+			label="COM_MULTIAGENCY_FORM_LBL_LICENCE_MULTIAGENCY_ID"
+			description="COM_MULTIAGENCY_FORM_DESC_LICENCE_MULTIAGENCY_ID"
+			hint="COM_MULTIAGENCY_FORM_DESC_LICENCE_MULTIAGENCY_ID"
+		/>
+
+		<field name="course_id"
+			required="true"
+			type="courses"
+			label="COM_MULTIAGENCY_FORM_LBL_LICENCE_COURSE_ID"
+			description="COM_MULTIAGENCY_FORM_DESC_LICENCE_COURSE_ID"
+			hint="COM_MULTIAGENCY_FORM_LBL_LICENCE_COURSE_ID"
+		/>
+
+		<field name="plan_id"
+			required="true"
+			type="plans"
+			label="COM_MULTIAGENCY_FORM_LBL_LICENCE_PLAN_ID"
+			description="COM_MULTIAGENCY_FORM_DESC_LICENCE_PLAN_ID"
+			hint="COM_MULTIAGENCY_FORM_LBL_LICENCE_PLAN_ID"
+		/>
+
+		<field name="total_seats"
+			type="number"
+			onchange="setSeats()"
+			min="0"
+			required="true"
+			label="COM_MULTIAGENCY_FORM_LBL_LICENCE_TOTAL_LIECENCES"
+			description="COM_MULTIAGENCY_FORM_DESC_LICENCE_TOTAL_LICENCES"
+			hint="COM_MULTIAGENCY_FORM_LBL_LICENCE_TOTAL_LIECENCES"
+		/>
+
+		<field name="used_seats"
+			type="number"
+			class="validate-integer-positive"
+			readonly="true"
+			default="0"
+			label="COM_MULTIAGENCY_LICENCES_USED_LICENCES"
+			description="COM_MULTIAGENCY_FORM_DESC_LICENCE_USED_LICENCES"
+			hint="COM_MULTIAGENCY_LICENCES_USED_LICENCES"
+		/>
+
+		<field name="start_date"
+			required="true"
+			type="calendar"
+			class="inputbox validate-licenceDateValidation"
+			label="COM_MULTIAGENCY_FORM_LBL_LICENCE_START_DATE"
+			description="COM_MULTIAGENCY_FORM_DESC_LICENCE_START_DATE"
+			hint="COM_MULTIAGENCY_FORM_LBL_LICENCE_START_DATE"
+			translateformat="true"
+			showtime="true"
+			size="22"
+			filter="user_utc" 
+		/>
+
+		<field name="end_date"
+			required="true"
+			type="calendar"
+			class="inputbox validate-licenceDateValidation"
+			label="COM_MULTIAGENCY_FORM_LBL_LICENCE_END_DATE"
+			description="COM_MULTIAGENCY_FORM_DESC_LICENCE_END_DATE"
+			hint="COM_MULTIAGENCY_FORM_LBL_LICENCE_END_DATE"
+			translateformat="true"
+			showtime="true"
+			size="22"
+			filter="user_utc" 
+		/>
+
+		<field name="status"
+			required="true"
+			type="list"
+			label="COM_MULTIAGENCY_FORM_LBL_LICENCE_STATUS"
+			description="COM_MULTIAGENCY_FORM_DESC_LICENCE_STATUS"
+			hint="COM_MULTIAGENCY_FORM_LBL_LICENCE_STATUS"
+			default="C"
+		>
+			<option value="I">COM_MULTIAGENCY_PSTATUS_INCOMPLETE</option>
+			<option value="C">COM_MULTIAGENCY_PSTATUS_COMPLETED</option>
+		
+		</field>
+
+		<field name="comment" type="textarea"
+			label="COM_MULTIAGENCY_FORM_LBL_LICENCE_COMMENT"
+			description="COM_MULTIAGENCY_FORM_DESC_LICENCE_COMMENT"
+			hint="COM_MULTIAGENCY_FORM_LBL_LICENCE_COMMENT"
+		/>
+	</fieldset>
+</form>

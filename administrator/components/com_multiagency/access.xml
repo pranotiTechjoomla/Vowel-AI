@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<access component="com_multiagency">
+	<section name="component">
+		<action name="core.admin" title="JACTION_ADMIN" description="JACTION_ADMIN_COMPONENT_DESC" />
+		<action name="core.manage" title="JACTION_MANAGE" description="JACTION_MANAGE_COMPONENT_DESC" />
+		<action name="core.create" title="JACTION_CREATE" description="JACTION_CREATE_COMPONENT_DESC" />
+		<action name="core.delete" title="JACTION_DELETE" description="JACTION_DELETE_COMPONENT_DESC" />
+		<action name="core.edit" title="JACTION_EDIT" description="JACTION_EDIT_COMPONENT_DESC" />
+		<action name="core.edit.state" title="JACTION_EDITSTATE" description="JACTION_EDITSTATE_COMPONENT_DESC" />
+		<action name="core.edit.own" title="JACTION_EDITOWN" description="JACTION_EDITOWN_COMPONENT_DESC" />
+		<action name="core.view.all" title="JACTION_VIEW_ALL" description="JACTION_VIEW_ALL_COMPONENT_DESC" />
+		<action name="core.manage.all.licences" title="COM_MULTIAGENCY_MANAGE_ALL_LICENCES" description="COM_MULTIAGENCY_MANAGE_ALL_LICENCES_DESC" />
+		<action name="core.manage.all.agencies" title="COM_MULTIAGENCY_MANAGE_ALL_AGENCIES" description="COM_MULTIAGENCY_MANAGE_ALL_AGENCIES_DEC" />
+		<action name="core.manage.all.agency.user" title="COM_MULTIAGENCY_MANAGE_ALL_AGENCY_USERS" description="COM_MULTIAGENCY_MANAGE_ALL_AGENCY_USERS_DESC" />
+	</section>
+    <section name="multiagency">
+		<action name="core.create" title="JACTION_CREATE" description="JACTION_CREATE_COMPONENT_DESC" />
+		<action name="core.delete" title="JACTION_DELETE" description="JACTION_DELETE_COMPONENT_DESC" />
+		<action name="core.edit" title="JACTION_EDIT" description="JACTION_EDIT_COMPONENT_DESC" />
+		<action name="core.edit.state" title="JACTION_EDITSTATE" description="JACTION_EDITSTATE_COMPONENT_DESC" />
+	<action name="core.edit.own" title="JACTION_EDITOWN" description="JACTION_EDITOWN_COMPONENT_DESC" />
+	</section>
+    <section name="licence">
+		<action name="core.create" title="JACTION_CREATE" description="JACTION_CREATE_COMPONENT_DESC" />
+		<action name="core.delete" title="JACTION_DELETE" description="JACTION_DELETE_COMPONENT_DESC" />
+		<action name="core.edit" title="JACTION_EDIT" description="JACTION_EDIT_COMPONENT_DESC" />
+		<action name="core.edit.state" title="JACTION_EDITSTATE" description="JACTION_EDITSTATE_COMPONENT_DESC" />
+	<action name="core.edit.own" title="JACTION_EDITOWN" description="JACTION_EDITOWN_COMPONENT_DESC" />
+	</section>
+
+</access>

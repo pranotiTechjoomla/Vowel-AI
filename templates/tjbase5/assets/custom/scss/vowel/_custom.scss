@@ -1,0 +1,639 @@
+.fs-13 {
+  font-size: 13px;
+}
+.pl-5 {
+	padding-left: 5px !important;
+}
+.vowel-dashboard{
+	background-color: #fff;
+    border-radius: 5px;
+    padding-top: 15px;
+    padding-bottom: 10px;
+}
+.vowel-dashboard .dashboard-widget-row-1 .col-xs-4:nth-child(2){
+border-left:1px solid #f5f6fc;
+border-right:1px solid #f5f6fc;
+}
+.vowel-dashboard .widget-data{
+	border: 0;
+    box-shadow: none;
+}
+.vowel-dashboard .widget-data .widget-title{
+	display: none;
+}
+.pl-5 {
+	padding-left: 5px !important;
+}                              
+.home .tjbase-mainbodyblock {
+    padding-top: 60px;
+}
+.view-course .tjbase-mainbodyblock,
+.view-event .tjbase-mainbodyblock {
+    padding-bottom: 50px;
+}
+.tjbase-header {
+    padding: 8px 0;
+}
+
+@media screen and (min-width: 768px) {
+ 	.eventDetails-body {
+ 	   margin-top: 0 !important;
+	}
+}
+#tjlms_pin_container,
+.jt-pin-container,
+.content-slider{
+   justify-content: left;
+    height: auto !important;
+}
+@media (max-width: 812px) { 
+	#tjlms_pin_container,
+   .jt-pin-container,
+   .content-slider{
+      justify-content: center !important;
+  	}
+  	.small-xs {
+		font-size: 10px !important;
+	}
+}
+@media (min-width: 768px) {
+	.form-horizontal .control-label {
+		text-align: left;
+	}
+    .filter_search .btn-custom-small {
+      padding: 2px;
+      background-color: transparent;
+      color: #3398fc;
+      margin-left: -18px;
+ 	}
+ 	  /* Filter Search */
+	  #filter-bar{
+		.filter_search{
+		  #filter_search{
+			padding-right: 25px;
+		  }
+		  .filter-search-btn{
+			.btn{
+			  position: absolute;
+			  right:0;
+			  top:0px;
+			  z-index: 100;
+			  outline: none !important;
+			  box-shadow: none !important;
+			}
+		  }
+		}
+	  }
+	.short_desc.social_sharing_enable{
+		height: 24px;
+		overflow: hidden;
+	    width: 95%;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+	}
+}
+.chzn-container#limit_chzn {
+    width: auto !important;
+}
+.view-lesson {
+	overflow: hidden;
+}
+.tjBs3 #annotation-list .nav-tabs li {
+    display: inline-block;
+    width: auto;
+}
+#jlikeToolbar.resumeWindowPage .toolbar_buttons:not([data-js-attr="jlikeToolbar-close"]):not([data-js-attr="tjlms-lesson__playlist-toggle"]) {
+    display: block;
+}
+
+#tmt-page-selection .pagination>li>a {
+    padding: 2px 12px;
+}
+.jlike_cancel_btn {
+    margin-right: 5px !important;
+}
+.tjlms-lesson .tjlms_event-as-lesson {
+    overflow: scroll !important;
+    height: 100vh;
+}
+
+.cat {
+    max-width: 160px;
+    width: auto !important;
+    white-space: nowrap;
+	float: left;
+    width: inherit;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+div#filter_day_chzn {
+    display: inline-block !important;
+}
+iframe {
+    width: 100%;
+}
+#mobileFilter button.btn-clear {
+    padding: 2px 8px;
+    top: 0px;
+}
+#mobileFilter button.btn-clear:focus {
+    outline: none;
+    box-shadow: none;
+}
+.techjoomla-bootstrap.native-jlike .jlike_display_block {
+    display: flow-root;
+}
+.techjoomla-bootstrap.native-jlike .jlike_textarea {
+    padding: 5px 2px;
+    font-size: 18px;
+}
+
+/* Bug #156855 : Course TOC > Lesson "Expired" should be properly aligned. */
+
+.tjBs3 button.close {
+	padding: 0 10px;
+}
+.tjlms-toc-popover,
+.tjlms-toc-content {
+	display: inline;
+}
+.tjlms-wrapper .popover-content button {
+    height: auto;
+}
+
+/* MM */
+
+.tjbase-wrapper{
+    /* padding-top:55px; */
+    @include respond-below(sm) {
+      padding-top: 36px;
+    }
+    .header-fix{
+      top:0;
+      z-index: 999;
+    }
+  }
+
+  .home{
+    &.view-courses,
+    &.view-dashboard,
+    &.view-events
+    {
+      .tjbase-breadcrumb{
+        display: none !important;
+      } 
+    }
+  }
+
+  .view-course,
+  .view-event{
+    #breadcrumb{
+      z-index: 998;
+      .breadcrumb{
+          margin-top:10px;
+          top:55px;
+          @include respond-below(sm) {
+            top:36px;
+          }
+      }
+    }
+  }
+
+  /* Search Attendee tab search input */
+  .searchAttendee{
+    input{
+      margin-bottom: 10px;
+    }
+  }
+  #eventAttender{
+    td{
+      vertical-align: middle;
+    }
+  }  
+  /* Guest Login/registration popup issue */
+  .view-login.guest.mobile .sbox-content-iframe#sbox-content iframe{
+    width:100%;
+  }
+  .view-registration.guest.mobile .tjbase-content-top{
+    margin-top:85px;
+  }
+  .view-login.guest.mobile .tjbase-content-top{
+     margin-top:15px;
+  }
+  .view-login.guest.mobile #sbox-window{
+    left: 50% !important;
+    transform: translateX(-50%);
+  }
+  .col-10{
+    width:100%;
+  }
+  
+/* Login Header Background Color */
+.view-login{
+  .tjbase-header,.tjbase-wrapper{
+    background: transparent !important;
+  }
+}
+
+/* View Profile */
+.view-profile{
+  .checkboxes{
+    padding-left: 20px;
+    padding-bottom: 20px;
+  }
+  .radio input[type="radio"]{
+    margin-left: 0;
+  }
+  .radio label{
+    padding-right: 10px;
+  }
+  legend{
+    padding-top: 15px;
+    margin-bottom: 0px;
+  }
+}
+
+/* Temp Css Need to be removed in the future MM */
+.h3, h3, .tjBs3 .h3, .tjBs3 h3 {
+  font-size: 18px;
+}
+.vowel-dashboard .widget-data {
+  border: 0 !important;
+  box-shadow: none !important;
+}
+@media (min-width: 1200px){
+html .container, .tjBs3 .container {
+  // width: 1024px !important;
+  width: 1128px;
+}
+}
+@media (min-width: 1440px){
+  html .container, .tjBs3 .container {
+    // width: 1024px !important;
+    width: 1140px;
+  }
+  }
+.tjlmspin__caption_desc {
+  height: 82px;
+  overflow: hidden;
+}
+
+#jtwrap #adminForm .fa{
+  font-size: inherit;
+  margin-top: 0;
+  margin-left: 0;
+}
+.searchinputBox .events__search--buttons {
+  position: absolute;
+  right: 4px;
+  top: 7px;
+}
+@media (max-width: 812px){
+.vowel-dashboard .col-xs-4 {
+  width: 100% !important;
+}}
+
+@media (min-width: 768px){
+.tjlms_lesson__player.tjlms-lesson-player.col-sm-5 {
+  width: 52.666% !important;
+}}
+
+.tjBs3 .btn {
+  // font-weight: bold !important;
+  // font-size: 12px !important;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 24px;
+}
+.tjlmspin__caption_desc, .jtpin__caption_desc {
+  word-break: break-all;
+}
+
+/* Added 01 Aug -jlike-comments lesson-sidebar view changes */
+.likes form div {
+    font-size: 13px;
+    list-style: 22px;
+    color:#576A75 ;
+}
+.jlike_comment_time {
+    font-size: 12px;
+}
+
+body.body-hidden {
+	overflow-x: hidden !important;
+}
+body.body-unset {
+	overflow-x: unset !important;
+}
+
+.tjBs3 a.btn-course.disabled {
+    pointer-events: visiblestroke;
+}
+.comment-sup {
+	font-size: 7px;
+    position: absolute;
+    top: -8px;
+    right: 0;
+}
+#shika_vimeoplayer iframe {
+    width: 100% !important;
+}
+.tjBs3 .nav-tabs > li > a.toolbar_buttons {
+    padding: 10px 8px;
+}
+.jlike-comments-notes .jlike-comments .jlike_media_body {
+    padding-left: 0;
+}
+.techjoomla-bootstrap .jlike-comments-notes .jlike_comments_container .jlike_comments {
+    padding: 10px 0;
+}
+.tjBs3 .plain-toc-page .long_desc {
+    font-size: 14px;
+}
+.tjBs3 .plain-toc-page .tabs .panel-title {
+  color: #333;
+}
+.lesson_tick {
+    position:relative;
+    font-size: 10px;
+    top: 2px;
+}
+
+.tjBs3 .plain-toc-page .long_desc {
+    font-size: 14px;
+}
+.tjBs3 .plain-toc-page .tabs .panel-title {
+  color: #333;
+}
+.tjBs3 .plain-toc-page .panel-heading .panel-title>span, 
+.tjBs3 .tjlms-lesson__playlist-container .panel-heading .panel-title>span {
+    line-height: 20px;
+}
+
+/* Card listing fixes */
+.tjlmspin__caption_desc, .jtpin__caption_desc {
+    word-break: break-word !important;
+}
+.course-date span.field-value {
+    font-weight: 700;
+}
+.tjlms-lesson .tjlms-lesson__playlist-container {
+    box-shadow: 0px -3px 1px 1px #eee;
+}
+
+/* Shika editor scoll fixes */
+.editor-cover {
+	height: 100vh;
+    overflow-y: scroll;
+}
+
+/* pin fixes */
+.tjBs3 .thumbnail {
+    box-shadow: 0px 1px 5px 0 rgba(0, 0, 0, 0.11);
+}
+.tjBs3 .pin {
+    padding: 0 12px;
+}
+.pin__image {
+    border-bottom: 1px solid #f3f3f3;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+.cat {
+    color: #2b5e93;
+    border: 1px solid #dfe0e1;
+}
+.tjBs3 .basic-pin .pin__body--lesson {
+    font-size: 12px;
+    line-height: 16px;
+}
+.owl-pins-carousel .pin {
+    margin-top: 10px;
+    padding: 0 !important;
+}
+.module-header h3 {
+    font-weight: 700;
+}
+.pin__image {
+    border-bottom: 1px solid #f3f3f3;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+.ongoing-programs .pin.basic-pin.ongoing-sliderpin .pin__title {
+    height: 60px;
+}
+
+/* Course Tags CSS -version-34 */
+.course_tags div {
+    background: #faf8f8;
+    padding: 0 5px;
+    color: #8b9fa5;
+    border: 1px solid #8b9fa5;
+    margin: 0 2px;
+    max-width: 80px !important;
+    display: inline-block;
+    height: 20px;
+    overflow: hidden;
+    word-break: break-all;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+.course_tags {
+    position: absolute;
+    bottom: 0;
+    background-color: #e6e7e9;
+    z-index: 3;
+    width: 100%;
+    padding: 5px 5px 0px 2px; 
+}
+.thumbnail .course_tags div {
+    background: #fff;
+    color: #2b5e93;
+    position: relative;
+    padding: 2px 10px;
+    border-radius: 10px;
+    font-size: 10px;
+    font-weight: 500;
+    max-width: 95px !important;
+}
+.tjbase-headermenu .d-none{
+  display: block!important;
+}
+/* Resposnive Fixes */
+@media (max-width: 812px) {
+  .tjBs3 .course-image {
+     width: auto !important;
+  }
+  .filter_search .btn-custom-small {
+    padding: 2px;
+    background-color: transparent;
+    color: #3398fc;
+    margin-left: -18px;
+  }
+  .tjBs3 .tabs .nav>li, .course_tabs-fix.nav-tabs>li {
+    text-align: left;
+  }
+  .nav {
+    display: inline;
+  }
+  .tjbase-headermenu .d-none{
+    display: none!important;
+  }
+
+}
+@media (max-width: 767px) {
+	.btn.tabs-btn, .btn.btn-primary, .btn.btn-danger, .course-plans .btn {
+		min-width: auto !important;
+	}
+	.tjBs3 .d-flex.mobile-sticky-button {
+		height: auto !important;
+	}
+	.order-invoice .panel.panel-default {
+		padding: 0;
+	}
+}
+#es.is-mobile .es-navbar {
+    z-index: 99 !important;
+}
+.fc-toolbar.fc-header-toolbar div {
+    margin-bottom: 5px;
+}
+#search_client_chzn.chzn-container {
+    width: 120px !important;
+    margin-left: 10px;
+}
+#list_limit_chzn {
+ 	width: 65px !important; 
+}
+.view-coupons .chzn-container, 
+.view-reports .chzn-container, 
+.view-certificates .chzn-container, 
+.view-assessments .chzn-container {
+    width: 165px !important;
+}
+@media (min-width: 768px) {
+	.tjlms-lesson.assesslesson .tjlms_lesson__player.col-sm-8 {
+		width: 66.66666667%;
+	}
+}
+.categories-list{
+.moduletable {
+  border: 1px solid #ccc;
+  padding: 25px 15px;
+}
+
+}
+.tjlms-wrapper .list-group-item.has-children i.fa {
+  position: absolute;
+  top: 15px;
+  right: 0px;
+  cursor: pointer;
+}
+.extended-toc .lesson-plan {
+  padding: 32px;
+  border: 1px solid #ccc;
+  margin-left: 0px;
+}
+.tab-pane {
+.overview-main-container {
+  border: 1px solid #ccc;
+  padding: 32px;
+  border-radius: 10px;
+}
+.overview__inst {
+  border: 1px solid #ccc;
+  padding: 32px 24px;
+  border-radius: 10px;
+}
+}
+.courseComment {
+  border: 1px solid #D3DEDE;
+  padding: 24px;
+}
+
+.detail-subtext {
+  font-size: 13px;
+  line-height: 22px;
+  font-weight: 600;
+  color: #859EAD;
+}
+.detail-subtext-small {
+  font-size: 13px;
+  line-height: 22px;
+  font-weight: 400;
+  color: #859EAD;
+}
+.lesson-list-box {
+  border: 1px solid #CDDBE4;
+  padding: 24px 16px;
+}
+.table {
+  border: 1px solid #CDDBE4;
+
+tbody>tr>td {
+  vertical-align: middle;
+  font-weight: 400;
+  color: #6C8493;
+  line-height: 22px;
+  font-size: 13px;
+  padding: 10px;
+}
+thead>tr>th {
+  padding: 16px;
+  vertical-align: middle;
+}
+a {
+  color: #4C5C67;
+}
+
+}
+.view-trainingrecord .add-record {
+  border: 1px solid #CDDBE4;
+  padding: 12px 16px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+.form-control {
+  height: 45.2px;
+}
+.input-append {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  width: 100%;
+}
+label {
+  color: #6C8493;
+  font-size: 12px;
+  font-weight: 500 !important;
+}
+.form-control {
+  font-size: 0.8rem;
+}
+.add-record .header {
+  color: #005C99;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 36px;
+}
+.tjlms-lesson .tjlms-lesson__playlist-container {
+  background: #fff!important;
+}
+.techjoomla-bootstrap .jlike_textarea {
+  border: 1px solid #CDDBE4 !important;
+}
+@media screen and (max-width: 480px) {
+  .extended-toc .lesson-plan {
+    padding: 5px;
+  }
+  .lesson-list-box {
+    padding: 10px 3px;
+  }
+  .tabs-lesson_inner {
+    display: flex;
+    flex-direction: column;
+  }
+}

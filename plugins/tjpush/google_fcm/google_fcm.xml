@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="3.1" type="plugin" group="tjpush" method="upgrade">
+	<name>plg_tjpush_google_fcm</name>
+	<description>PLG_TJPUSH_GOOGLE_FCM_XML_DESCRIPTION</description>
+	<author>Techjoomla</author>
+	<authorEmail>contact@techjoomla.com</authorEmail>
+	<authorUrl>https:/techjoomla.com</authorUrl>
+	<creationDate>Jun 8, 2020</creationDate>
+	<copyright>Copyright (C) 2009 - 2019 Techjoomla. All rights reserved.</copyright>
+	<license>http:/www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<version>1.0.0</version>
+
+	<files>
+		<filename plugin="google_fcm">google_fcm.php</filename>
+		<filename>composer.json</filename>
+		<filename>composer.lock</filename>
+		<filename>index.html</filename>
+		<folder>fields</folder>
+		<folder>service_account_key</folder>
+		<folder>vendor</folder>
+	</files>
+
+	<languages folder="language">
+		<language tag="en-GB">en-GB/en-GB.plg_tjpush_google_fcm.ini</language>
+		<language tag="en-GB">en-GB/en-GB.plg_tjpush_google_fcm.sys.ini</language>
+	</languages>
+
+	<config>
+		<fields name="params">
+			<fieldset name="basic" addfieldpath="/plugins/tjpush/google_fcm/fields">
+				<field name="fcm_project_id" type="text" label="PLG_TJPUSH_GOOGLE_FCM_PROJECT_ID" description="PLG_TJPUSH_GOOGLE_FCM_PROJECT_ID_DESC" hint="PLG_TJPUSH_GOOGLE_FCM_PROJECT_ID_DESC" />
+				<field name="fcm_service_account_json" type="serviceaccount" label="PLG_TJPUSH_GOOGLE_SERVICE_ACCOUNT_JSON" description="PLG_TJPUSH_GOOGLE_SERVICE_ACCOUNT_JSON_DESC" hint="PLG_TJPUSH_GOOGLE_SERVICE_ACCOUNT_JSON_DESC" class="input-xxlarge validate-json"
+				rows="10"/>
+			</fieldset>
+		</fields>
+	</config>
+
+</extension>

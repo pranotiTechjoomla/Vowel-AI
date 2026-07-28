@@ -1,0 +1,204 @@
+.study-layout {
+	.fs-15 {
+		font-size: 15px !important;
+	}
+	.word-break {
+		word-break: break-word;
+	}
+	.text-shadow-grey {
+		text-shadow: 0 1px 0 #b9b2b2;
+	}
+	.tjBs3 .text-green {
+		color: #9BBE28 !important;
+	}
+	.tjBs3 .pt-0 {
+		padding-top: 0px !important;
+	}
+	.cursor-pointer {
+		cursor: pointer;
+	}
+	.green_line {
+		border-right: 5px solid rgba(159, 197, 51, 1);
+	}
+	.classes_cover {
+		padding-top: 30px;
+		padding-bottom: 22px;
+	}
+	.page_listno {
+		font-size: 21px;
+		letter-spacing: 0.05em;
+		color: #58A152;
+		float: right;
+		text-align: right;
+		font-weight: 500;
+		font-family: Oswald, sans-serif;
+	}
+	.lh-normal {
+		line-height: normal;
+	}
+	.width-100 {
+		width: 100%;
+	}
+	.borderb-grey {
+	  border-bottom: 1px solid #eee;
+	}
+	.text-upper {
+		text-transform: uppercase;
+	}
+	.border-r{
+		border-right: 1px solid #232323;
+	}
+	.tjBs3 .bg-lightgrey {
+		background-color: #C8CDB9;
+		border: 2px solid #C8CDB9;
+	}
+	.status-failed {
+	  color: #c73330;
+	}
+	.mt-5 {
+		margin-top: 5px !important;
+	}
+	.mt-15 {
+		margin-top: 15px !important;
+	}
+	.visible-hidden {
+	  visibility: hidden;
+	}
+	.fs-14 {
+		font-size: 14px;
+	}
+	.long_desc,
+	.user_status,
+	.fs-12 {
+		font-size: 12px;
+	}
+	.text-blue {
+		color: #4690B3;
+	}
+	.text-darkgrey {
+		color: #484848;
+	}
+
+	/* CATEGORY TJLMS */
+	.tjlms-categories.pixel-categories .list-group-item {
+		padding: 4px 15px;
+		font-weight: 500;
+		font-size: 15px;
+	}
+	.pixel-categories .list-group .text-muted {
+		color: #282828;
+		font-weight:500 !important;
+	}
+	.tjlms-categories.pixel-categories .list-group-item a {
+		font-weight:600;
+	}
+	.tjlms-wrapper.pixel-categories .list-group-item:not(:first-child) {
+		border: none!important;
+	}
+	.pixel-categories.panel-default>.panel-heading {
+		color: #333;
+		background-color: #fff; 
+		border-color: transparent; 
+		border-top: 1px solid #ddd;
+	}
+	.pixel-categories.panel {
+		border: none;
+	}
+	.pixel-category>h3{
+		margin-top: 0;
+		padding: 0 12px;
+		font-size: 20px;
+		font-weight: 600;	
+	}
+	.pixel-categories .course_block_title {
+		font-size: 16px;
+	}
+
+	/* SCROLL AND LINKING CSS */
+
+	.scrollup {
+		width: 40px;
+		height: 40px;
+		position: fixed;
+		bottom: 62px;
+		right: 100px;
+		display: none;
+		z-index: 999;
+	}
+	.scrollup {
+		border: none;
+		background-color: #e1e7ea;
+	}
+	.scrollup:before {
+		font-size: 40px;
+		font-weight: 500;
+		color: #9FC533;
+	}
+	.scrollup:hover {
+		background-color: #e1e7ea;
+	}
+}
+
+/* BUTTON, INPUT, ELEMENTS BASIC STYLING */
+.study {
+	.tjlms-wrapper input[type=text],
+	.tjlms-wrapper .search_btnright button.btn,
+	#filter-bar .filter_search .search_courses button.btn,
+	#filter-bar .filter_search .search_courses .btn-primary:active,
+	#filter-bar .filter_search .search_courses .btn-primary:hover {
+		height: 48px;
+		background: transparent !important;
+		border: 2px solid #eee;
+		border-left: none;
+		color: #000;
+		padding: 14px;
+	}
+	.tjlms-wrapper input[type=text] {
+		border: 2px solid #eee;
+	}
+	.chzn-container-single .chzn-single ,
+	.chzn-container-active.chzn-with-drop .chzn-single,
+	.chzn-container.chzn-with-drop .chzn-drop {
+		color: #000;
+		font-weight: 500;
+		font-size: 15px;
+	}
+	.chzn-container-single .chzn-single {
+		border: 1px solid transparent;
+		background: transparent !important;
+	}
+	.chzn-container-active.chzn-with-drop .chzn-single,
+	.chzn-container.chzn-with-drop .chzn-drop {
+		border: 1px solid #eee !important;
+	}
+}
+
+/* Pins - Ribbon CSS */
+	.price-ribbon {
+		position: relative;
+		padding: 5px 5px;
+		
+		>span {
+		  /*  padding: 2px 18px; */
+			padding: 5px 8px 5px 18px;
+			color: #fff;
+			vertical-align: unset;
+			text-transform: uppercase;
+			font-size: 11px;
+		}
+	}
+	.price-ribbon:before {
+		content: "";
+		position: absolute;
+		display: block;
+		/* bottom: -5px; */
+		width: 100%;
+		border: 1em solid #4690b2;
+		z-index: -1;
+		left: 0em;
+		border-right-width: 3.5em;
+		border-left-color: transparent;
+		margin: 0em;
+		top: 0px;
+		text-align: right;
+	}

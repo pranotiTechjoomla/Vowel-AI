@@ -1,0 +1,14 @@
+[
+	{
+        "title": "dashboard-visited-block",
+        "position": "middle-top-content",
+        "access": "1",
+        "content": "<div class='span3 bg-white online-training p-5 mb-20'><div class='d-flex flex-row'><img src='../administrator/templates/vowel/images/icons/25-Online.png' alt='' /><div class='visited-name mt-15 ml-5'><a href='index.php?option=com_tjlms&amp;view=courses'>ONLINE TRAINING</a></div></div></div><div class='span3 bg-white online-training p-5 mb-20'><div class='d-flex flex-row'><img src='../administrator/templates/vowel/images/icons/18-classroom.png' alt='' /><div class='visited-name mt-15 ml-5'><a href='index.php?option=com_jticketing&amp;view=events'> CLASSROOM TRAINING </a></div></div></div><div class='span3 bg-white online-training p-5 mb-20'><div class='d-flex flex-row'><img src='../administrator/templates/vowel/images/icons/21-Manage.png' alt='' /><div class='visited-name mt-15 ml-5'><a href='index.php?option=com_tjlms&amp;view=manageenrollments'> MANAGE ENROLLMENT </a></div></div></div><div class='span3 bg-white online-training p-5 mb-20'><div class='d-flex flex-row'><img src='../administrator/templates/vowel/images/icons/27-Reports.png' alt='' /><div class='visited-name mt-15 ml-5'><a href='index.php?option=com_tjlms&amp;view=reports&amp;reportToBuild=userreport'> REPORTS </a></div></div></div>"
+    },
+    {
+        "title": "Top Menu",
+        "position": "content-above1",
+        "access": "3",
+        "content": "<nav class='navbar navbar-default'><ul class='nav navbar-nav navbar-left'><li class='active'>MOST VISITED PAGES  <img src='../administrator/templates/vowel/images/icons/arrow-top.png' alt='' /></li><li><a href='index.php?option=com_jticketing&amp;view=events'>TICKETING </a></li><li><a href='index.php?option=com_tmt&amp;view=questions'>QUESTION BANK </a></li><li><a href='index.php?option=com_categories&amp;extension=com_tjlms'>CREATE COURSE CATEGORY </a></li><li><a href='index.php?option=com_tjreports&amp;view=reports&amp;reportId=1'>REPORTS </a></li><li><a href='index.php?option=com_tjlms&amp;view=courses'>MANAGE EXISTING COURSE </a></li></ul> </nav>"
+    }
+]

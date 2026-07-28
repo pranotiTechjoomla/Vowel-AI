@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="2.5.0" type="plugin" group="api" method="upgrade">
+	<name>Api - vowelaimodel</name>
+	<version>1.6</version>
+	<creationDate>22 July 2015</creationDate>
+	<author>Techjoomla</author>
+	<authorEmail>extensions@techjoomla.com</authorEmail>
+	<authorUrl>www.techjoomla.com</authorUrl>
+	<copyright>Techjoomla. All rights reserved.</copyright>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<description>This plugin is for content Request</description>
+
+	<files>
+		<filename plugin="vowelaimodel">vowelaimodel.php</filename>
+		<folder>vowelaimodel</folder>
+	</files>
+
+	<languages>
+		<language tag="en-GB">en-GB.plg_api_vowelaimodel.ini</language>
+		<language tag="en-GB">en-GB.plg_api_vowelaimodel.sys.ini</language>
+	</languages>
+
+	<config>
+		<fields name="params">
+			<fieldset name="basic" label="PLG_API_VOWELAIMODEL_FIELDSET_LABEL">
+				<field
+					name="llmmodel"
+					type="list"
+					label="PLG_API_VOWELAIMODEL_LLM_MODEL_LABEL"
+					description="PLG_API_VOWELAIMODEL_LLM_MODEL_DESC"
+					default="gemini">
+					<option value="gemini">Gemini</option>
+					<option value="openai">OpenAI</option>
+				</field>
+
+				<field
+					name="llmmodelkey"
+					type="text"
+					label="PLG_API_VOWELAIMODEL_LLM_MODEL_KEY_LABEL"
+					description="PLG_API_VOWELAIMODEL_LLM_MODEL_KEY_DESC"
+					required="true"
+				/>
+
+				<field
+					name="dbindexname"
+					type="text"
+					label="PLG_API_VOWELAIMODEL_INDEX_NAME_LABEL"
+					description="PLG_API_VOWELAIMODEL_INDEX_NAME_DESC"
+					required="true"
+				/>
+
+				<field
+					name="pineconeApiKey"
+					type="text"
+					label="PLG_API_VOWELAIMODEL_PINECONE_KEY_LABEL"
+					description="PLG_API_VOWELAIMODEL_PINECONE_KEY_DESC"
+					required="true"
+				/>
+			</fieldset>
+
+			<!-- New Micro Learning Config -->
+			<fieldset name="microlearning" label="PLG_API_VOWELAIMODEL_MICROLEARNING_FIELDSET_LABEL">
+				<field
+					name="image_folder"
+					type="text"
+					label="PLG_API_VOWELAIMODEL_IMAGE_FOLDER_LABEL"
+					description="PLG_API_VOWELAIMODEL_IMAGE_FOLDER_DESC"
+					required="false"
+				/>
+
+				<field
+					name="region"
+					type="text"
+					label="PLG_API_VOWELAIMODEL_REGION_LABEL"
+					description="PLG_API_VOWELAIMODEL_REGION_DESC"
+					required="false"
+				/>
+
+				<field
+					name="llm_provider"
+					type="list"
+					label="PLG_API_VOWELAIMODEL_LLM_PROVIDER_LABEL"
+					description="PLG_API_VOWELAIMODEL_LLM_PROVIDER_DESC"
+					default="openai">
+					<option value="openai">OpenAI</option>
+					<option value="gemini">Gemini</option>
+				</field>
+
+				<field
+					name="llm_key"
+					type="text"
+					label="PLG_API_VOWELAIMODEL_LLM_KEY_LABEL"
+					description="PLG_API_VOWELAIMODEL_LLM_KEY_DESC"
+					required="true"
+				/>
+
+				<field
+					name="llm_model_for_image"
+					type="text"
+					label="PLG_API_VOWELAIMODEL_LLM_MODEL_LABEL_IMAGE_MODEL"
+					description="PLG_API_VOWELAIMODEL_LLM_MODEL_IMAGE_MODEL_DESC"
+					required="false"
+				/>
+
+				<field
+					name="llm_model_for_text_gen"
+					type="text"
+					label="PLG_API_VOWELAIMODEL_LLM_MODEL_LABEL_TEXT_GENERATION_MODEL"
+					description="PLG_API_VOWELAIMODEL_LLM_MODEL_LABEL_TEXT_GENERATION_MODEL_DESC"
+					required="false"
+				/>
+
+				<field
+					name="rag_enabled"
+					type="radio"
+					label="PLG_API_VOWELAIMODEL_RAG_ENABLED_LABEL"
+					description="PLG_API_VOWELAIMODEL_RAG_ENABLED_DESC"
+					default="false">
+					<option value="false">No</option>
+					<option value="true">Yes</option>
+				</field>
+			</fieldset>
+		</fields>
+	</config>
+</extension>

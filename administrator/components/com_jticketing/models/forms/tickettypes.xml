@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset addfieldpath ="/administrator/components/com_jticketing/models/fields" >
+		<field
+				name="id"
+				type="hidden"
+				/>
+		<field
+				name="title"
+				type="text"
+				label="COM_JTICKETING_TICKET_TITLE"
+				required="true"
+				class="required"
+				description="COM_JTICKETING_TICKET_TITLE_DESC"
+				validation="required"
+				/>
+
+		<field
+				name="desc"
+				type="textarea"
+				label="COM_JTICKETING_TICKET_DESCRIPTION"
+				description="COM_JTICKETING_TICKET_DESCRIPTION_DESC"
+				class="inputbox"
+				/>
+
+		<field name="state" type="list" default="1" label="JSTATUS" description="COM_JTICKETING_TICKET_STATE_DESC">
+			<option value="1">COM_JTICKETING_PUBLISH</option>
+			<option value="0">COM_JTICKETING_UNPUBLISH</option>
+		</field>
+
+		<field
+			name="price"
+			type="price"
+			label="COM_JTICKETING_TICKET_PRICE"
+			description="COM_JTICKETING_TICKET_PRICE_DESC"
+			size="40"
+			class="price inputbox validate-positive-number required input-append"
+			required="true"
+			filter="string"
+			default="0"
+			/>
+
+		<field
+			name="ticket_enddate"
+			type="calendar"
+			class="inputbox-date ticket-end-date"
+			format="%Y-%m-%d %H:%M"
+			default="0000-00-00 00:00:00"
+			showtime="true"
+			label="COM_JTICKETING_TICKET_ENDDATE"
+			description="COM_JTICKETING_TICKET_ENDDATE_DESC"
+			filter="user_utc"
+			/>
+
+		<field name="unlimited_seats" 
+			type="list" 
+			default="1" 
+			label="COM_JTICKETING_TICKET_SEATS_AVAILABLE_LABEL" 
+			description="COM_JTICKETING_TICKET_SEATS_AVAILABLE_DESC"
+			required="true"
+			class="unlimited-seats ticketType">
+			<option value="">COM_JTICKETING_TICKET_SELECT_SEATS_AVAIL</option>
+			<option value="1">COM_JTICKETING_TICKET_UNLIMITED_SEATS_YES</option>
+			<option value="0">COM_JTICKETING_TICKET_UNLIMITED_SEATS_NO</option>
+		</field>
+
+		<field
+			name="available"
+			type="number"
+			label="COM_JTICKETING_TICKET_NO_OF_SEATS"
+			description="COM_JTICKETING_TICKET_NO_OF_SEATS_DESC"
+			showon="unlimited_seats:0"
+			size="20"
+			min="0"
+			class="inputbox avail validate-positive-number"
+			default=""
+		/>
+		<field
+			name="count"
+			type="number"
+			label="COM_JTICKETING_TICKET_REMAINING_SEATS_COUNT"
+			description="COM_JTICKETING_TICKET_REMAINING_SEATS_COUNT_DESC"
+			showon="unlimited_seats:0"
+			readonly="true"
+		/>
+		<field
+			name="capacityNote"
+			type="note"
+			class="alert alert-info capacityNote ticketCapacityNote af-d-none"
+			description="COM_JTICKETING_TICKET_CAPACITY_ALERT" />
+
+		<field
+			name="access"
+			type="accesslevel"
+			label="JFIELD_ACCESS_LABEL"
+			description="JFIELD_ACCESS_DESC"
+			size="1" />
+		<field
+			name="accessNote"
+			type="note"
+			class="alert alert-info accessNote pull-left"
+			description="COM_JTICKETING_TICKET_ACCESS_ALERT" />
+	</fieldset>
+</form>

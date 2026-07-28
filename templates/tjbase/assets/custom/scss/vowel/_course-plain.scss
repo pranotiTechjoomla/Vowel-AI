@@ -1,0 +1,153 @@
+/*===============* Event Detail * ===============*/
+.courseHeader-relative {
+/*	padding-top: 54px;*/
+	padding-top: 15px;
+    padding-bottom: 10px;
+}
+.course_tabs-fix {
+	position: fixed;
+    background-color: white;
+    left: 0;
+    right: 0;
+    z-index: 99;
+}
+
+.tjBs3 .plain-toc-page {
+	.tabs .panel-title,
+	.panel-heading .panel-title>span:nth-child(1),
+	.tabs .nav-tabs>li>a,
+	.tabs .nav-tabs>li.active>a,
+	.tabs .nav-tabs>li.active>a:hover,
+	.tabs .nav-tabs>li.active>a:focus {
+		color: #333;
+	}
+}
+.tjBs3 .plain-toc-page,
+.tjBs3 .tjlms-lesson__playlist-container {
+	.course-title {
+		font-weight: 800;
+		color: #49586d;
+	}
+	.tabs-longdesc,
+	.long_desc,
+	.nugget-current-name {
+		color: #424B52;
+		font-size: 12px;
+		letter-spacing: 0;
+		line-height: 17px;
+	}
+	.long_desc {
+		height: 45px;
+		overflow: hidden;
+		line-height: 15px;
+	}
+	.btn.tabs-btn,
+	.btn.btn-primary,
+	.btn.btn-danger,
+	.course-plans .btn {
+		border-color: #549cfc69;
+		padding: 6px 15px;
+		min-width: 120px;
+		text-transform: capitalize;
+		font-size: 14px !important;
+	}
+	.tjlms-plain-header {
+		.course_inner {
+			.course-image,{
+				height: 160px;
+			}
+			.course-desc {
+				.pin__body--btn {
+					position: absolute;
+					bottom: 0;
+				}
+			}
+		}
+	}	
+	/*===============* Course - Nav Tabs* ===============*/
+	.tabs-lesson {
+		width: 100%;
+	}
+	.tabs .nav-tabs {
+		box-shadow: none;
+	}
+	.tabs .tab-content {
+		padding-top: 0;
+	}
+	/* Tabs behaving as container properties */
+	.tabs {
+		padding-top: 0;
+	}
+	/*===============* Course  - Plan Section Tab* ===============*/
+	.panel-default>.panel-heading {
+		background-color: #80dcdc14;
+	}
+	.panel-default>.panel-heading.collapsed {
+		background-color: transparent;
+		border-left: 4px solid transparent !important;
+		border-radius: 0;
+	}
+	.tabs .panel.panel-default, 
+	.tabs .panel + .panel {
+		margin-top: 0;
+		border: none;
+		border-bottom: 1px solid #eee;
+		background-color: transparent;
+	}
+	.panel-default>.panel-heading {
+		background-color: #EEF8FF;
+		padding: 5px 10px;
+		border-left: 4px solid #059EE1 !important;
+	}
+	.panel-heading .panel-title>span {
+		padding: 5px 5px;
+		font-weight: 600;
+		font-size: 16px;
+	}
+	.panel-default>.panel-heading+.panel-collapse>.panel-body>.lessons-module_inner:last-child {
+		padding-bottom: 10px !important;
+	}	
+	
+	/*--- Collapse icon changes to plain layout specific  --*/
+	.plain-toc {
+		.panel-heading .panel-title:after {
+			position: absolute;
+			right: 10px;
+			top: 10px;
+		}
+	}
+	.lesson_attempt_action {
+		font-size: 14px;
+		text-transform: capitalize;
+	}
+	.lesson-type {
+		padding: 0 5px 0 45px;
+	}
+}
+
+/* Mobile and Desktop specific CSS */
+@media (max-width: 767px) {
+	.course-date > span {
+		display: block;
+	}
+	.tjBs3 .tjbase-header {
+		padding: 8px 0;
+	}
+	.btn.tabs-btn,
+	.btn.btn-primary,
+	.btn.btn-danger,
+	.course-plans .btn {
+	    min-width: auto !important;
+	}
+}
+@media (min-width: 767px) {
+	.tjBs3 .plain-toc-page {
+		.tjlms-plain-header {
+			.course_inner {
+				.course-desc {
+					height: 160px;
+				}
+			}
+		}
+	}
+}

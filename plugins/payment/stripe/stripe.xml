@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="3.0" type="plugin" group="payment" method="upgrade">
+	<name>Stripe Payment</name>
+	<author>FasterJoomla</author>
+	<creationDate>May 15th, 2014</creationDate>
+	<copyright></copyright>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<authorEmail>code@fasterjoomla.com</authorEmail>
+	<authorUrl>www.fasterjoomla.com</authorUrl>
+	<version>3.7.0</version>
+	<description>PLG_PAYMENT_STRIPE_XML_DESCRIPTION</description>
+	<files>
+		<filename plugin="stripe">stripe.php</filename>
+		<filename>index.html</filename>
+		<filename>helper.php</filename>
+		<filename>install.php</filename>
+		<filename>README.php</filename>
+		<folder>assets</folder>
+		<folder>elements</folder>
+		<folder>language</folder>
+		<folder>lib7-83-0</folder>
+		<folder>stripe</folder>
+	</files>
+	<scriptfile>install.php</scriptfile>
+
+ 	<config>
+		<fields name="params"  addfieldpath="/plugins/payment/stripe/elements/">
+			<fieldset name="basic">			
+			<field name="stripetoolbar" type="stripetoolbar"  label="STRIPE_TOOLBAR"			/>
+
+			<field name="systemcheck" type="fjsystemcheck" 
+						libraries="mbstring,json,curl"
+						label="STRIPE_SYSTEM_CHECK" description="STRIPE_SYSTEM_CHECK_DESC"/>
+						<field name="tempfolder" type="fjtempfolder" filter="RAW" default="" label="STRIPE_TEMP_FOLDER" description="STRIPE_TEMP_FOLDER"/>
+						<field name="business" type="text" default="" label="STRIPE_CONNECT_VENDOR_EMAIL" description="STRIPE_CONNECT_VENDOR_EMAIL_DESC"/>
+						<field name="sandbox" type="radio"
+							class="btn-group btn-group-yesno"
+							default="1" label="STRIPE_SANDBOX" description="STRIPE_SANDBOX_DESC">
+							<option value="0">JNO</option>
+							<option value="1">JYES</option>
+						</field>
+						<field name="plugin_name" type="text" default="Stripe Payment" label="STRIPE_PLG_NAME" description="STRIPE_PLG_NAME_DESC" />
+						<field name="plugin_hidname" type="hidden" default="Stripe Payment" />
+			</fieldset>
+			<fieldset name="gateways" label="Payment Methods">
+						<field  type="spacer"
+							label="STRIPE_LIBRARY_ON_ALL_PAGES_EXPL_METHODS"
+						/>
+
+						<field name="enablecheckout" type="radio" default="1" readonly="true"
+							class="btn-group btn-group-yesno" label="STRIPE_ENABLE_CHECKOUT"
+							description="STRIPE_ENABLE_CHECKOUT_DESC">
+							<option value="0">JNO</option>
+							<option value="1">JYES</option>
+						</field>
+
+						<field name="enablecards" type="radio" default="1" readonly="true"
+							class="btn-group btn-group-yesno" label="STRIPE_ENABLE_CARDS"
+							description="STRIPE_ENABLE_CARDS_DESC">
+							<option value="0">JNO</option>
+							<option value="1">JYES</option>
+						</field>
+
+						<field name="payment_sofort" type="radio" default="0" label="Sofort (alpha*)"
+							class="btn-group btn-group-yesno"
+ 							description="Please consider all the Sofort requirements are met: the transaction must be in Euro in the supported countries (Europe, US, CA, NZ, SG, HK, JP, AU, MX)">
+							<option value="0">JNO</option>
+							<option value="1">JYES</option>
+						</field>
+
+						<field name="payment_ideal" type="radio" default="0" label="iDEAL (alpha*)"
+							class="btn-group btn-group-yesno"
+ 							description="Please consider all the iDEAL requirements are met: the transaction must be in Euro in the supported countries (Europe, US, CA, NZ, SG, HK, JP, AU, MX)">
+							<option value="0">JNO</option>
+							<option value="1">JYES</option>
+						</field>
+
+
+						<field name="payment_p24" type="radio" default="0" label="P24 (alpha*)"
+							class="btn-group btn-group-yesno"
+ 							description="Please consider all the P24 (Przelewy24 payments) requirements are met: the transaction must be in Euro or PLN in the supported countries (Europe, US, CA, NZ, SG, HK, JP, AU, MX)">
+							<option value="0">JNO</option>
+							<option value="1">JYES</option>
+						</field>
+
+						<field name="payment_giropay" type="radio" default="0" label="giropay (alpha*)"
+							class="btn-group btn-group-yesno"
+ 							description="Please consider all the giropay requirements are met: the transaction must be in Euro in the supported countries (Europe, US, CA, NZ, SG, HK, JP, AU, MX)">
+							<option value="0">JNO</option>
+							<option value="1">JYES</option>
+						</field>
+
+						<field name="payment_eps" type="radio" default="0" label="EPS (alpha*)"
+							class="btn-group btn-group-yesno"
+ 							description="Please consider all the EPS requirements are met: the transaction must be in Euro in the supported countries (Europe, US, CA, NZ, SG, HK, JP, AU, MX)">
+							<option value="0">JNO</option>
+							<option value="1">JYES</option>
+						</field>
+
+						<field name="payment_bancontact" type="radio" default="0" label="Bancontact (alpha*)"
+							class="btn-group btn-group-yesno"
+ 							description="Please consider all the Bancontact requirements are met: the transaction must be in Euro in the supported countries (Europe, US, CA, NZ, SG, HK, JP, AU, MX)">
+							<option value="0">JNO</option>
+							<option value="1">JYES</option>
+						</field>
+
+						<field name="payment_fpx" type="radio" default="0" label="FPX (Malaysia) (alpha*)"  readonly="true"
+							class="btn-group btn-group-yesno"
+ 							description="Please consider all the FPX requirements are met: the transaction must be in MYR in Malaysia.&lt;br>This will break the payment page if you violate the requirements">
+							<option value="0">JNO</option>
+							<option value="1">JYES</option>
+						</field>
+
+						<field name="payment_alipay" type="radio" default="0" label="Alipay (alpha*)"
+							class="btn-group btn-group-yesno"
+ 							description="Please consider all the Alipay requirements are met: the transaction must be in aud, cad, eur, gbp, hkd, jpy, nzd, sgd, usd, myr from most of the world">
+							<option value="0">JNO</option>
+							<option value="1">JYES</option>
+						</field>
+
+			</fieldset>
+			<fieldset name="security"   label="Security">
+
+					<field  type="spacer"
+						label="STRIPE_LIBRARY_ON_ALL_PAGES_EXPL_SECURITY"
+					/>
+						<field name="loadStripeLibraryPagesFilter" 
+						type="menuitem" 
+						default="" 
+						label="STRIPE_LIBRARY_ON_ALL_PAGES_EXCLUDE_ID_EXPL" 
+						description="STRIPE_LIBRARY_ON_ALL_PAGES_EXCLUDE_ID_EXPL_DESC" 
+						multiple="multiple" />
+						<field name="loadStripeLibraryComponentsFilter" type="text" default="" label="STRIPE_LIBRARY_ON_ALL_PAGES_EXCLUDE_COMPONENT_EXPL" description="STRIPE_LIBRARY_ON_ALL_PAGES_EXCLUDE_COMPONENT_EXPL_DESC" />
+
+						<field name="log_write" type="radio" default="0" label="Write log"
+							class="btn-group btn-group-yesno"
+ 							description="The log is written to your Joomla/log/componentname_stripe.log.">
+							<option value="0">JNO</option>
+							<option value="1">JYES</option>
+						</field>
+
+						<field name="minLogLevel" type="radio" default="2" label="Debug level"
+							class="btn-group "
+ 							description="This affects the amount of information added to the webserver's error_log">
+							<option value="-1">Debug</option>
+							<option value="0">Info</option>
+							<option value="1">Note</option>
+							<option value="2">Warning (recommended for production)</option>
+							<option value="3">Error</option>
+						</field>
+
+
+					<field  type="spacer"
+						label="STRIPE_PREVENT_FRAUDS_EXPL"
+					/>
+						<field name="request_for_fraud" type="radio" default="zip" label="Fraud prevention"
+							description="Request the Address during checkout to prevent fraud." class="fraud">
+							<option value="none">Do not request extra info</option>
+							<option value="address">Request name and address - maximum security but annoying for the customers</option>
+						</field>
+
+				</fieldset>
+			<fieldset name="apifields"   label="API Credential">
+					<field  type="spacer"
+					label="STRIPE_API_GUIDE"
+					/>
+					<field name="testpublishablekey" type="text" default="" label="STRIPE_API_TEST_PUBLISHABLEKEY" description="STRIPE_API_TEST_PUBLISHABLEKEY_DESC"/>
+					<field name="testsecretkey" type="text" default="" label="STRIPE_API_TEST_SECRETKEY" description="STRIPE_API_TEST_SECRETKEY_DESC"/>
+					<field name="livepublishablekey" type="text" default="" label="STRIPE_API_LIVE_PUBLISHABLEKEY" description="STRIPE_API_LIVE_PUBLISHABLEKEY_DESC"/>
+					<field name="livesecretkey" type="text" default="" label="STRIPE_API_LIVE_SECRETKEY" description="STRIPE_API_LIVE_SECRETKEY_DESC"/>
+			</fieldset>
+			<fieldset name="connectfields"  id="connectfields"   label="Connect application">
+					<field name="enableconnect" type="enablestripeconnect" default="0"
+							class="btn-group btn-group-yesno" label="STRIPE_ENABLE_CONNECT"
+							description="STRIPE_ENABLE_CONNECT_DESC">
+						<option value="0">JNO</option>
+						<option value="1">JYES</option>
+						</field>
+
+					<field  type="spacer"
+					label="STRIPE_CONNECT_GUIDE"
+					/>
+					<field name="testclientid" type="text" default="" label="STRIPE_CONNECT_TEST_CLIENTID" description="STRIPE_CONNECT_TEST_CLIENTID_DESC"/>
+					<field name="liveclientid" type="text" default="" label="STRIPE_CONNECT_LIVE_CLIENTID" description="STRIPE_CONNECT_LIVE_CLIENTID_DESC"/>
+
+					<field name="enableUserToDisableConnect" type="radio" default="1" label="Enable user to disable connect"
+						description="If set to admin, access the user settings through component-vendor">
+						<option value="1">All users can disable and sandbox</option>
+						<option value="2">Only admins can disable and sandbox</option>
+					</field>
+			</fieldset>
+			<fieldset name="webhookfields"   label="Webhooks">
+					<field  type="stripewebhook" description="STRIPE_WEBHOOK_SETUP"/>
+					<field  readonly="true" name="webhook_secret_sandbox" type="text" default="" label="STRIPE_WEBHOOK_SECRET_SANDBOX" description="STRIPE_WEBHOOK_SECRET_DESC" />
+					<field  readonly="true" name="webhook_secret_live" type="text" default="" label="STRIPE_WEBHOOK_SECRET" description="STRIPE_WEBHOOK_SECRET_DESC" />
+					<field  readonly="true" name="webhook_connect_secret_sandbox" type="text" default="" label="STRIPE_WEBHOOK_CONNECT_SECRET_SANDBOX" />
+					<field  readonly="true" name="webhook_connect_secret_live" type="text" default="" label="STRIPE_WEBHOOK_CONNECT_SECRET"  />
+					
+			</fieldset>
+		</fields>
+	</config>
+	<updateservers>
+		<server type="extension" priority="1" name="Stripe Payment Update Site">https://www.fasterjoomla.com/index.php?option=com_ars&amp;view=update&amp;task=stream&amp;format=xml&amp;id=10&amp;dummy=stripepayment.xml</server>
+	</updateservers>
+</extension>

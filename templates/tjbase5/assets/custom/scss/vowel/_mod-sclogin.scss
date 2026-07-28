@@ -1,0 +1,258 @@
+/* SClogin menu dropdown and caret styling */
+.sclogin{
+	.btn-group .btn.dropdown-toggle,
+		&:hover,&:focus {
+			background-color: transparent !important;
+			outline: unset !important;
+			box-shadow: unset !important;
+		}
+	.sclogin-greeting{
+	  float: left;
+	  width: inherit;
+	  overflow: hidden;
+	  text-overflow: ellipsis;
+	  text-align: right;
+	}
+	.btn.dropdown-toggle{
+	  box-shadow: none;
+	  border: none;
+	  background: none;
+	  padding: 0 0 0 5px;
+	}
+	.dropdown-menu{
+	    right: 0 !important;
+		left: initial !important;
+	  li{
+		  &.divider {
+			width: 100%;
+			height: 2px;
+		  }
+		  a{
+			font-size: 14px;
+			&:hover,&:focus{
+				background: #e6e6e6d4 !important;
+				color: #262626 !important;
+				border-radius: 4px;
+			}
+		}
+		
+	  }
+   }
+}
+.sclogin{
+	text-align: right !important;
+	.login-header{
+		min-width: 65px;
+		white-space: nowrap;
+		margin-left: 0;
+	}
+}
+.sclogin-modal-links.sclogin{
+	margin-right: 10px;
+}
+/* Login modal popup design */
+#login-modal.sourcecoast {
+    width: 380px;
+    top: 10%;
+    left: 0;
+    right: 0;
+    margin: 0 auto !important;
+    padding-right: 0 !important;
+    border-radius: 0;
+    
+    .modal-header {
+		padding: 20px;
+	}
+    .modal-header .close {
+		font-size: 36px;
+		font-weight: 400;
+	}
+    .modal-body {
+		padding: 20px;
+		width: 100%;
+		min-height: auto;
+		max-height: 555px;
+		overflow-y: unset;
+	}
+	.fa_spacer,
+	.fa_password2,
+	.fa_email2,
+	.fa_username,
+	.fa_password2,
+	.reg-label_password2,
+	.reg-label_email2,
+	.reg-label_username {
+		display: none;
+	}
+}
+
+/* nav tabs on sclogin */
+.sclogin-joomla-login #panel2 #member-registration .form-group, .sclogin-joomla-login #panel1 .control-group {
+    margin-bottom: 5px;
+}
+.sourcecoast .sclogin-joomla-login .nav {
+    margin-bottom: 15px;
+}
+.sourcecoast .nav-tabs {
+    border-bottom: 0 solid #ddd;
+}
+.sourcecoast .nav-tabs > li {
+    width: 50%;
+    font-weight: 600;
+}
+#login-modal.sourcecoast .nav-tabs > li > a {
+    color: #555555;
+    background-color: #eeeeee8a;
+    line-height: 28px;
+    border: 1px solid #eee;
+    text-align: center;
+	border-radius: 0;
+	width:100%;
+}
+.sourcecoast .nav-tabs > .active > a,
+.sourcecoast .nav-tabs > .active > a:hover,
+.sourcecoast .nav-tabs > .active > a:focus,
+.sourcecoast .nav-tabs > li > a.nav-link.active {
+    color: #0044cc !important;
+    box-shadow: 0 2px 2px 0 rgba(41,48,59,0.24), 0 0 2px 0 rgba(41,48,59,0.12);
+    border-bottom-color: #0044cc94 !important;
+}
+#login-modal .sclogin-joomla-login.vertical input.input-block-level,
+.sclogin-joomla-login #panel2 #member-registration .group-control input {
+    border-radius: 2px;
+    color: #29303B;
+    font-size: 17px;
+    height: auto;
+    padding: 15px 8px 10px 38px;
+    width: 100% !important;
+}
+
+/* icons design */
+.sclogin .fa:before {
+    color: #CACBCC;
+    font-size: 16px;
+    left: 0px;
+    line-height: 1;
+    margin-top: 10px;
+    position: absolute;
+    text-align: center;
+    top: 0;
+    width: 24px;
+    z-index: 99;
+}
+.sclogin .fa {
+    position: relative;
+}
+.fa-user.fa_password1:before,.fa-user.fa_password2:before{
+	content: "\f023";
+}
+.fa-user.fa_email1:before,.fa-user.fa_email2:before{
+	content: "\f0e0";
+}
+.fa_spacer, .fa_captcha:before, .fa_password2, .fa_email2, .fa_username,
+.reg-label_password2, .reg-label_email2, .reg-label_username {
+	display:none;
+}
+.sourcecoast li.nav-header {
+    padding-right: 20px;
+    padding-left: 20px;
+    margin-top: 9px;
+    color: #859EAD;
+}
+.sclogin.login-header {
+	display: inline-flex;
+	align-items: center;
+	&:hover{
+		.dropdown-menu{
+			display:block !important;
+		}
+	}
+}
+.sclogin #scprofile-pic {
+    margin-right: 10px;
+}
+.sclogin #scprofile-pic img {
+    border-radius: 50%;
+}
+.sclogin .nav-tabs.loginNav {
+    display: none;
+}
+
+.login,
+.registration {
+	label {
+		max-width: 100%;
+		text-transform: uppercase;
+		font-weight: 600;
+		font-size: 11px;
+	}
+	input#username,
+	input#jform_name,
+	input#jform_password1,
+	input#jform_email1, 
+	input#password {
+		/* background-color: #e6e6e6; */
+		padding: 6px;
+		width: 100%;
+		border: 1px solid #dad8d8;
+	}
+	input[type="checkbox"] {
+		margin-top: 1px;
+	}
+}
+.view-login,
+.view-registration,
+.view-reset {
+	.tjbase-mainbodyblock {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		flex-direction: column;
+		/* height: 90vh !important; */
+		background: linear-gradient(180deg, #fff 0, #369bffbd 100%);
+		position: absolute;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		/* border-bottom-right-radius: 80%;*/
+	}
+	.tjbase-wrapper {
+	    min-height: unset;
+	}
+}
+
+@media (max-width: 812px) { 
+	.sclogin.login-header .sclogin-greeting {
+		display: none !important;
+	}
+	.sclogin.login-header {
+		margin-right: 25px;
+	}
+	.Mod-headerMobileMenu {
+		position: absolute !important;
+		right: 0 !important;
+		top: 8px !important;
+		left: initial !important;
+	}
+	.sourcecoast .scuser-menu .btn-group>.btn:first-child {
+		display: block !important;
+	}
+}
+@media (max-width: 1024px) { 
+	.sclogin.login-header:hover .dropdown-menu {
+		overflow-y: auto;
+		max-height: 85vh;
+	}
+}
+/*
+For modal backdrop fix on Event-detail > view recordings JT
+.view-event .modal-backdrop.fade.in {
+    position: relative;
+}
+.com_jticketing .modal {
+	z-index: 100 !important;
+}
+.com_jticketing.view-event .modal {
+    z-index: 1000 !important;
+}
+*/

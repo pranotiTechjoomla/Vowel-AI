@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="3.0" type="plugin" group="tjtextmedia" method="upgrade">
+	<name>PLG_TJTEXTMEDIA_TJLMSLESSONLINK</name>
+	<author>Techjoomla</author>
+	<creationDate>20th May 2024</creationDate>
+	<copyright>Copyright (C) 2014 - 2024 Techjoomla. All rights reserved.</copyright>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<authorEmail>extensions@techjoomla.com</authorEmail>
+	<authorUrl>https://techjoomla.com</authorUrl>
+	<version>5.0.0</version>
+	<description>PLG_TECHJOOMLA_TJLMS_LESSON_LINK_DESC</description>
+
+	<files>
+		<file plugin="tjlmslessonlink">tjlmslessonlink.php</file>
+		<file>index.html</file>
+		<folder>tjlmslessonlink</folder>
+		<folder>tmpl</folder>
+	</files>
+	<languages folder="language">
+			<language tag="en-GB">en-GB/en-GB.plg_tjtextmedia_tjlmslessonlink.ini</language>
+			<language tag="en-GB">en-GB/en-GB.plg_tjtextmedia_tjlmslessonlink.sys.ini</language>
+	</languages>
+
+	<!-- Fields for Joomla 1.6.x and onwards -->
+	<config name="params">
+		<fields name="params">
+			<fieldset name="basic" label="PLG_TJTEXTMEDIA_TJLMS_LESSON_LINK_PARAMETER" >
+				<field name="assessment" type="hidden" default="0" label="PLG_TJTEXTMEDIA_LAL_ASSESMENT_LABEL" description="PLG_TJTEXTMEDIA_LAL_ASSESMENT_LABEL_DESC" class="btn-group" />
+			</fieldset>
+		</fields>
+	</config>
+</extension>

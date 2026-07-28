@@ -1,0 +1,359 @@
+@import url(https://fonts.googleapis.com/css?family=Roboto+Condensed:400,300,300italic,400italic,700,700italic);
+
+@media (max-width: 480px) {
+    .lesson-right-form {
+        padding-left: 0 !important;
+    }
+    .visited-block .online-training {
+        margin-left: 0 !important;
+        margin-top: 15px;
+    }
+}
+@media (max-width: 767px) {
+    .visited-block .online-training {
+        margin-left: 0 !important;
+        margin-top: 15px;
+    }
+}
+}
+.subformat .controls {
+    margin-left: 170px;
+}
+
+
+.view-categories #categoryList .order {
+    text-align: left;
+}
+.view-events #toolbar .btn {
+    color: #797979 !important;
+}
+
+#courses-btn .mange-material {
+    border: 1px solid #D1D1D1 !important;
+    border-radius: 0;
+    padding: 5px 6px 4px 7px;
+    margin-right: 8px;
+    background: #EDEDED;
+}
+.tjlms-courses-list td:nth-child(4) {
+    text-transform: capitalize;
+    font-size: 17px;
+    font-weight: 300;
+    color: #146486;
+}
+
+
+
+#usersList .user-score,
+.score-tr-3 .icon-pencil {
+    font-size: 14px;
+    color: #3187BE !important;
+    font-weight: 400;
+}
+#userList .name a {
+    font-size: 16px;
+}
+#userList .left {
+    color: #28AAE2 !important;
+    font-size: 15px;
+    font-weight: 400;
+}
+#userList th,
+#categoryList th {
+    color: #3187BE !important;
+    font-size: 15px;
+    font-weight: 400;
+    padding: 15px 16px 16px 14px !important;
+}
+#userList td {
+    padding-left: 5px;
+}
+.report-top-bar #list_limit,
+filter_saveQuery {
+    background: #FFF !important;
+    border-radius: 0;
+    border: 1px solid #8E9AAA;
+    color: #999999 !important;
+    font-size: 14px;
+    font-weight: 400;
+}
+#categoryList td {
+    padding-left: 10px;
+}
+#eventList {
+    border: 1px solid #ccc;
+    margin-left: 5px;
+    width: 99% !important;
+}
+#eventList .editlinktip {
+    color: #3187CA !important;
+    font-weight: 400;
+    font-size: 14px;
+}
+.table-striped .fa-list-ul {
+    color: #0B7FB9 !important;
+    font-size: 17px;
+}
+/*
+#categoryList .small{
+color:#635E5E !important
+}
+*/
+
+#userList .hidden-phone {
+    font-size: 14px !important;
+    color: #505050 !important;
+    font-weight: 400;
+}
+.icon-arrow-down-3:before,
+.icon-arrow-up-3:before {
+    color: #ccc;
+    font-size: 21px;
+    vertical-align: bottom;
+}
+.table-striped th a,
+.tjlms-wrapper .enroll a {
+    color: #3187BE !important;
+    font-size: 15px !important;
+    font-weight: 400;
+}
+.table-striped .nowrap {
+    font-size: 15px !important;
+    font-weight: 400;
+}
+hr.hr-condensed {
+    border: none;
+}
+.table .table th {
+    font-size: 13px !important;
+}
+.fa-users:before,
+.fa-bar-chart:before {
+    display: none !important;
+}
+/*.fa-list-ul{background-image:url("../images/info.png");width: 12px;height:24px;}*/
+
+.table .icon-publish:before,
+.icon-save:before,
+.icon-ok:before,
+.icon-save-copy:before,
+.btn-toolbar .icon-copy:before {
+    color: #4ECC1D !important;
+    /*font-size: 29px; comented by kk*/
+}
+.icon-save-new:before {
+    color: #8F9AAB !important;
+}
+.table-striped {
+    background: #fff;
+}
+.table .enroll_users:hover,
+.teacher_report:hover {
+    background-position: 0 0 !important;
+}
+
+
+#courses-btn {
+    padding: 0 !important;
+    padding-right: 5px !important;
+}
+
+
+.answer-template .btn,
+.answer-template .btn:active {
+    background: none !important;
+}
+.accordion-inner .icon-calendar {
+    padding: 0px 0 7px 0;
+}
+#course-modules .create-lesson-btn .btn-add-quizs {
+    padding-bottom: 5px !important;
+}
+#toolbar .icon-new:before {
+    content: "\5d";
+    background: #28ABE3;
+    color: #fff;
+    font-size: 13px;
+    vertical-align: middle;
+    font-size: 13px;
+    padding: 9px 7px 7px 7px;
+}
+#toolbar #toolbar-new .btn {
+    padding: 0;
+}
+#toolbar-new .icon-new {
+    float: left;
+}
+#course-modules .input-append input {} .btn-toolbar {
+    margin: 0px 0 17px 0px;
+}
+.ques-container-csv .btn {
+    padding-bottom: 4px;
+    padding-top: 5px;
+}
+
+.view-courses .j-toggle-main input[type="text"] {
+    margin: 0 !important;
+}
+.tfoot {
+    display: none;
+}
+
+.view-events .events-search-btn .icon-remove,
+.view-orders .events-search-btn .icon-remove,
+.view-attendee_list #filter-bar .icon-remove,
+.com_jticketing #filter-bar .icon-remove {
+    vertical-align: bottom
+}
+.view-events .events-search-btn .icon-search {
+    vertical-align: top;
+}
+/*.view-course .adminform .modal_jform_created_by {
+    padding: 8px 7px 7px 8px !important;
+    margin-left: 0;
+    margin-top: -1px;
+}*/
+.view-events .events-search-btn {
+    margin-left: 0;
+    margin-top: -1px;
+    border: 0;
+}
+.view-reports #j-main-container table {
+    margin: 0;
+    border: 0;
+    width: 100% !important;
+}
+.icon-checkedout:before,
+.icon-lock:before,
+.icon-locked:before {
+    content: url("../images/icons/Lock.png") !important;
+}
+.nobg-btn .btn {
+    background: transperent;
+    background-image: none;
+}
+.lock-btn a,
+.lock-btn a:hover {
+    background: #fff;
+    padding: 0 0 0 3px;
+    text-align: start;
+    vertical-align: top;
+}
+.icon-featured:before,
+.icon-unfeatured:before {
+    font-size: 14px;
+}
+/* added by kk */
+
+
+#filter-bar button[type:button] {
+    display: none;
+}
+.enroll_users,
+.enroll_users:active {
+    background: url("../images/member.png") !important;
+    width: 12px;
+    padding-bottom: 8px;
+}
+#courses-btn .inactiveLink {
+    background: url("../images/member.png") !important;
+    width: 12px;
+    padding-bottom: 8px;
+}
+table#courseList .teacher_report,
+table#courseList .teacher_report:active {
+    background: url("../images/complate.png") !important;
+    width: 12px;
+    padding-bottom: 8px;
+}
+
+.modal-header h3 {
+    color: #5A5A5A !important;
+    font-weight: 400;
+}
+#jform_published_chzn .chzn-color-state {
+    color: #505050;
+    text-shadow: none;
+    border: 1px solid #8E9AAA;
+}
+#editor-xtd-buttons .btn,
+#editor-xtd-buttons .btn.active,
+#editor-xtd-buttons .btn:active,
+#editor-xtd-buttons .btn:hover,
+.toggle-editor .btn,
+.toggle-editor .btn.active,
+.toggle-editor .btn:active,
+.toggle-editor .btn:hover {
+    border: 1px solid #ccc !important;
+    margin-top: 10px;
+}
+.jticketing_container #addbtn,
+#attendeefields .com_jticketing_ticketfields_add_button .btn {
+    width: auto !important;
+    padding: 5px 3px 1px 7px;
+    background: #6EBD16;
+    color: #fff !important;
+    vertical-align: middle;
+    border: none !important;
+    height: auto !important;
+}
+#eventform .icon-plus:before {
+    content: "\5d";
+    font-size: 13px;
+}
+#eventform .modal_jform_created_by,
+#item-form .modal_jform_created_user_id {
+    padding: 7px 10px;
+    margin-left: 0!important;
+    border: 1px solid #2AA8E2!important;
+}
+#courseList .tjlmscenter a {
+    color: #3187BE !important;
+}
+.mange-start-date .input-append .btn {
+    padding: 5px 9px;
+}
+
+
+/*****/
+.com_tjlms.view-manageenrollments .btn-success {
+    background: #28AAE2 !important;
+    border: 1px solid #28AAE2;
+    box-shadow: none;
+}
+
+table .pagination .limit {
+	display:none;
+}
+
+.com_tjlms.view-courses .btn-group a {
+	border-radius:0px;
+	padding: 4px 6px;
+}
+.com_tjlms.view-courses .btn-group .enroll_users, .com_tjlms.view-courses .btn-group .teacher_report {
+	margin-left:2px;
+	border:0px;
+	padding: 6px 12px;
+}
+
+/* Added by Bhavesh */
+.dropdown-toggle{
+	padding:3px 7px 3px 7px !important;
+	border:1px solid #EAE9EE !Important;
+	box-shadow:none;
+}
+.dropdown-toggle .caret{
+	border-top:4px solid #000;
+}
+
+#questions_container .btn{
+	border:none;
+}
+
+.time-quiz #jform_show_time_finished .disabledradio,
+.time-quiz #jform_show_time .disabledradio {
+    background: #EDEDED !important;
+    color: #7C7C7C !important;
+    text-shadow: none;
+    border: 1px solid #D4D4D4;
+}

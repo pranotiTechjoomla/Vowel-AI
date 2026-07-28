@@ -1,0 +1,868 @@
+/* paddy here */
+
+@import url(https://fonts.googleapis.com/css?family=Roboto+Condensed:400,300,300italic,400italic,700,700italic);
+.start-date .btn {
+    border: 1px solid #DDDDDD !important;
+    border-right: 0;
+    padding: 5px 12px 2px 7px;
+}
+.start-date .input-append {
+    border: 0 !important;
+}
+
+.view-certificate #j-main-container table {
+    margin: 0;
+}
+.quiz-left-form .start-date .input-append input[type="text"] {
+    padding: 7px 0px 5px 8px;
+}
+.tjlms_add_lesson_form fieldset legend {
+    padding: 1px 0px 1px 0px !important;
+    /* border-bottom: 17px; */
+
+    background-color: #29AAE3;
+    margin-bottom: 0px;
+}
+.lesson-format-form .format_types a[data-type="Htmlzips"]:before {
+    content: url("../images/icons/htmlzips.png") !important;
+    padding: 14px 0 35px 0;
+}
+.lesson-format-form .format_types a.active[data-type="Htmlzips"]:before {
+    content: url("../images/icons/html51.png") !important;
+    padding: 14px 0 35px 0;
+}
+.htmlzips_subformat .btn-primary,
+scorm_subformat .btn-primary {
+    font-size: 13px;
+    padding: 5px 14px 3px 12px;
+    border: 1px solid #000;
+    color: #ccc !important;
+}
+.lesson_format .help {
+    margin-top: 10px;
+}
+.htmlzips_subformat .control-label {
+    margin-top: 5px;
+    margin-right: 5px;
+}
+.htmlzips_subformat .help {
+    font-weight: 100;
+    padding-top: 9px;
+}
+.htmlzips_subformat .btn,
+.fileupload-new,
+.fileupload-preview {
+    font-size: 13px;
+    font-weight: 300;
+}
+.scorm_subformat_subformat .btn,
+.fileupload-new,
+.fileupload-preview {
+    font-size: 13px;
+    font-weight: 300;
+}
+.tjlms_add_lesson_form fieldset legend h2 {
+    color: #fff !important;
+    width: 12%;
+    font-size: 17px;
+    font-weight: bold !important;
+    padding-left: 17px;
+}
+.tjlms_add_quiz_form fieldset legend h2 {
+    color: #fff !important;
+    font-size: 17px;
+    font-weight: bold !important;
+    padding-left: 17px;
+}
+
+#questions_btns a {
+    background: #41ADE5 !important;
+    padding: 7px 15px 7px 14px;
+    font-size: 14px;
+    text-shadow: none;
+    margin-right: 7px;
+}
+.time-quiz #jform_show_time_finished .disabledradio,
+.time-quiz #jform_show_time .disabledradio {
+    background: #EDEDED !important;
+    color: #7C7C7C !important;
+    text-shadow: none;
+    border: 1px solid #D4D4D4;
+}
+
+.quiz-right-form,
+.quiz-left-form {
+    padding-top: 15px;
+}
+#tmt_test_form .text-info {
+    padding-bottom: 20px;
+}
+.tjlms_add_lesson_form fieldset legend h2:after {
+    width: 0;
+    height: 0;
+    border-left: 100px solid blue;
+    border-top: 50px solid transparent;
+    border-bottom: 50px solid transparent;
+}
+.tjlms_add_lesson_form fieldset {
+    padding: 0px !important;
+}
+
+
+#course-modules label,
+input,
+button,
+textarea,
+.text-info {
+    font-weight: 400;
+}
+
+
+#course-modules .text-info {
+    margin-top: 0 !important;
+    font-size: 13px;
+    margin-top: 0 !important;
+    color: #918F8F !important
+}
+
+.lesson_main_li img {
+    margin-left: 7px;
+    height: 24px;
+    width: 24px;
+}
+.video_subformat .btn-primary {
+    padding: 8px 9px 8px 9px;
+    font-size: 14px;
+    margin-left: 5px;
+}
+.lesson_end_date {
+    padding-bottom: 5px
+}
+
+#sbox-content .btn-primary {
+    padding: 8px 10px 4px 12px;
+    border: 0;
+}
+
+.curriculum-container .help-bolck {
+    background: #fff !important;
+    padding: 15px 8px 15px 13px;
+}
+.curriculum-container {
+    padding: 0;
+}
+.curriculum-container .media-object {
+    width: 93px;
+    border: 1px solid #CDC6C6;
+    padding: 5px;
+    margin-right: 5px;
+}
+.curriculum-container .media {
+    margin: 0 !important;
+}
+.curriculum-container .media-body,
+strong {
+    font-weight: normal;
+}
+.curriculum-container .media span {
+    font-weight: lighter;
+    color: #828282;
+    font-size: 15px !important;
+    margin-top: 3px !important;
+}
+.lesson_format {
+    margin-left: 40px !important;
+}
+.lesson-format-block {
+    margin-left: 25px !important;
+}
+div.curriculum-container ul.curriculum-ul li.curriculum-lesson-li.published {
+    border-left: 0;
+}
+.lesson-format-form .format_types {
+    background: #FFF !important;
+    margin: 35px 0 52px 0 !important;
+}
+/*
+.fileupload .uneditable-input{padding: 7px 0 22px 10px;}
+*/
+
+.lesson-format-form .format_types a:hover,
+.lesson-format-form .format_types a.active,
+.lesson-format-form .format_types a {
+    background: none !important;
+    /* width: 84px; */
+
+    height: 108px !important;
+    border: 0 !important;
+    box-shadow: 0 0 19px 9px #F0F0F0 !important;
+    padding: 5px 17px 0px 7px !important;
+    margin-right: 24px !important;
+}
+.lesson-format-form .format_types a.active {
+    border-bottom: 4px solid #2AA8E2 !important;
+}
+.lesson-format-form .format_types a span {
+    background: none !important;
+    color: #788F9D !important;
+    font-size: 13px !important;
+    padding-bottom: 5px !important;
+}
+.add-module-div {
+    border: 1px solid #29AAE3 !important;
+    color: #29AAE3 !important;
+    text-transform: uppercase;
+    background: #fff !important;
+    padding: 9px 12px 6px 12px !important;
+}
+.add-module-btn {
+    margin-left: 0 !important;
+}
+.admin-lable-name {
+    width: 57px !important;
+}
+.lesson-form .control-label {
+    padding: 9px 0 0 0;
+}
+#scorm .control-label {
+    padding-top: 7px;
+}
+#video .control-label,
+.subformat .control-label,
+#textmedia .control-label {
+    padding: 0;
+}
+/*
+.lesson-form .controls{margin-left: 105px !important;}
+*/
+
+.lesson-form-left {
+    padding-top: 13px !important;
+}
+.lesson-form .control-group {
+    margin-bottom: 23px;
+}
+/*
+.lesson-form-left input[type="text"]{border-radius: 0;height: 27px !important;}
+*/
+/*
+.lesson-form .admin-lable input[type="text"]{width: 100% !important;}
+*/
+
+.lesson-form .btn {
+    border: 0;
+}
+.lesson-form-left .status {
+    padding-top: 12px;
+}
+.lesson-form-left .publish-btn .btn {
+    padding: 5px 26px 4px 27px;
+    border-left: 0;
+    background: #EFEFEF;
+}
+.start-date .input-append input[type="text"],
+.start-date .input-append input[type="text"] .btn {
+    padding: 7px 0px 6px 8px;
+}
+.start-date .input-append .btn {
+    background: #EFEFEF;
+}
+.tjlms-wrapper .input-append .btn:active .lesson-block .btn {
+    border-radius: 0;
+}
+/*
+.choose-btn #jform_image{
+border: 1px solid #E0E5E9;
+background: #EFEFEF;
+}
+*/
+
+.view-questions .small {
+    color: #505050 !important;
+    font-size: 14px !important;
+}
+.lesson-right-form {
+    margin: 7px 0 0 0px;
+    padding-left: 42px;
+}
+.lesson-right-form .no-attempts {
+    margin-top: 0;
+}
+/*
+.lesson-right-form .text-info b{letter-spacing: 1px;}
+*/
+
+.text-info {
+    font-size: 13px;
+    margin-top: 0;
+}
+.no-attempts-lable input[type="text"] {
+    padding-left: 9px !important;
+    width: 82%;
+    font-weight: 100;
+    border: 1px solid #CCC;
+}
+/*
+.no-attempts #jform_attempts_grade{width: 86%;
+margin-left: 57px;}
+
+.no-attempts #jformeligibility_criteria{width:86%;
+margin-left: 57px;
+}
+
+*/
+
+#toolbar #toolbar-apply .btn {
+    border: 1px solid #28AAE2 !important;
+    text-align: center;
+}
+#toolbar #toolbar-new .btn {
+    border: 1px solid #28ABE3 !important;
+}
+#jform_consider_marks-lbl {
+    width: 164px;
+}
+/*
+.lesson-right-form .radio{margin-left: 58px;}
+*/
+
+.lesson-right-form .btn {
+    background: #EFEFEF;
+    border: 0px solid #E0E5E9;
+    min-width: 38px !important;
+}
+.lesson-block .form-actions {
+    background: #fff;
+    border: 0;
+}
+.lesson-block {
+    padding: 21px 33px 0 33px;
+    overflow: hidden;
+}
+.save-btn,
+.save-btn:active {
+    float: left;
+    margin: 0px 10px 0 0;
+    color: #fff !important;
+    font-weight: 400;
+    padding: 5px 14px 3px 9px;
+    background: #29AAE3;
+    border-radius: 1px;
+    font-size: 14px;
+}
+.close-btn,
+.close-btn:active,
+.close-btn:hover,
+.close-btn:focus {
+    float: left;
+    margin: 0px 10px 0 0;
+    /* width: 6%; */
+
+    padding: 7px 15px 5px 15px;
+    border: 1px solid #CCD1D4 !important;
+    background: #EDEDED;
+    font-size: 14px;
+}
+.lesson-format-form .format_types a[data-type="Scorm"]:before {
+    content: url("../images/icons/scorm.png")!important;
+    padding: 14px 0 35px 0;
+}
+.lesson-format-form .format_types a.active[data-type="Scorm"]:before {
+    content: url("../images/icons/scorm1.png")!important;
+    padding: 14px 0 35px 0;
+}
+.lesson-format-form .format_types a[data-type="Video"]:before {
+    content: url("../images/icons/video.png")!important;
+    padding: 14px 0 35px 0;
+}
+.lesson-format-form .format_types a.active[data-type="Video"]:before {
+    content: url("../images/icons/video-audio1.png") !important;
+    padding: 14px 0 35px 0;
+}
+.lesson-format-form .format_types a[data-type="Document"]:before {
+    content: url("../images/icons/documents.png") !important;
+    padding: 14px 0 35px 0;
+}
+.lesson-format-form .format_types a.active[data-type="Document"]:before {
+    content: url("../images/icons/documents1.png") !important;
+    padding: 14px 0 35px 0;
+}
+.lesson-format-form .format_types a[data-type="Textmedia"]:before {
+    content: url("../images/icons/text-media.png") !important;
+    padding: 14px 0 35px 0;
+}
+.lesson-format-form .format_types a.active[data-type="Textmedia"]:before {
+    content: url("../images/icons/text-media1.png") !important;
+    padding: 14px 0 35px 0;
+}
+.lesson-format-form .format_types a[data-type="Externaltool"]:before {
+    content: url("../images/icons/external-tool.png") !important;
+    padding: 14px 0 35px 0;
+}
+.lesson-format-form .format_types a.active[data-type="Externaltool"]:before {
+    content: url("../images/icons/external-tool1.png") !important;
+    padding: 14px 0 35px 0;
+}
+.lesson-format-form .format_types a[data-type="Event"]:before {
+    content: url("../images/icons/Events.png") !important;
+    padding: 14px 0 35px 0;
+}
+.lesson-format-form .format_types a.active[data-type="Event"]:before {
+    content: url("../images/icons/Events-hover.png") !important;
+    padding: 14px 0 35px 0;
+}
+.icon-calendar:before {
+    content: url("../images/icons/calendar.png") !important;
+}
+#scorm_subformat_scorm .uneditable-input {
+    color: #3F3F3F;
+    font-weight: 100;
+    border: 0;
+    border: 1px solid #CCD1D4 !important;
+}
+#scorm_subformat_scorm .btn, #scorm_subformat_scorm .btn:active,
+.htmlzips_subformat .btn,.htmlzips_subformat .btn:active,
+#video_package .btn, #video_package .btn:active,
+.document_upload .btn, .document_upload .btn:active{
+    background: #EDEDED;
+    font-weight: 300;
+    color: #6F6C6C !important;
+    font-size: 13px;
+    border: 1px solid #ccc !important;
+    padding: 3px 11px 5px 11px;
+}
+#scorm_subformat_scorm .input-append {
+    border-radius: 3px;
+}
+.tjlms_add_lesson_form .tab-content[id^="tjlmsTab_"] .form-actions,
+.lesson_edit_li .tab-content[id^="tjlmsTab_"] .form-actions {
+    text-align: left;
+    padding: 0 0 0 16px;
+    margin: 0;
+    background: #fff;
+    border: 0;
+    color: #fff;
+}
+.lesson-form-left .close-btn:active,
+.lesson-form-left .close-btn:hover,
+.lesson-form-left .close-btn:focus {
+    padding: 7px 15px 5px 15px !important;
+    color: #434040 !important;
+    background: #EDEDED !important;
+    font-size: 14px;
+}
+.sortable-handler.inactive {
+    opacity: 3.3;
+}
+/*
+.sortable-handler.inactive img{max-width: 172%;}
+*/
+
+.courses-list .icon-trash {
+    margin-top: 0px;
+}
+#courses-list .btn {
+    padding: 2px 5px 3px 6px;
+}
+.tjlms-actions .icon-edit {
+    content: url("../images/icons/edit-icon-2.png");
+    width: 21px!important;
+    height: 21px !important;
+    vertical-align: baseline !important;
+}
+
+.lesson-view-icon .icon-menu {
+    content: url("../images/icons/down-arrow-2.png") !important;
+    width: 18px!important;
+    height: 10px !important;
+    vertical-align: baseline !important;
+    display: none;
+}
+.tjlms_module .icon-publish {
+    content: url("../images/icons/publish-green.png") !important;
+    width: 19px!important;
+    vertical-align: baseline !important;
+    height: 15px !important;
+}
+.tjlms_module .icon-edit {
+    content: url("../images/icons/edit-icon.png") !important;
+    width: 21px!important;
+    height: 21px !important;
+    vertical-align: baseline !important;
+}
+.tjlms_module .icon-trash {
+    content: url("../images/icons/delete-2.png") !important;
+    width: 16px!important;
+    height: 20px !important;
+    vertical-align: baseline !important;
+}
+.tjlms-actions .icon-trash {
+    content: url("../images/icons/delete-3.png");
+    width: 16px!important;
+    height: 20px !important;
+    vertical-align: baseline !important;
+}
+.tjlms_add_lesson_form .nav-tabs[id^="tjlmsTab_"] li.active:after,
+.lesson_edit_li .nav-tabs[id^="tjlmsTab_"] li.active:after {
+    border-top: 9px solid #29AAE3 !important;
+}
+.view-events #toolbar-back {
+    display: none;
+}
+.lesson-format-block {
+    text-align: left !important
+}
+.prev-btn,
+.prev-btn:active {
+    border-radius: 0;
+    font-weight: 500;
+    margin-right: 17px;
+    background-color: #29AAE3;
+    padding: 7px 9px 7px 9px;
+}
+.save-next-btn,
+.save-next-btn:active,
+.save-next-btn.disabled,
+.save-next-btn[disabled] {
+    padding: 5px 14px 3px 6px;
+    font-weight: 500;
+    margin-right: 17px;
+    border-radius: 0px;
+    background-color: #29AAE3 !important;
+}
+.Cancel-btn,
+.Cancel-btn:active,
+.Cancel-btn:hover {
+    padding: 6px 20px 6px 20px;
+    border: 1px solid #CCD1D4 !important;
+    background: #EDEDED;
+}
+.statusbar .abort {
+    padding: 4px 4px!important;
+    vertical-align: middle;
+    background-color: #29AAE3 !important;
+    border-radius: 2px !important;
+    background-image: none !important;
+    top: 1px !important;
+    height: 16px;
+    right: 23px !important;
+}
+.uneditable-input .help-block {
+    font-weight: 100;
+}
+.tjlms_html_belonging_before_upload a,
+.tjlms_html_belonging_before_upload a:active {
+    font-size: 13px;
+    padding: 8px 9px 5px 10px;
+    margin: 6px 0 10px 0;
+    font-weight: 500;
+    border-radius: 0;
+    margin-left: 14px;
+}
+.selectfilebtn a {
+    font-weight: 400;
+    font-size: 15px;
+    padding: 5px 15px 5px 15px;
+    border-radius: 1px;
+}
+#imageForm button:hover {
+    border: 1px solid #DBDBDB;
+}
+#attrib-basic .input-append .btn,
+#attrib-basic .input-append .btn:focus,
+#attrib-basic .input-append .btn:active {
+    border: 1px solid #CCCCCC !important;
+    padding-top: 4px;
+
+}
+#associate .input-append .btn {
+    background: #EFEFEF;
+    padding-bottom: 4px;
+}
+/*
+#item-form .input-append input {padding: 5px;}
+*/
+/*
+#item-form  .modal_jform_created_user_id{padding: 7px 8px 5px 8px;}
+*/
+
+.upload-file-btn {
+    text-align: left !important;
+    margin-left: 22px !important;
+}
+.upload-block .upload-text {
+    vertical-align: middle;
+    padding-top: 15px;
+    font-weight: 400;
+}
+.upload-block {
+    padding: 13px 0 26px 5px;
+}
+/*
+#j-main-container .chzn-container-single .chzn-single div b{background:url("../images/icons/down-arrow.png") no-repeat;}
+*/
+
+.view-note .adminform .input-append input {
+    padding: 7px 7px 6px 7px;
+}
+#eventList .btn-group > .btn + .btn {
+    margin-left: -4px;
+    margin-top: 6px;
+}
+#subs_plan_div .span2 {
+    margin-left: 0;
+}
+#eventList td {
+    padding: 7px 8px 13px 9px !important;
+}
+.view-users .modal-footer .btn,
+.view-users .modal-footer .btn:hover,
+.view-users .modal-footer .btn:focus {
+    background: #D0D0D0;
+}
+#j-main-container .chzn-rtl .chzn-search input[type="text"],
+.chzn-container-single .chzn-single abbr,
+.chzn-container-single .chzn-single div b,
+.chzn-container-single,
+.chzn-container .chzn-results-scroll-down span,
+.chzn-container .chzn-results-scroll-up span {
+    background: url("../images/icons/down-arrow.png") no-repeat !important;
+}
+#j-main-container .js-stools-container-filters {
+    padding: 10px 0 0 0;
+    margin-bottom: 0;
+}
+#j-main-container .chzn-container-single .chzn-single {
+    background: #FFF !important;
+    border-radius: 0;
+    border: 1px solid #8E9AAA;
+    font-size: 14px;
+    font-weight: 400;
+    /*margin-left: 4px; commented by kk */
+}
+.filter-bar .upload_files:hover,
+.filter-bar .upload_files:focus .filter-bar .upload_files {
+    background-color: #28AAE2;
+    border: 0;
+    text-shadow: none;
+}
+.oldassocfiles i {
+    font-size: 15px;
+}
+.oldassocfiles th {
+    font-size: 15px;
+}
+.oldassocfiles span {
+    font-size: 14px;
+}
+.oldassocfiles table th {
+    border-top: 0;
+}
+.chzn-container .chzn-results li.highlighted {
+    background: none !important;
+    color: #505050;
+}
+/*
+ .chzn-container .chzn-results li{color:#7C7C7C}
+*/
+
+.chzn-container-single .chzn-single div {
+    top: 7px;
+}
+.upload-text .help-block {
+    font-size: 14px;
+    padding-left: 43px;
+}
+
+/*form-view comman css*/
+/*
+#myTabContent, .adminform{
+background:#fff;
+margin: 0px 30px 0 37px;
+padding: 20px;
+border: 1px solid #DEDEDE;
+}
+*/
+
+.main-block .fileupload-new .input-append .btn-file,
+.main-block .fileupload-new .input-append .btn,
+.main-block .fileupload-new .input-append .btn-primary {
+    border: 1px solid #ccc !important;
+}
+.tmt_test_form #button_cancel {
+    margin-left: 0 !important;
+}
+#button_cancel {
+    padding: 10px 15px 7px 15px;
+    border: 1px solid #CCD1D4 !important;
+    background: #EDEDED !important;
+    color: #505050 !important;
+    margin-left: 0 !important;
+}
+
+#myTabTabs,
+#myTabTabs:hover,
+#myTabTabs:active {
+    margin: 0 0 20px 0;
+    border-radius: 0;
+    font-size: 15px;
+}
+#myTabTabs .nav-tabs > li > a:hover,
+#myTabTabs .nav-tabs > li > a:focus {
+    border: 0;
+    border-radius: 0;
+    border: 0;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    line-height: 18px;
+    color: #28AAE2;
+}
+.lesson-form-left .input-append .btn:active,
+.lesson-form-left .input-append .btn {
+    color: #fff !important;
+    text-shadow: none;
+    margin-right: 0;
+    padding: 8px 12px 2px 7px;
+}
+.curriculum-container .module-edit-form {
+    background: #fff !important;
+    border-radius: 0 !important;
+    border: 1px solid #ccc !important;
+    padding: 11px 0 0 0 !important;
+    font-size: 15px;
+    font-weight: 400;
+    margin-bottom: 17px;
+}
+.curriculum-container .module-edit-form .tjlms_text_right {
+    text-align: left;
+    padding: 0px 0 5px 15px;
+    color: #9B9A9A;
+    font-size: 16px;
+}
+.curriculum-container .module-edit-form .manage-fields-wrapper input {
+    border: 1px solid #ccc;
+}
+.curriculum-container .submit-row .btn-primary {
+    border-radius: 0;
+    padding: 6px 10px 6px 10px;
+    border: none;
+    font-size: 14px;
+    color: #fff !important;
+    font-weight: 300;
+    margin-right: 10px;
+}
+.lesson-format-form .format_tyopes a:active {
+    border-bottom: 4px solid #000;
+}
+/*quiz-view*/
+
+.curriculum-ul .add_quizs_wizard {
+    background: #fff;
+    border: 1px solid #DFDFDF !important;
+}
+.curriculum-ul .add_quizs_wizard .span5 {
+    margin-left: 0 !important;
+}
+.curriculum-ul .add_quizs_wizard .span5 .btn {
+    background: none;
+    border: 1px solid #29AAE3;
+    color: #29AAE3 !important;
+    border-radius: 0;
+    font-size: 15px;
+    padding: 7px 10px;
+    text-transform: uppercase;
+    font-weight: 400;
+}
+.curriculum-ul .add_quizs_wizard .btn-danger,
+.curriculum-ul .add_quizs_wizard .btn-danger:hover,
+.curriculum-ul .add_quizs_wizard .btn-danger:focus {
+    padding: 8px 15px 6px 15px;
+    border: 1px solid #CCD1D4 !important;
+    background: #EDEDED !important;
+    color: #505050 !important;
+}
+#myTabTabs a:focus,
+#myTabTabs a {
+    border-radius: 0;
+}
+#myTabTabs a {
+    border-radius: 0;
+}
+#pricing .lms_course_type .btn-danger {
+    background-color: #6EBD16 !important;
+}
+.main-block .tjlms-wrapper .coursebtn {
+    background-color: #EDEDED !important;
+}
+#helpsite-refresh {
+    font-weight: 600;
+}
+#subs_plan_container .com_tjlms_add_button,
+#subs_plan_container .com_tjlms_remove_button {
+    margin-left: 0;
+}
+#subs_plan_container .btn-success {
+    background: #6EBD16;
+    color: #fff !important;
+    padding: 4px 5px 1px 7px;
+}
+#subs_plan_container .btn-danger,
+#subs_plan_container .btn-danger:focus {
+    background-color: #ad312b !important;
+    color: #fff !important;
+    padding: 4px 5px 1px 7px;
+}
+.start-date .input-append .btn,
+.start-date .input-append .btn:active {
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+#tmt_test_form .quiz-left-form .control-label {
+    width: 102px !important;
+}
+.quiz-left-form .controls {
+    margin-left: 109px !important;
+}
+.lesson-form-left .controls {
+    margin-left: 167px;
+}
+.lesson-right-form {
+    margin-left: 0 !important;
+}
+.modal_jform_created_user_id {
+    padding: 9px 10px 7px 10px;
+}
+.view-modules .toolbar {
+    display: none;
+}
+#subs_plan_container .icon-plus-2,
+#subs_plan_container .icon-minus-2 {
+    font-weight: 100;
+    font-size: 14px;
+}
+.menu-bar-right .nav-last a {
+    border: none;
+}
+#toolbar .btn:hover,
+#toolbar .btn:focus {
+    color: #28AAE2 !important;
+}
+#textmedia .tjlms_text_center a {
+    background: #29AAE3;
+    font-size: 15px;
+}
+.view-attendee_list .chzn-container-single-nosearch {
+    margin-right: 5px;
+}
+.view-modules .j-toggle-main {
+    padding: 0 !important;
+}
+.htmlzips_subformat .progress-bar-processing,
+.htmlzips_subformat .progress-bar-uploading {
+    width: auto !important;
+}
+#nativeeditor .htmltoolbar .left .btn-success,
+#autoQuestionModal .btn-success {
+    width: auto !important;
+}
+

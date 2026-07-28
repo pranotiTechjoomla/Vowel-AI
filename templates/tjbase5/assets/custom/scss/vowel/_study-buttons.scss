@@ -1,0 +1,147 @@
+.study-layout {
+	/* BUTTON CSS */
+
+	.tjBs3 .btn:active:focus, 
+	.tjBs3 .btn.active:focus, 
+	.tjBs3 .btn.focus, 
+	.tjBs3 .btn:active.focus, 
+	.tjBs3 .btn.active.focus {
+		outline: none;
+	}
+	.tjBs3 .btn-disabled, 
+	.tjBs3 .btn-disabled:hover,
+	.tjBs3 .btn-disabled:active,
+	.tjBs3 .btn-disabled:focus {
+		background-color: #c5c5c5;
+		color: #ffffff;
+	}
+	#btnWizardPrev1.btn-prev, 
+	#btn_check.btn-success,
+	.jlike_comment_padding_top .btn,
+	.jlike_comment_padding_top .btn:hover,
+	#payment-info .btn-success,
+	.btn-primary,.btn-primary:hover,
+	.btn-danger,
+	.btn-danger:hover{
+		border-radius:0;
+		color:#fff;
+		text-shadow: 0 -1px 0 rgba(0,0,0,.25);
+	}
+	
+	.login .btn-primary.btn-block,
+	.sourcecoast .tab-content .btn,
+	.sclogin-joomla-login.vertical #form-sclogin-submitcreate .btn,
+	.com-users #user-registration .btn-primary:active,
+	.com-users #user-registration .btn-primary:focus,
+	.com-users #user-registration .btn-primary:hover,
+	.com-users #user-registration .btn-primary,
+	.offline-page .btn-primary:active,
+	.offline-page .btn-primary:focus,
+	.offline-page .btn-primary:hover,
+	.offline-page .btn-primary {
+		line-height: 28px;
+		border-radius: 2px;
+		border-width: 2px;
+		padding: 8px;
+		font-size: 16px;
+		font-weight: 600;
+	}
+	.btn-primary:hover,
+	.btn-primary,
+	.tjBs3 .btn-primary,
+	#btnWizardPrev1.btn-prev,
+	#btn_check.btn-success,
+	.btn-primary,
+	.btn-primary:hover,
+	.btn-danger,
+	.btn-danger:hover,
+	.jlike_comment_padding_top .btn,
+	.jlike_comment_padding_top .btn:hover,
+	.jlike_comment_padding_top .btn:active {
+		text-shadow: none;
+		text-transform: uppercase;
+		font-weight: 600;
+		font-size: 12px;
+		max-width: 100%;
+		border-width: 1px;
+		letter-spacing: 0.5px;
+	}
+	.sourcecoast .btn-primary {
+		text-shadow: none;
+	}
+	.jlike_comment_padding_top .btn{
+		background-color: #ffffff !important;
+		border-color: #575757;
+		font-size: 12px;
+		color: #232323;
+	}
+	.jlike_comment_padding_top .btn:active,
+	.jlike_comment_padding_top .btn:hover,
+	.jlike_comment_padding_top .btn:focus,
+	.techjoomla-bootstrap.native-jlike a.jlike_comment_msg.jlike_comment_padding_right:hover,
+	.techjoomla-bootstrap.native-jlike a.jlike_comment_msg.jlike_comment_padding_right:active {
+		background-color: #575757 !important;
+		border-color: #575757;
+		font-size: 12px;
+		color: #ffffff !important;
+	}
+	
+	.tjBs3 .btn.btn-default {
+		box-shadow: 0 2px 10px 0 #5876AE;
+		border-radius: 4px;
+		padding: 10px 35px;
+		height: 42px;
+		color: #4590b5;
+		text-shadow: 0px 1px 0px #58abd2;
+	}
+	.tjBs3 .btn.btn-primary,
+	.tjBs3 .btn-primary,
+	#btnWizardPrev1.btn-prev,
+	#btn_check.btn-success,
+	.btn-danger,
+	#member-registration .register_btn.btn-primary {
+		background-color: #4690B3 !important;
+		border-color: #4690B3;
+		color: #fff;
+	}
+
+	#btnWizardPrev1.btn-prev:hover,
+	#btnWizardPrev1.btn-prev:active,
+	.btn-danger:hover,
+	.sourcecoast .btn-primary:hover,
+	.sourcecoast .btn-primary:active,
+	.sourcecoast .btn-primary:focus,
+	#member-registration .register_btn.btn-primary:hover{
+		background-color: #4c7486 !important;
+		border-color: #4c7486;
+		color: #ffffff;
+		text-shadow: none;
+	}
+}
+
+.study-layout.com_tjlms .tjBs3 .btn-primary,
+.study-layout.com_tjlms .tjBs3 .btn-primary:active:hover,
+.study-layout.view-buy #payment-info .btn-success {
+	text-shadow: none;
+	text-transform: uppercase;
+	font-weight: 600;
+	font-size: 12px;
+	max-width: 100%;
+	border-width: 1px;
+	letter-spacing: 0.5px;
+}
+.study-layout.com_tjlms .tjBs3 .btn-primary,
+.study-layout.view-buy #payment-info .btn-success {
+	background-color: #4690B3 !important;
+	border-color: #4690B3;
+	color: #fff;
+}
+.study-layout.com_tjlms .tjBs3 .btn-primary:active,
+.study-layout.com_tjlms .tjBs3 .btn-primary:hover,
+.study-layout.view-buy #payment-info .btn-success:hover,
+.study-layout.view-buy #payment-info .btn-success:active {
+	background-color: #4c7486 !important;
+	border-color: #4c7486;
+	color: #ffffff;
+	text-shadow: none;
+}

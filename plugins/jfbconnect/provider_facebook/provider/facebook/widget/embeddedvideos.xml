@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields name="params">
+        <fields name="widget_settings">
+            <fieldset name="widget_settings">
+                <field name="href" type="text" label="COM_JFBCONNECT_WIDGET_FACEBOOK_EMBEDDEDVIDEOS_LABEL" description="COM_JFBCONNECT_WIDGET_FACEBOOK_EMBEDDEDVIDEOS_DESCRIPTION" />
+                <field name="width" type="text" label="COM_JFBCONNECT_WIDGET_FACEBOOK_WIDTH_LABEL" description="COM_JFBCONNECT_WIDGET_FACEBOOK_WIDTH_DESCRIPTION" default="500" />
+                <field name="allow_fullscreen" type="radio" class="btn-group" label="COM_JFBCONNECT_WIDGET_FACEBOOK_EMBEDDEDVIDEOS_ALLOW_FULLSCREEN_LABEL" description="COM_JFBCONNECT_WIDGET_FACEBOOK_EMBEDDEDVIDEOS_ALLOW_FULLSCREEN_DESCRIPTION" default="1">
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+                <field name="autoplay" type="radio" class="btn-group" label="COM_JFBCONNECT_WIDGET_FACEBOOK_EMBEDDEDVIDEOS_AUTOPLAY_LABEL" description="COM_JFBCONNECT_WIDGET_FACEBOOK_EMBEDDEDVIDEOS_AUTOPLAY_DESCRIPTION" default="1">
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+                <field name="show_text" type="radio" class="btn-group" label="COM_JFBCONNECT_WIDGET_FACEBOOK_EMBEDDEDVIDEOS_SHOWTEXT_LABEL" description="COM_JFBCONNECT_WIDGET_FACEBOOK_EMBEDDEDVIDEOS_SHOWTEXT_DESCRIPTION" default="1">
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+                <field name="show_captions" type="radio" class="btn-group" label="COM_JFBCONNECT_WIDGET_FACEBOOK_EMBEDDEDVIDEOS_SHOWCAPTIONS_LABEL" description="COM_JFBCONNECT_WIDGET_FACEBOOK_EMBEDDEDVIDEOS_SHOWCAPTIONS_DESCRIPTION" default="1">
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+                <field name="lazy" type="radio" class="btn-group" label="COM_JFBCONNECT_WIDGET_FACEBOOK_LAZY_LABEL" description="COM_JFBCONNECT_WIDGET_FACEBOOK_LAZY_DESCRIPTION" default="0">
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+            </fieldset>
+        </fields>
+    </fields>
+</form>

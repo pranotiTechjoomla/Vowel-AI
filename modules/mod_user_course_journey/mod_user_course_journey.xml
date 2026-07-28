@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" version="5.0" client="site">
+    <name>User Course Journey</name>
+    <version>1.0.0</version>
+    <description>Displays the learner's assigned course journey.</description>
+    <files>
+        <filename module="mod_user_course_journey">mod_user_course_journey.php</filename>
+        <filename>helper.php</filename>
+        <folder>tmpl</folder>
+    </files>
+</extension>

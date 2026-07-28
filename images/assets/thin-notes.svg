@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="14px" height="14px" viewBox="0 0 14 14" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: sketchtool 58 (101010) - https://sketch.com -->
+    <title>7A5F786B-B586-47CC-9644-BE889F635200</title>
+    <desc>Created with sketchtool.</desc>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <g id="02---5" transform="translate(-796.000000, -59.000000)" stroke="#95A3B7" stroke-width="0.75">
+            <g id="Group-1" transform="translate(797.000000, 60.000000)">
+                <path d="M6,8.75 L2,8.75" id="Shape"></path>
+                <path d="M6,6.75 L2,6.75" id="Shape"></path>
+                <path d="M6,4.75 L2,4.75" id="Shape"></path>
+                <path d="M9.25,8.75 C9.25,8.79255 10.25255,11.5557 10.25255,11.5557 C10.33085,11.8014 10.6447,11.8232 10.7309,11.5558 C10.7309,11.5558 11.75,8.79265 11.75,8.74995" id="Shape"></path>
+                <path d="M7.34965,11.75 L0.69235,11.75 C0.47605,11.75 0.25,11.5721 0.25,11.3531 L0.25,0.6469 C0.25,0.4279 0.47605,0.25 0.69235,0.25 L5.78305,0.25 L7.75,2.2332 L7.75,11.3531 C7.75,11.5721 7.5659,11.75 7.34965,11.75 L7.34965,11.75 Z" id="Shape"></path>
+                <polyline id="Shape" points="5.78305 0.2504 5.78305 2.2332 7.74125 2.2332"></polyline>
+                <path d="M10.8,0.25 L10.23735,0.25 C9.6851,0.25 9.25,0.6981 9.25,1.2504 L9.25,8.75 L11.75,8.75 L11.75,1.2504 C11.75,0.6981 11.3523,0.25 10.8,0.25 L10.8,0.25 Z" id="Shape"></path>
+            </g>
+        </g>
+    </g>
+</svg>

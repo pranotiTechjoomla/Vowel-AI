@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="18px" height="18px" viewBox="0 0 18 18" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: sketchtool 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>8486F78D-1A02-4D99-B191-262626CBB784</title>
+    <desc>Created with sketchtool.</desc>
+    <defs>
+        <path d="M16.3636364,0 L1.63636364,0 C0.736363636,0 0,0.736363636 0,1.63636364 L0,11.4545455 C0,12.3545455 0.736363636,13.0909091 1.63636364,13.0909091 L7.36363636,13.0909091 L7.36363636,17.3636364 L10.6363636,17.3636364 L10.6363636,13.0909091 L16.3636364,13.0909091 C17.2636364,13.0909091 18,12.3545455 18,11.4545455 L18,1.63636364 C18,0.736363636 17.2636364,0 16.3636364,0 Z M16.3636364,9.81818182 L1.63636364,9.81818182 L1.63636364,1.63636364 L16.3636364,1.63636364 L16.3636364,9.81818182 Z" id="path-1"></path>
+    </defs>
+    <g id="Desktop-website" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Learning-nuggets_Table" transform="translate(-348.000000, -691.000000)">
+            <g id="Learning-nuggets" transform="translate(330.000000, 490.000000)">
+                <g id="course-1">
+                    <g id="1" transform="translate(18.000000, 198.000000)">
+                        <g id="ic_scorm" transform="translate(0.000000, 3.000000)">
+                            <mask id="mask-2" fill="white">
+                                <use xlink:href="#path-1"></use>
+                            </mask>
+                            <use id="Shape" fill="#95A3B7" fill-rule="nonzero" xlink:href="#path-1"></use>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

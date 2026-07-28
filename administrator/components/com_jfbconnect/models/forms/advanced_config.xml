@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fieldset name="advanced">
+        <field name="social_force_scheme"
+               type="list"
+               label="COM_JFBCONNECT_CONFIG_FORCE_SCHEME_LABEL"
+               description="COM_JFBCONNECT_CONFIG_FORCE_SCHEME_DESC"
+               default="0"
+               filter="integer"
+        >
+            <option value="0">None</option>
+            <option value="1">http://</option>
+            <option value="2">https://</option>
+        </field>
+        <field name="social_tags_always_parse"
+               type="radio"
+               label="COM_JFBCONNECT_CONFIG_ALWAYS_PARSE_TAGS_LABEL"
+               description="COM_JFBCONNECT_CONFIG_ALWAYS_PARSE_TAGS_DESC"
+               default="0"
+               class="btn-group"
+               filter="boolean"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="social_registration"
+               type="radio"
+               label="COM_JFBCONNECT_CONFIG_USER_SOCIAL_REGISTRATION_LABEL"
+               description="COM_JFBCONNECT_CONFIG_USER_SOCIAL_REGISTRATION_DESC"
+               default="1"
+               class="btn-group"
+               filter="boolean"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="social_toolbar_enable"
+               type="radio"
+               label="COM_JFBCONNECT_CONFIG_SOCIAL_TOOLBAR_ENABLE_LABEL"
+               description="COM_JFBCONNECT_CONFIG_SOCIAL_TOOLBAR_ENABLE_DESC"
+               default="1"
+               class="btn-group"
+               filter="boolean"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="jquery_load"
+               type="radio"
+               label="COM_JFBCONNECT_CONFIG_JQUERY_LOAD_LABEL"
+               description="COM_JFBCONNECT_CONFIG_JQUERY_LOAD_DESC"
+               default="1"
+               class="btn-group"
+               filter="boolean"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="bootstrap_css"
+               type="list"
+               label="COM_JFBCONNECT_CONFIG_BOOTSTRAP_CSS_LOAD_LABEL"
+               description="COM_JFBCONNECT_CONFIG_BOOTSTRAP_CSS_LOAD_DESC"
+               default="0"
+               class="btn-group"
+               filter="boolean"
+        >
+            <option value="0">COM_JFBCONNECT_BOOTSTRAP_CSS_OPTION_NONE</option>
+            <option value="2">COM_JFBCONNECT_BOOTSTRAP_CSS_OPTION_BS5</option>
+        </field>
+        <field name="use_font_awesome"
+               type="radio"
+               label="COM_JFBCONNECT_CONFIG_FONTAWESOME_LOAD_LABEL"
+               description="COM_JFBCONNECT_CONFIG_FONTAWESOME_LOAD_DESC"
+               default="0"
+               class="btn-group"
+               filter="boolean"
+               >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="cache_duration"
+               type="text"
+               label="COM_JFBCONNECT_CONFIG_CACHE_DURATION_LABEL"
+               description="COM_JFBCONNECT_CONFIG_CACHE_DURATION_DESC"
+               default="15"
+               length="40"
+               filter="string"
+        >
+        </field>
+        <field name="facebook_display_errors"
+               type="list"
+               label="COM_JFBCONNECT_CONFIG_FB_API_DISPLAY_ERRORS_LABEL"
+               description="COM_JFBCONNECT_CONFIG_FB_API_DISPLAY_ERRORS_DESC"
+               default="0"
+               filter="integer"
+        >
+            <option value="0">COM_JFBCONNECT_CONFIG_OFF_LABEL</option>
+            <option value="1">COM_JFBCONNECT_CONFIG_LOGGING_ONLY_LABEL</option>
+            <option value="2">COM_JFBCONNECT_CONFIG_ON_LABEL</option>
+
+        </field>
+        <field name="facebook_curl_disable_ssl"
+               type="radio"
+               label="COM_JFBCONNECT_CONFIG_FB_API_DISABLE_SSL_VAL_LABEL"
+               description="COM_JFBCONNECT_CONFIG_FB_API_DISABLE_SSL_VAL_DESC"
+               default="0"
+               class="btn-group"
+               filter="boolean"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+    </fieldset>
+    <fieldset name="misc">
+        <field name="sc_download_id"
+               type="text"
+               label="COM_JFBCONNECT_CONFIG_MISC_SOURCECOAST_SUBSCRIPTION_ID_LABEL"
+               description="COM_JFBCONNECT_CONFIG_MISC_SOURCECOAST_SUBSCRIPTION_ID_DESC"
+               default=""
+               length="40"
+               filter="string"
+        />
+        <field name="show_powered_by_link"
+               type="radio"
+               label="COM_JFBCONNECT_CONFIG_MISC_SHOW_POWERED_LINK_LABEL"
+               description="COM_JFBCONNECT_CONFIG_MISC_SHOW_POWERED_LINK_DESC"
+               default="0"
+               class="btn-group"
+               filter="boolean"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+    </fieldset>
+</form>

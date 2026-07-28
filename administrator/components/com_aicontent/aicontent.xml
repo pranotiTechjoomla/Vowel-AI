@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" method="upgrade" version="4.0">
+    <name>com_aicontent</name>
+    <author>Vowel LMS</author>
+    <version>1.0.0</version>
+    <description>AI Content</description>
+
+    <administration>
+        <menu link="index.php?option=com_aicontent">AI Content</menu>
+        <files folder="administrator/components/com_aicontent">
+            <filename>aicontent.php</filename>
+            <filename>controller.php</filename>
+            <folder>views</folder>
+        </files>
+    </administration>
+</extension>

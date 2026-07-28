@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="23px" height="15px" viewBox="0 0 23 15" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: sketchtool 61.1 (101010) - https://sketch.com -->
+    <title>076890C4-8E38-4D34-9FBE-371922D53415mdpi/</title>
+    <desc>Created with sketchtool.</desc>
+    <defs>
+        <circle id="path-1" cx="18.5" cy="1.5" r="1.5"></circle>
+        <filter x="-116.7%" y="-83.3%" width="333.3%" height="333.3%" filterUnits="objectBoundingBox" id="filter-2">
+            <feOffset dx="0" dy="1" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="1" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.596078431   0 0 0 0 0.596078431   0 0 0 0 0.596078431  0 0 0 0.1 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="03-Ongoing-Course---Landing-Page" transform="translate(-161.000000, -281.000000)">
+            <g id="Group-6" transform="translate(54.000000, 280.000000)">
+                <g id="Group-10" transform="translate(108.000000, 2.000000)">
+                    <g id="thin-0008_book_reading_read_manual" transform="translate(0.000000, 1.000000)" stroke="#5C6D87" stroke-linecap="round" stroke-linejoin="round">
+                        <g id="Group">
+                            <line x1="2.57386316" y1="4.05263158" x2="6.23103158" y2="4.05263158" id="Shape"></line>
+                            <line x1="2.57386316" y1="6.26315789" x2="6.23103158" y2="6.26315789" id="Shape"></line>
+                            <line x1="2.57386316" y1="8.47368421" x2="6.23103158" y2="8.47368421" id="Shape"></line>
+                            <line x1="11.4291579" y1="4.05263158" x2="15.0657684" y2="4.05263158" id="Shape"></line>
+                            <line x1="11.4291579" y1="6.26315789" x2="15.0657684" y2="6.26315789" id="Shape"></line>
+                            <line x1="11.4291579" y1="8.47368421" x2="15.0657684" y2="8.47368421" id="Shape"></line>
+                            <path d="M8.81631579,12.2191263 L8.81631579,1.41849474 C8.81631579,0.748336842 6.97369474,0.205210526 4.59214737,0.205210526 C2.21104211,0.205210526 0.368421053,0.748336842 0.368421053,1.41849474 L0.368421053,12.2191263 C1.13643158,12.0090526 3.01825263,11.8880632 4.59214737,11.8880632 C6.16677895,11.8880632 7.28036842,12.0090526 8.81631579,12.2191263 L8.81631579,12.2191263 Z" id="Shape"></path>
+                            <path d="M17.2642105,12.2191263 L17.2642105,1.41849474 C17.2642105,0.748336842 15.4215895,0.205210526 13.0404842,0.205210526 C10.6589368,0.205210526 8.81631579,0.748336842 8.81631579,1.41849474 L8.81631579,12.2191263 C10.3522632,12.0090526 11.4659263,11.8880632 13.0404842,11.8880632 C14.6141579,11.8880632 16.4962,12.0090526 17.2642105,12.2191263 L17.2642105,12.2191263 Z" id="Shape"></path>
+                        </g>
+                    </g>
+                    <g id="Oval-2">
+                        <use fill="black" fill-opacity="1" filter="url(#filter-2)" xlink:href="#path-1"></use>
+                        <use fill="#EE6852" fill-rule="evenodd" xlink:href="#path-1"></use>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="system" method="upgrade">
+	<name>plg_system_vowelproctor</name>
+	<author>Vowel LMS</author>
+	<authorEmail>balu.shinde@vowellms.com</authorEmail>
+	<authorUrl>https://vowellms.com</authorUrl>
+	<creationDate>2026-06-02</creationDate>
+	<version>1.0.0</version>
+	<description>Quiz proctoring for com_tmt — webcam monitoring, tab-switch detection, fullscreen enforcement, copy-paste blocking, and AI face detection.</description>
+
+	<files>
+		<filename plugin="vowelproctor">vowelproctor.php</filename>
+		<folder>js</folder>
+		<folder>css</folder>
+		<folder>sql</folder>
+		<folder>language</folder>
+	</files>
+
+	<languages folder="language">
+		<language tag="en-GB">en-GB/en-GB.plg_system_vowelproctor.ini</language>
+		<language tag="en-GB">en-GB/en-GB.plg_system_vowelproctor.sys.ini</language>
+	</languages>
+
+	<install>
+		<sql>
+			<file driver="mysql" charset="utf8">sql/install.mysql.utf8.sql</file>
+		</sql>
+	</install>
+
+	<uninstall>
+		<sql>
+			<file driver="mysql" charset="utf8">sql/uninstall.mysql.utf8.sql</file>
+		</sql>
+	</uninstall>
+
+	<config>
+		<fields name="params">
+			<fieldset name="basic" label="PLG_SYSTEM_VOWELPROCTOR_FIELDSET_BASIC">
+
+				<field name="require_webcam" type="radio" layout="joomla.form.field.radio.switcher"
+					label="PLG_SYSTEM_VOWELPROCTOR_REQUIRE_WEBCAM_LABEL"
+					description="PLG_SYSTEM_VOWELPROCTOR_REQUIRE_WEBCAM_DESC"
+					default="1">
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+
+				<field name="snapshot_interval" type="number"
+					label="PLG_SYSTEM_VOWELPROCTOR_SNAPSHOT_INTERVAL_LABEL"
+					description="PLG_SYSTEM_VOWELPROCTOR_SNAPSHOT_INTERVAL_DESC"
+					default="30" min="10" max="300" />
+
+				<field name="enforce_fullscreen" type="radio" layout="joomla.form.field.radio.switcher"
+					label="PLG_SYSTEM_VOWELPROCTOR_FULLSCREEN_LABEL"
+					description="PLG_SYSTEM_VOWELPROCTOR_FULLSCREEN_DESC"
+					default="1">
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+
+				<field name="enable_face_detection" type="radio" layout="joomla.form.field.radio.switcher"
+					label="PLG_SYSTEM_VOWELPROCTOR_FACE_DETECTION_LABEL"
+					description="PLG_SYSTEM_VOWELPROCTOR_FACE_DETECTION_DESC"
+					default="1">
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+
+				<field name="high_violation_threshold" type="number"
+					label="PLG_SYSTEM_VOWELPROCTOR_HIGH_THRESHOLD_LABEL"
+					description="PLG_SYSTEM_VOWELPROCTOR_HIGH_THRESHOLD_DESC"
+					default="3" min="1" max="10" />
+
+				<field name="medium_violation_threshold" type="number"
+					label="PLG_SYSTEM_VOWELPROCTOR_MEDIUM_THRESHOLD_LABEL"
+					description="PLG_SYSTEM_VOWELPROCTOR_MEDIUM_THRESHOLD_DESC"
+					default="5" min="1" max="20" />
+
+			</fieldset>
+
+			<!-- ── Screen Recording ──────────────────────────────────── -->
+			<fieldset name="recording" label="PLG_SYSTEM_VOWELPROCTOR_FIELDSET_RECORDING">
+
+				<field name="enable_screen_recording" type="radio" layout="joomla.form.field.radio.switcher"
+					label="PLG_SYSTEM_VOWELPROCTOR_SCREEN_REC_LABEL"
+					description="PLG_SYSTEM_VOWELPROCTOR_SCREEN_REC_DESC"
+					default="0">
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+
+				<field name="require_screen_recording" type="radio" layout="joomla.form.field.radio.switcher"
+					label="PLG_SYSTEM_VOWELPROCTOR_REQUIRE_REC_LABEL"
+					description="PLG_SYSTEM_VOWELPROCTOR_REQUIRE_REC_DESC"
+					default="0">
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+
+				<field name="recording_chunk_interval" type="number"
+					label="PLG_SYSTEM_VOWELPROCTOR_CHUNK_INTERVAL_LABEL"
+					description="PLG_SYSTEM_VOWELPROCTOR_CHUNK_INTERVAL_DESC"
+					default="60" min="15" max="300" />
+
+				<field name="ffmpeg_path" type="text"
+					label="PLG_SYSTEM_VOWELPROCTOR_FFMPEG_PATH_LABEL"
+					description="PLG_SYSTEM_VOWELPROCTOR_FFMPEG_PATH_DESC"
+					default="" size="60" />
+
+			</fieldset>
+
+			<!-- ── S3 Storage ────────────────────────────────────────────── -->
+			<fieldset name="s3" label="PLG_SYSTEM_VOWELPROCTOR_FIELDSET_S3">
+
+				<field name="enable_s3" type="radio" layout="joomla.form.field.radio.switcher"
+					label="PLG_SYSTEM_VOWELPROCTOR_S3_ENABLE_LABEL"
+					description="PLG_SYSTEM_VOWELPROCTOR_S3_ENABLE_DESC"
+					default="0">
+					<option value="1">JYES</option>
+					<option value="0">JNO</option>
+				</field>
+
+				<field name="s3_bucket" type="text"
+					label="PLG_SYSTEM_VOWELPROCTOR_S3_BUCKET_LABEL"
+					description="PLG_SYSTEM_VOWELPROCTOR_S3_BUCKET_DESC"
+					default="" size="60" />
+
+				<field name="s3_region" type="text"
+					label="PLG_SYSTEM_VOWELPROCTOR_S3_REGION_LABEL"
+					description="PLG_SYSTEM_VOWELPROCTOR_S3_REGION_DESC"
+					default="us-east-1" size="30" />
+
+				<field name="s3_access_key" type="text"
+					label="PLG_SYSTEM_VOWELPROCTOR_S3_KEY_LABEL"
+					description="PLG_SYSTEM_VOWELPROCTOR_S3_KEY_DESC"
+					default="" size="60" />
+
+				<field name="s3_secret_key" type="password"
+					label="PLG_SYSTEM_VOWELPROCTOR_S3_SECRET_LABEL"
+					description="PLG_SYSTEM_VOWELPROCTOR_S3_SECRET_DESC"
+					default="" size="60" />
+
+				<field name="s3_prefix" type="text"
+					label="PLG_SYSTEM_VOWELPROCTOR_S3_PREFIX_LABEL"
+					description="PLG_SYSTEM_VOWELPROCTOR_S3_PREFIX_DESC"
+					default="proctor" size="40" />
+
+			</fieldset>
+
+		</fields>
+	</config>
+</extension>

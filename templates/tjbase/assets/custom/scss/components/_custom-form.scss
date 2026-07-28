@@ -1,0 +1,146 @@
+/*======================================
+ * Custom form styling
+ * =====================================*/
+.custom-form-style .form-control,
+.tjBs3 .tjlms-wrapper input[type="text"],
+#jtwrap input[type="text"],
+#jtwrap textarea,
+.tjBs3 .com_tjlms input,
+#jtwrap input,
+.custom-form-style input,
+.tjBs3 .chzn-container a,
+#jtwrap .chzn-container a,
+.tjBs3 select,
+#jtwrap select,
+.custom-form-style select,
+.custom-form-style .chzn-container a{
+    margin-top: 0px;
+   /* padding: .375rem 0; */
+    border-color: #ced4da;
+    border-style: solid;
+    box-shadow: none;
+    border-width: 0 0 1px 0;
+    border-radius: 0;
+    color: #323e53;
+    font-size: 13px;
+    font-weight: 200;
+    background: transparent;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+    height: 32px !important;
+}
+#jtwrap .jt-ticket-buttons .ticketCount {
+    height: 27px !important;
+    margin-top: 0px;
+    color: #fff;
+}
+.tjBs3 .custom-form-style button.btn {
+    height: 32px !important;
+    margin-top: 2px;
+}
+.tjBs3 .custom-form-style .btn-primary#searchEventBtn {
+    border: none;
+    color: #3299FF;
+    padding: 2px 10px;
+    .fa{
+
+    }
+}
+.tjBs3 input {
+    padding-left: 8px;
+}
+.custom-form-style .has-success .form-control,
+.custom-form-style .has-error .form-control,
+.custom-form-style .form-control:focus,
+.custom-form-style .has-success .form-control:focus,
+.custom-form-style .has-error .form-control:focus,
+.custom-form-style .chzn-container {
+    box-shadow: none;
+}
+.custom-form-style .form-control:focus,
+.custom-form-style .has-success .form-control:focus,
+.custom-form-style .has-error .form-control:focus,
+.custom-form-style .chzn-container {
+    border-bottom-width: 1.5px;
+}
+.custom-form-style .form-control[disabled], .custom-form-style fieldset[disabled] .form-control {
+    opacity: 0.7;
+    color: #cbd2d6;
+    border-color: #cbd2d6;
+    background: none;
+}
+.custom-form-style textarea.form-control,
+.custom-form-style .jlike_textarea.form-control {
+    padding: 10px;
+    border-style: dotted;
+    border-width: 1px;
+    background-color: #fff;
+}
+.custom-form-style .nav.nav-tabs li {
+    margin-right: 2px;
+    font-size: 14px;
+}
+.tj-searchtool-fliter{
+    margin-bottom: 15px;
+    .custom-form-style{
+        .input-group{
+            input{
+                margin-top: 2px;
+                border-color: #ced4da;
+                border-style: solid;
+                box-shadow: none;
+                border-width: 0 0 1px 0;
+                border-radius: 0;
+                color: #323e53;
+                font-size: 13px;
+                font-weight: 200;
+                background: transparent;
+                line-height: 24px;
+                letter-spacing: 0.2px;
+                height: 32px !important;
+                padding-right: 25px;
+            }
+            .search-btn{
+                position: absolute;
+                right: 0;
+                top: 5px;
+                z-index: 100;
+                outline: none !important;
+                box-shadow: none !important;
+                padding: 2px;
+                background-color: transparent;
+                color: #3398fc;
+                margin-left: -18px;
+            }
+        }
+        .search__options{
+            li{
+                display: inline-block;
+            } 
+        }
+        .caret{
+            margin: 0 0 0 5px;
+        }
+        #list_limit_chzn{
+            width:70px !important;
+        }
+    }
+}
+.mobile{
+    .tj-searchtool-fliter{
+        .search__options{
+            margin-top: 15px;
+            .sarchtool-close{
+                margin-right: 0;
+            }
+        }
+    } 
+}
+button.js-stools-btn-clear {
+    line-height: 20px !important;
+}
+@media (max-width: 767px) {
+	button.js-stools-btn-clear {
+		min-width: auto !important;;
+	}
+}

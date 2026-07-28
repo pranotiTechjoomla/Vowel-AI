@@ -1,0 +1,20 @@
+#resendMsg {
+	padding-top: 7px;
+}
+.tjlogin-input-group {
+	position: relative;
+	display: -ms-flexbox;
+	display: flex;
+	-ms-flex-align: stretch;
+	align-items: stretch;
+	width: 100% !important;
+}
+
+.tjlogin-select-addon {
+	width: 120px !important;
+}
+
+.tjlogin-text-addon.input-group-addon {
+	width: auto;
+}
+

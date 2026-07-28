@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="18px" height="12px" viewBox="0 0 18 12" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: sketchtool 52.6 (67491) - http://www.bohemiancoding.com/sketch -->
+    <title>28F4D4DE-8F70-4AA3-8314-C701DE878198</title>
+    <desc>Created with sketchtool.</desc>
+    <defs>
+        <polygon id="path-1" points="14.25 0 11.25 0 5.3325 9.4725 3.375 6 6.75 0 3.75 0 0.375 6 3.75 12 6.75 12 12.6675 2.5275 14.625 6 11.25 12 14.25 12 17.625 6"></polygon>
+    </defs>
+    <g id="Desktop-website" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Learning-nuggets_Table" transform="translate(-349.000000, -857.000000)">
+            <g id="Learning-nuggets" transform="translate(330.000000, 490.000000)">
+                <g id="course-1">
+                    <g id="1-copy-3" transform="translate(19.000000, 360.000000)">
+                        <g id="ic_media" transform="translate(0.000000, 7.000000)">
+                            <mask id="mask-2" fill="white">
+                                <use xlink:href="#path-1"></use>
+                            </mask>
+                            <use id="Path" fill="#95A3B7" xlink:href="#path-1"></use>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

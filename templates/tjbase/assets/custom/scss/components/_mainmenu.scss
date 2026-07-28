@@ -1,0 +1,315 @@
+/*=====================================
+ * Dropdown Menu
+ * ====================================*/
+
+.nav-tabs>li>a {
+    display: inline-block !important;
+}
+
+.navbar-nav>li>a,
+.navbar-nav>li>a:hover,
+.navbar-nav>li>a:focus,
+.navbar-nav>li>a:active {
+    background: transparent;
+    color: #fff;
+}
+
+.nav-pills>li.active>a,
+.nav-pills>li.active>a:focus,
+.nav-pills>li.active>a:hover {
+    background-color: transparent;
+}
+
+.nav>li>a:focus,
+.nav>li>a:hover {
+    background-color: transparent;
+}
+
+.nav-pills>li>a {
+    color: #fff;
+    text-shadow: 0.1px 0.1px 0px #fff;
+}
+
+.nav .open>a,
+.nav .open>a:focus,
+.nav .open>a:hover {
+    background: transparent;
+}
+
+@media screen and (min-width:992px) {
+    .navbar-nav>li>a {
+        padding: 10px 15px 30px 15px;
+    }
+    .navbar-nav>li.active>a {
+        padding: 10px 15px 25px 15px;
+        border-bottom: 5px solid #ccc;
+    }
+    .tjbase-submenu-1 .navbar-nav>li>a {
+        padding: 10px 15px 10px 15px;
+    }
+    .tjbase-submenu-1 .navbar-nav>li.active>a {
+        padding: 10px 15px 5px 15px;
+        border-bottom: 5px solid #ccc;
+    }
+    .tjbase-submenu-2 .navbar-nav>li>a {
+        padding: 10px 15px 10px 15px;
+    }
+    .tjbase-submenu-2 .navbar-nav>li.active>a {
+        padding: 10px 15px 5px 15px;
+        border-bottom: 5px solid #383838;
+    }
+    .deeper:hover>.dropdown-menu {
+        display: block;
+    }
+}
+
+.dropdown-menu {
+    margin: 0 !important;
+}
+
+.dropdown-menu>li>a:focus,
+.dropdown-menu>li>a:hover {
+    background-color: #383838;
+    color: #fff;
+}
+
+.dropdown-menu>.active>a {
+    background-color: #999;
+    color: #fff;
+}
+
+.dropdown-menu>.active>a:focus,
+.dropdown-menu>.active>a:hover {
+    background-color: #383838;
+    color: #fff;
+}
+
+.dropdown-submenu>a:after {
+    display: block;
+    content: " ";
+    float: right;
+    width: 0;
+    height: 0;
+    border-color: transparent;
+    border-style: solid;
+    border-width: 5px 0 5px 5px;
+    margin-top: 5px;
+    margin-right: -5px;
+    border-left-color: #333;
+}
+
+.dropdown-submenu.active>a:after {
+    border-left-color: #fff;
+}
+
+.dropdown-submenu:hover>a:after {
+    border-left-color: #fff;
+}
+
+.dropdown-submenu:hover>.dropdown-menu {
+    display: block;
+    top: 0;
+    left: 100%;
+}
+
+.caret {
+    margin-left: 5px;
+}
+
+.dropdown-menu {
+    border-radius: 0;
+    padding: 0;
+    left: 15px;
+}
+
+.dropdown-menu>li:last-child>a {
+    border-bottom: 0;
+}
+
+@media screen and (min-width:992px) {
+    .dropdown-toggle:hover+.dropdown-menu {
+        display: block;
+    }
+    li.dropdown-submenu {
+        position: relative;
+    }
+}
+
+
+/*======================================
+  * Mobile Menu
+  * =====================================*/
+
+.Mod-headerMobileMenu {
+    float: right;
+    display: inline-block;
+}
+.hamburger-toggle-block ul li a>.caret {
+    background-image: url(../../../assets/custom/images/down-arrow-white.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    height: 33px;
+    width: 33px;
+    float: right;
+    margin-right: 4px;
+    position: absolute;
+    right: 0;
+    top: 3px;
+    transition: all 0.5s;
+    border: 1px solid #fff0;
+    border-radius: 3px;
+}
+
+@media screen and (min-width:992px) {
+    .hamburger-toggle-btn {
+        margin-top: 18px;
+    }
+    .Mod-headerMobileMenu {
+        display: none;
+    }
+}
+
+.hamburger-toggle-block {
+    position: fixed;
+    right: 0px;
+    top: 0;
+    width: 250px;
+    background: #ccc;
+    height: 100%;
+    overflow-y: scroll;
+    z-index: 9999;
+    transition: right 1s;
+    background: #333;
+    transition-timing-function: ease-in-out;
+    border: 0 !important;
+}
+
+.hamburger-toggle-block.closed {
+    right: -250px;
+    transition: right 1s;
+    transition-timing-function: ease-in-out;
+}
+
+.hamburger-toggle-block .nav-pills>li,
+.hamburger-toggle-block .nav-pills>li.deeper.dropdown.parent {
+    float: none;
+    display: block !important;
+}
+
+.hamburger-toggle-block .nav-pills>li>a {
+    color: #fff;
+}
+
+.hamburger-toggle-block .open>.dropdown-menu {
+    position: relative;
+    width: 100%;
+    background: transparent;
+    padding: 0 20px;
+    border: 0;
+    box-shadow: none;
+}
+
+.hamburger-toggle-block .dropdown-menu>li>a {
+    color: #fff;
+}
+
+.hamburger-header {
+    color: #fff;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-bottom: 1px solid #fff;
+    font-size: 18px;
+}
+
+.hamburger-header .fa {
+    margin-top: 3px;
+}
+
+.tj-overlay {
+    position: fixed;
+    height: 100%;
+    width: 100%;
+    background: #333;
+    opacity: 0.5;
+    z-index: 1;
+    transition: opacity 1s;
+    transition-timing-function: ease-in-out;
+}
+
+body.noscroll {
+    overflow: hidden;
+}
+
+.nodropdown+ul.dropdown-menu {
+    display: none !important;
+}
+
+.nodropdown .caret {
+    display: none !important;
+}
+
+
+/*======================================
+  * Submenus
+  * =====================================*/
+
+@media screen and (max-width:991px) {
+    .tjbase-submenu-1 .nav {
+        width: 100%;
+        overflow-x: scroll;
+        white-space: nowrap;
+        margin: 0;
+    }
+    .tjbase-submenu-1 .nav>li {
+        display: inline-block;
+        float: none;
+    }
+    .tjbase-submenu-1 .navbar-nav>li>a {
+        padding: 7px 10px;
+    }
+    .tjbase-submenu-1 .navbar-nav>li.active>a {
+        padding: 7px 10px 4px 10px;
+        border-bottom: 3px solid #ccc;
+    }
+}
+.hamburger-toggle-block .nav-pills>li {
+    border-radius: 3px;
+    margin-bottom: 8px;
+    margin-left: 0;
+    position: relative;
+    -webkit-box-shadow: 0 1px 4px 0 rgba(0,0,0,0.3);
+    -moz-box-shadow: 0 1px 4px 0 rgba(0,0,0,0.3);
+    box-shadow: 0 1px 4px 0 rgba(0, 0, 0, 0);
+}
+.hamburger-toggle-block .open>.dropdown-menu {
+    position: relative;
+    width: 100%;
+    background: transparent;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    left: 0;
+    float: none;
+}
+.hamburger-toggle-block .nav-pills li a {
+    padding:10px 15px !important;
+}
+.hamburger-toggle-block .dropdown-menu>li>a {
+    color: #fff;
+}
+.hamburger-toggle-block .nav-pills>li.active>a{
+    font-weight: bold !important;
+    color: #0898fa !important;
+}
+.hamburger-toggle-block .nav-pills > li.deeper.dropdown.parent.open a >.caret{
+    transform: rotate(180deg);
+}
+.dropdown-menu>li>a {
+    display: block;
+    padding: 3px 20px;
+    clear: both;
+    font-weight: normal;
+    line-height: 1.42857;
+    color: #333;
+    white-space: nowrap;
+}

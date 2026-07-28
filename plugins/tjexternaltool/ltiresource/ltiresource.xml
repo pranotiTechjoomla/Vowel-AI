@@ -1,0 +1,39 @@
+<?xml version = "1.0" encoding = "utf-8" ?>
+<extension version="3.0" type="plugin" group="tjexternaltool" method="upgrade">
+	<name>LTIRESOURCE</name>
+	<author>Techjoomla</author>
+	<creationDate>20th May 2024</creationDate>
+	<copyright>Copyright (C) 2014 - 2024 Techjoomla. All rights reserved.</copyright>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<authorEmail>extensions@techjoomla.com</authorEmail>
+	<authorUrl>https://techjoomla.com</authorUrl>
+	<version>5.0.0</version>
+	<description>PLG_TJEXTERNALTOOL_LTIRESOURSE_DESC</description>
+
+	<files>
+		<file plugin="ltiresource">ltiresource.php</file>
+		<folder>ltiresource</folder>
+	</files>
+	<languages folder="language">
+			<language tag="en-GB">en-GB.plg_tjexternaltool_ltiresource.ini</language>
+			<language tag="en-GB">en-GB.plg_tjexternaltool_ltiresource.sys.ini</language>
+	</languages>
+
+	<!-- Fields for Joomla 1.8.x and onwards -->
+	<config name="params">
+		<fields name="params">
+			<fieldset name="basic" label="PLG_TJEXTERNALTOOL_LTIRESOURSE_PARAMETER" >
+				<field name="plugin_name" type="text"  label="PLG_TJEXTERNALTOOL_LTIRESOURSE_NAME" default="Ltiresource"/>
+				<field name="oauth_signature_method" type="text" label="PLG_TJEXTERNALTOOL_SIGNATURE_METHOD" default="HMAC-SHA1"/>
+				<field name="oauth_version" type="text" label="PLG_TJEXTERNALTOOL_OUATH_VERSION" default="1.0"/>
+				<field name="lti_version" type="text" label="PLG_TJEXTERNALTOOL_LTI_VERSION" default="LTI-1p0"/>
+				<field name="lti_message_type" type="text" label="PLG_TJEXTERNALTOOL_LTI_MSG_TYPE" default="basic-lti-launch-request"/>
+				<field name="tool_consumer_instance_guid" type="text" label="PLG_TJEXTERNALTOOL_TOOL_CONSUMER_INSTANCE_GUID" default="05e55908852a5a4c2813938891a9a49c8939be99.acme.instructure.com"/>
+				<field name="tool_consumer_info_version" type="text" label="PLG_TJEXTERNALTOOL_TOOL_CONSUMER_INFO_VERSION" default="cloud"/>
+				<field name="tool_consumer_info_product_family_code" type="text" label="PLG_TJEXTERNALTOOL_TOOL_CONSUMER_PRODUCT_FAMILY_CODE" default="canvas"/>
+				<field name="custom_canvas_api_domain" type="text" label="PLG_TJEXTERNALTOOL_TOOL_CUSTOM_CANVAS_API_DOMAIN" default="acme.instructure.com"/>
+				<field name="custom_canvas_assignment_points_possible" type="text" label="PLG_TJEXTERNALTOOL_TOOL_CUSTOM_ASSIGNMENT_POINTS_POSSIBLE" default="100"/>
+			</fieldset>
+		</fields>
+	</config>
+</extension>

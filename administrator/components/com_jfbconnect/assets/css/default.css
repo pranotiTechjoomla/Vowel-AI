@@ -1,0 +1,252 @@
+.sourcecoast.ns-bs5 .filter-search {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.sourcecoast.ns-bs5 .filter-select {
+    display: flex;
+}
+
+.sourcecoast.ns-bs5 #filter-bar {
+    height: auto;
+}
+
+.active span.autotuneGood,
+.active span.autotuneBad {
+    color:#FFFFFF;
+}
+
+.autotuneGood {
+    color:#00AA00;
+}
+
+.autotuneBad, .jfbc-error {
+    color:#BB0000;
+    font-weight:bold;
+}
+
+.autotune ul.nav-stacked {
+    padding:0;
+}
+
+.sourcecoast.ns-bs5 .autotune .sidebar-nav {
+    max-height: 75vh;
+    overflow-y: scroll;
+    background: var(--atum-sidebar-bg) !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.16), 0 2px 4px rgba(0, 0, 0, 0.23);
+}
+.sourcecoast.ns-bs5 .autotune .sidebar-nav ul {
+    padding-left: .5rem;
+}
+.sourcecoast.ns-bs5 .autotune .sidebar-nav li {
+    margin-bottom: .5rem;
+    border-bottom: solid 1px var(--atum-bg-light);
+}
+.sourcecoast.ns-bs5 .autotune .sidebar-nav li.nav-header {
+    padding: .5rem 0 .2rem;
+    margin-bottom: .5rem;
+    color: var(--atum-text-light);
+    border: 0; }
+.sourcecoast.ns-bs5 .autotune .sidebar-nav li.divider {
+    margin: .3rem 0;
+    border-bottom: 0; }
+.sourcecoast.ns-bs5 .autotune .sidebar-nav li a {
+    position: relative;
+    display: block;
+    padding: .35rem .35rem .35rem 1.2rem;
+    overflow: hidden;
+    font-weight: 400;
+    color: var(--atum-text-light);
+    text-decoration: none; }
+
+.jfbcControlIcons {
+    clear:both;
+    z-index:8;
+}
+
+.jfbcControlIcons div.icon-wrapper {
+    display:block !important;
+    width:auto !important;
+    height:auto !important;
+    line-height:1rem !important;
+    background:none;
+}
+
+
+.jfbcControlIcons div.icon {
+    text-align:center;
+    margin: 0.5rem;
+    float:left;
+}
+
+.jfbcControlIcons div.icon a {
+    background-color:#fff;
+    background-position:-30px;
+    display:block;
+    float:left;
+    height:auto;
+    padding: 0px 5px 15px 5px;
+    width:108px;
+    color:#565656;
+    vertical-align:middle;
+    text-decoration:none;
+    border:1px solid #CCC;
+    -webkit-border-radius:5px;
+    -moz-border-radius:5px;
+    border-radius:5px;
+    -webkit-transition-property:background-position;
+    -moz-transition-property:background-position;
+    -webkit-transition-duration:.8s;
+    -moz-transition-duration:.8s;
+}
+
+.jfbcControlIcons div.icon a:hover {
+    background-position:0;
+    -webkit-border-bottom-left-radius:50% 20px;
+    -moz-border-radius-bottomleft:50% 20px;
+    border-bottom-left-radius:50% 20px;
+    -webkit-box-shadow:-5px 10px 15px rgba(0, 0, 0, 0.25);
+    -moz-box-shadow:-5px 10px 15px rgba(0, 0, 0, 0.25);
+    box-shadow:-5px 10px 15px rgba(0, 0, 0, 0.25);
+    position:relative;
+    z-index:10;
+}
+
+.jfbcControlIcons div.icon .fa{
+    padding:15px 20px;
+    margin:0 auto;
+}
+
+
+.jfbcControlIcons div.icon a span {
+    display:block;
+}
+
+.jfbcControlIcons .warning {
+    color: #c00;
+    font-weight: bold;
+}
+
+/* Configuration area */
+.sourcecoast .control-group > label {
+    float: left;
+    width:235px;
+}
+
+
+/* Configuration > Provider tabs for images */
+.sourcecoast .radio.btn-group input[type="radio"] {
+    display:none;
+}
+
+.sourcecoast .radio.btn-group > label:first-of-type {
+    border-top-left-radius:4px;
+    border-bottom-left-radius:4px;
+    -webkit-border-top-left-radius:4px;
+    -webkit-border-bottom-left-radius:4px;
+}
+
+.sourcecoast .radio {
+    padding-left:0px !important;
+}
+
+.tip-wrap {
+    z-index:50;
+}
+
+.sourcecoast .pane-slider {
+    padding:10px;
+}
+
+.sourcecoast .form-horizontal .controls.login-button {
+    margin-left: 0px;
+}
+
+.sourcecoast .controls.login-button input[type="radio"] {
+    margin: 10px 5px 0px 5px;
+    display: block !important;
+}
+
+
+.sourcecoast .login-button .providername {
+    display: none;
+}
+
+.sourcecoast .login-button div.option,
+.sourcecoast .login-button div.option input {
+    float: none !important;
+}
+
+/* Autotune */
+
+.config_row {
+    margin-bottom:10px;
+}
+
+
+/* Joomla 4 styles for Joomla 3 compatibility */
+.sourcecoast .options-form {
+    width: 100%;
+    padding: 1vw 2vw;
+    margin-bottom: 1rem;
+    color: var(--atum-text-dark);
+    background-color: #fff;
+    border: 1px solid var(--bluegray);
+    border-radius: 0 !important;
+}
+
+.sourcecoast .options-form > legend {
+    width: auto;
+    border-bottom: none;
+}
+
+.sourcecoast .tab-pane {
+    display: none;
+    padding: 30px 2vw;
+    background-color: #fff;
+    border: 1px solid var(--bluegray);
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.sourcecoast.ns-bs5 .btn-group {
+    display: inline-flex;
+}
+
+.sourcecoast.ns-bs5 .btn-group .btn {
+    border-color: #CCC;
+}
+
+.sourcecoast.ns-bs5 input[type="text"] {
+    width: 100%;
+    height: calc(1.5em + 1.2rem + 2px);
+    margin-bottom: 0px;
+}
+
+.sourcecoast.ns-bs5 .quick-icons .nav {
+    grid-template-columns: repeat(auto-fit,minmax(100px,1fr)) !important;
+}
+
+.sourcecoast.ns-bs5 .quick-icons .quickicon-info,
+.sourcecoast.ns-bs5 .quick-icons .quickicon-name {
+    justify-content: center;
+}
+
+.sourcecoast.ns-bs5 .card-header {
+    display: flex;
+}
+.sourcecoast.ns-bs5 .card-header .module-actions {
+    order: 1;
+    margin-inline-start: auto;
+}
+
+.sourcecoast.ns-bs5 .form-select[multiple],
+.sourcecoast.ns-bs5 [multiple].custom-select,
+.sourcecoast.ns-bs5 #social_graph_skip_components {
+    padding: 0;
+}
+
+.d-flex .sourcecoast.ns-bs5 .control-group .control-label,
+.d-flex .sourcecoast.ns-bs5 .control-group label {
+    width: 100%;
+}

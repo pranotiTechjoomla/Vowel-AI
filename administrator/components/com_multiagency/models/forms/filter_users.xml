@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fields name="filter" >
+		<field
+			name="search"
+			type="text"
+			label="COM_MULTIAGENCY_FILTER_SEARCH_NAME"
+			description="COM_MULTIAGENCY_FILTER_SEARCH_NAME_DESC"
+			hint="JSEARCH_FILTER"/>
+		<field
+			name="agencies"
+			type="agencies"
+			label="COM_MULTIAGENCY_SELECT_AGENCY"
+			description="COM_JTICKETING_TITLE_DESC"
+			onchange="this.form.submit();"
+			>
+		</field>
+		<field
+			name="agency_role"
+			type="sql"
+			query="SELECT `id`, `name` FROM `#__tjsu_roles`  WHERE `client` = 'com_multiagency'"
+			key_field="id"
+			value_field="name"
+			default="0"
+			required="true"
+			label="COM_MULTIAGENCY_AGENCY_ROLE"
+			onchange="this.form.submit();"
+			description="COM_MULTIAGENCY_AGENCY_ROLE_DESC" >
+			<option value="0">COM_MULTIAGENCY_AGENCY_ROLE</option>
+		</field>
+	</fields>
+
+	<fields name="list">
+		<field name="limit" type="limitbox" class="input-mini" default="25" onchange="this.form.submit();" />
+	</fields>
+</form>

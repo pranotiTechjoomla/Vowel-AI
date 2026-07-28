@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="3.1" type="plugin" group="tjreports" method="upgrade">
+	<name>PLG_TJREPORTS_PROCTORINGREPORT</name>
+	<author>Vowel LMS</author>
+	<authorEmail>balu.shinde@vowellms.com</authorEmail>
+	<authorUrl>https://vowellms.com</authorUrl>
+	<creationDate>2026-06-02</creationDate>
+	<version>1.0.0</version>
+	<description>PLG_TJREPORTS_PROCTORINGREPORT_DESC</description>
+
+	<files>
+		<filename plugin="proctoringreport">proctoringreport.php</filename>
+		<filename>index.html</filename>
+		<folder>language</folder>
+	</files>
+</extension>

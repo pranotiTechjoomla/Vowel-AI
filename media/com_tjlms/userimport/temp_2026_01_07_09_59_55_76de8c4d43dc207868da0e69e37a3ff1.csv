@@ -1,0 +1,2 @@
+user_match_key,id,firstname,lastname,password,username,email,timezone,add_courses,remove_courses,assignment_start(yyyy-mm-dd),assignment_due(yyyy-mm-dd),add_groups,remove_groups,course_status,course_completiondate(yyyy-mm-dd)
+username,,,,,shinderohan1608@gmail.com,,,65,,2026-01-07,2026-01-08,,,,

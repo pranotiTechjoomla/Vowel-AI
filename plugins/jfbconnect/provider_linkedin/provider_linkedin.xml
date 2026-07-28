@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension  type="plugin" group="jfbconnect" method="upgrade" client="site">
+    <name>JFBConnect Provider - LinkedIn</name>
+    <version>9.1.55</version>
+    <creationDate>2023/11/27</creationDate>
+    <author>SourceCoast | www.sourcecoast.com</author>
+    <authorEmail>support@sourcecoast.com</authorEmail>
+    <authorUrl>http://www.sourcecoast.com</authorUrl>
+    <copyright>Copyright (C) 2010-2023 SourceCoast. All rights reserved.</copyright>
+    <license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+    <description>LinkedIn authentication for JFBConnect</description>
+    <scriptfile>script.jfbconnect.provider_linkedin.php</scriptfile>
+    <files>
+        <filename plugin="provider_linkedin">provider_linkedin.php</filename>
+        <folder>profile</folder>
+        <folder>provider</folder>
+    </files>
+    <media folder="media/images/provider/linkedin" destination="sourcecoast/images/provider/linkedin">
+        <filename>icon_label.png</filename>
+        <filename>icon_label.svg</filename>
+        <filename>icon.png</filename>
+        <filename>icon.svg</filename>
+
+    </media>
+    <languages folder="translations">
+        <language tag="bg-BG">bg-BG/plg_jfbconnect_provider_linkedin.ini</language>
+        <language tag="de-DE">de-DE/plg_jfbconnect_provider_linkedin.ini</language>
+        <language tag="en-GB">en-GB/plg_jfbconnect_provider_linkedin.ini</language>
+        <language tag="fr-FR">fr-FR/plg_jfbconnect_provider_linkedin.ini</language>
+        <language tag="it-IT">it-IT/plg_jfbconnect_provider_linkedin.ini</language>
+        <language tag="pl-PL">pl-PL/plg_jfbconnect_provider_linkedin.ini</language>
+        <language tag="pt-BR">pt-BR/plg_jfbconnect_provider_linkedin.ini</language>
+        <language tag="pt-PT">pt-PT/plg_jfbconnect_provider_linkedin.ini</language>
+        <language tag="ru-RU">ru-RU/plg_jfbconnect_provider_linkedin.ini</language>
+        <language tag="sr-YU">sr-YU/plg_jfbconnect_provider_linkedin.ini</language>
+        <language tag="zh-TW">zh-TW/plg_jfbconnect_provider_linkedin.ini</language>
+    </languages>
+    <updateservers>
+        <server type="extension" priority="1" name="JFBConnect Provider LinkedIn Updates"><![CDATA[http://www.sourcecoast.com/updates/provider_linkedin.xml]]></server>
+    </updateservers>
+</extension>

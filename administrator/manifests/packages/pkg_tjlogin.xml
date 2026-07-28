@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="package" version="2.5" method="upgrade">
+	<name>TJ Login Package</name>
+	<description>OTP login using TOTP via SMS</description>
+
+	<author>Techjoomla</author>
+	<authorEmail>extensions@techjoomla.com</authorEmail>
+	<authorUrl>https://techjoomla.com</authorUrl>
+	<creationDate>10th Aug 2020</creationDate>
+	<copyright>Copyright (C) 2009 - 2020 Techjoomla. All rights reserved.</copyright>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+
+	<packagename>tjlogin</packagename>
+	<packager>Techjoomla</packager>
+	<blockChildUninstall>true</blockChildUninstall>
+
+	<version>1.0.0</version>
+
+	<files folder="/">
+		<file type="component" id="com_tjlogin"                  >components/com_tjlogin.zip</file>
+		<file type="plugin"    id="tjtotp" group="api"           >plugins/api/tjtotp.zip</file>
+		<file type="plugin"    id="tjtotp" group="authentication">plugins/authentication/tjtotp.zip</file>
+		<file type="plugin"    id="tjlogin_email" group="authentication">plugins/authentication/tjlogin_email.zip</file>
+		<file type="plugin"    id="tjlogin_redirect" group="system">plugins/system/tjlogin_redirect.zip</file>
+	</files>
+</extension>

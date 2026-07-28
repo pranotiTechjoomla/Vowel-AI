@@ -1,0 +1,664 @@
+.event-thumbnail-image {
+  padding: 0.3rem 0.4rem;
+  background: #fff;
+  border-radius: 3px;
+  max-height: 80px;
+}
+
+.seatfilling {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  color: $orange-color;
+  font-weight: 600;
+  font-size: $text-sm;
+  background-color: #fdf4f2;
+  border-radius: 3px;
+}
+
+.pin__cover {
+  position: relative;
+  background-color: #fff;
+  border-radius: 5px;
+  box-shadow: 1px 1px 20px 0 #ccc;
+
+  .featured {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: auto;
+    padding: 2px 8px;
+    color: #fff;
+    font-weight: 500;
+    font-size: 0.8rem;
+    line-height: 1rem;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 0 5px 0 0;
+  }
+
+  .pin__img {
+    position: relative;
+    height: 230px;
+
+    .event-thumbnail-image {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 2;
+      max-height: 40px;
+    }
+
+    img.event-image {
+      height: 100%;
+      object-fit: cover;
+      border-radius: 5px 0 0 5px;
+    }
+
+    a {
+      height: 100%;
+
+      &::before {
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: 1;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.1);
+        border-radius: 5px 0 0 5px;
+        content: "";
+      }
+    }
+  }
+
+  .pin__info {
+    position: relative;
+    height: 100%;
+    padding: 20px 20px 20px 0;
+
+    h4.event-title {
+      a {
+        display: inline-block;
+        color: #000;
+        font-weight: 700;
+        font-size: $text-lg;
+        line-height: 1.65rem;
+
+        &:hover {
+          color: $link-color;
+        }
+      }
+    }
+
+    .event-date,
+    .event-time,
+    .event-location {
+      color: #444;
+      font-weight: 400;
+      font-size: $text-sm;
+    }
+
+    .enrollmentCount {
+      position: absolute;
+      bottom: 20px;
+      left: 0;
+      color: #444;
+      font-weight: 500;
+      font-size: $text-sm;
+    }
+
+    .register-link a {
+      position: absolute;
+      right: 20px;
+      bottom: 20px;
+      color: $link-color;
+      font-weight: 500;
+      font-size: $text-sm;
+
+      &:hover {
+        color: $link-hover-color;
+      }
+    }
+  }
+}
+
+.pin__cover:hover {
+  border: none !important;
+}
+
+.view-all {
+  text-align: center;
+  margin: 1.5rem 0;
+
+  a {
+    font-size: 1rem;
+    display: inline-block;
+    font-weight: 600;
+    color: #ca1d2d;
+    padding: 12px 24px;
+    border-radius: 3px;
+    border: 2px solid #ca1d2d;
+
+    &:hover,
+    &:focus {
+      background-color: #ca1d2d;
+      color: #fff;
+    }
+  }
+}
+
+/* Home - Featured Events Module */
+.home-featured-events {
+  #mod_jticketing_container {
+    .jticketing_pin_item {
+      position: relative;
+      width: 100%;
+      height: 270px !important;
+      margin: 0 0 20px 0;
+      border-radius: 5px;
+
+      .jticketing_pin_img a {
+        height: 100% !important;
+        position: relative;
+
+        &::before {
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background: linear-gradient(180deg, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.8) 0%, rgba(0, 0, 0, 0) 0.01%, rgba(0, 0, 0, 0.8) 92.16%);
+          //background: rgba(0, 0, 0, 0.7);
+          border-radius: 5px;
+          content: "";
+        }
+      }
+
+      .jticketing_pin_img {
+        height: 100%;
+
+        a {
+          height: 100% !important;
+          background-repeat: no-repeat !important;
+          background-size: cover !important;
+          border-radius: 5px;
+        }
+      }
+
+      .jt-heading {
+        .jt-event-ticket-price-text {
+          right: 0;
+          opacity: 1;
+
+          a {
+            color: $link-color;
+            text-decoration: none;
+          }
+        }
+      }
+
+      .caption {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        padding: 10px 15px;
+        color: #fff;
+        text-align: left;
+
+        .event-thumbnail-image {
+          max-height: 40px;
+        }
+
+        h4 {
+          font-weight: 700;
+          font-size: $text-lg;
+
+          a {
+            color: #fff;
+            text-decoration: none;
+          }
+        }
+
+        .desc {
+          color: #a0a0a0;
+          font-size: $text-xs;
+        }
+
+        .enrollmentCount,
+        .event-date,
+        .events-pin-location {
+          color: #fff;
+          font-weight: 500;
+          font-size: $text-xs;
+
+          .fas.fa-map-marker::before {
+            content: "\f3c5";
+          }
+        }
+      }
+    }
+  }
+}
+
+/* Event List - Search */
+.event-list {
+  padding: 2rem 0;
+
+  .custom-form-elements input[type=text].events__search--input {
+    padding: 16px 60px;
+    border: none;
+    border-radius: 3px;
+    box-shadow: 0 4px 40px rgba(0, 0, 0, 0.06);
+  }
+
+  .searchinputBox {
+    // width: 100%;
+    // margin: 0 auto;
+
+    .events__search--buttons {
+      right: unset;
+      left: 20px;
+
+      .btn-search {
+        padding: 7px 10px;
+      }
+
+      .btn-search {
+        line-height: 2.4;
+      }
+    }
+  }
+
+  .filter-icon {
+    position: absolute;
+    top: 5px;
+    right: 20px;
+    padding: 10px;
+
+    a {
+      color: #000;
+    }
+  }
+}
+
+/* Event Deatil */
+.event-detail {
+  .event-detail-banner {
+    color: #fff;
+    font-weight: 500;
+    font-size: $text-xs;
+
+    .event-back-link {
+      margin-bottom: 1rem;
+
+      a {
+        color: #fff;
+
+        &:hover {
+          color: #fff;
+          text-decoration: underline;
+        }
+      }
+    }
+
+    .banner-bg-image {
+      position: relative;
+      display: flex;
+      flex-wrap: wrap;
+      padding: 100px 0 40px 0;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+
+      &::before {
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.7);
+        content: "";
+      }
+    }
+
+    .eventDetails-title h1 {
+      font-weight: 700;
+      font-size: 1.25rem;
+
+      a {
+        color: #fff;
+
+        &:hover {
+          color: #fff;
+          text-decoration: underline;
+        }
+      }
+    }
+
+    .fa-video-camera {
+      background: #3d9cf8;
+      padding: 6px 7px;
+      border-radius: 100%;
+      width: 29px;
+      height: 28px;
+    }
+
+    .addthis_counter {
+      vertical-align: middle;
+
+      &.addthis_pill_style {
+        height: unset;
+        overflow: unset;
+        margin: 0;
+
+        a.atc_s {
+          float: unset;
+          height: unset;
+          background-image: unset;
+          background-color: transparent;
+          border: 2px solid #fff;
+          font-weight: 700;
+          font-size: 1rem;
+          color: #fff;
+          margin: 0;
+          padding: 8px 35px;
+          border-radius: 3px;
+
+          &:hover,
+          &:focus {
+            background-color: transparent;
+            border: 2px solid #CA1D2D;
+            color: #fff;
+            box-shadow: unset;
+          }
+        }
+      }
+    }
+  }
+
+  //Event detail banner end
+
+  .eventDetails-body {
+    padding: 1rem 0;
+
+    h3.section-title {
+      margin-bottom: 1.5rem;
+      font-size: 2rem;
+      font-weight: 500;
+    }
+
+    .long_desc {
+      color: #8f8f8f;
+
+      a.r-more {
+        color: $link-color;
+      }
+    }
+
+    .partners-logo {
+      img {
+        max-width: 130px;
+        margin: 0 3rem 2rem 0;
+      }
+    }
+
+    .speaker-info {
+      border-radius: 5px;
+      background-color: #fff;
+      box-shadow: 0 0 35px rgba(0, 0, 0, 0.04);
+
+      .speaker-pic img {
+        border-radius: 5px 5px 0px 0px;
+        width: 100%;
+      }
+
+      .bottom-section {
+        border-radius: 0px 0px 5px 5px;
+        padding: 1rem;
+      }
+
+      .speaker-name {
+        font-size: $text-base;
+        font-weight: 700;
+        color: #333;
+      }
+
+      .speaker-designation {
+        font-size: $text-sm;
+        font-weight: 400;
+        color: #8F8F8F;
+        margin-bottom: 0.5rem;
+      }
+
+      .social-icon {
+        margin-right: 0.75rem;
+
+        a .fa {
+          font-size: 1.25rem;
+          color: #000;
+        }
+
+        &.twitter:hover a .fa {
+          color: #1D9BF0;
+        }
+
+        &.linkedin:hover a .fa {
+          color: #0B66C2;
+        }
+      }
+    }
+
+    .agenda-cover {
+      max-height: 300px;
+      padding: 2rem;
+      overflow-y: scroll;
+      background-color: #fff;
+      border-radius: 3px;
+      box-shadow: 0 0 35px rgba(136, 94, 94, 0.2);
+
+      .agenda-list {
+        margin-bottom: 2rem;
+        padding-bottom: 1rem;
+        border-bottom: 1px solid #dcdcdc;
+
+        &:last-child {
+          margin-bottom: unset;
+          padding-bottom: unset;
+          border-bottom: none;
+        }
+
+        h5 {
+          margin-bottom: 1rem;
+          color: #e76f51;
+          font-size: 1.25rem;
+        }
+
+        .points-desc {
+          color: #444;
+
+          li {
+            margin-bottom: 0.85rem;
+          }
+        }
+      }
+    }
+
+    .contact-info {
+      a {
+        color: #444;
+        font-size: $text-base;
+
+        .fa {
+          color: $orange-color;
+          font-size: $text-2xl;
+        }
+
+        &:hover {
+          color: #444;
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+
+  .event-faqs,
+  .event-ask-qauestion {
+    h3.section-title {
+      margin-bottom: 1.5rem;
+      font-size: 2rem;
+      font-weight: 700;
+    }
+  }
+
+  .related-events {
+    background-color: #F4FAFF;
+    padding: 3rem 0;
+
+    h3.section-title {
+      font-size: 2rem;
+      font-weight: 500;
+      margin-bottom: 3rem;
+    }
+  }
+}
+
+@media screen and (min-width: 576px) {
+  .event-detail {
+    .event-detail-banner {
+      .eventDetails-time {
+        display: inline-block;
+        margin-right: 2rem;
+      }
+
+      .eventDetails-location {
+        display: inline-block;
+      }
+    }
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .event-detail {
+    .event-detail-banner {
+      font-size: $text-sm;
+
+      .banner-bg-image {
+        padding: 120px 0 60px 0;
+      }
+
+      .eventDetails-title h1 {
+        font-size: 1.5rem;
+      }
+    }
+  }
+}
+
+@media screen and (min-width: 991px) {
+  .home-featured-events {
+    #mod_jticketing_container {
+      .jticketing_pin_item {
+        &:first-child {
+          width: calc(50% - 30px);
+          height: 500px !important;
+          margin: 0 30px 0 0;
+        }
+
+        &:nth-child(2),
+        &:last-child {
+          width: 50%;
+          height: 235px !important;
+
+          .jticketing_pin_img a {
+            height: 100% !important;
+            padding-top: 21.25%;
+          }
+        }
+
+        &:nth-child(2) {
+          margin: 0 0 15px 0;
+        }
+
+        &:last-child {
+          margin: 15px 0 0 0;
+        }
+
+        .caption {
+          padding: 15px 20px;
+
+          .enrollmentCount,
+          .event-date {
+            margin-right: 25px;
+          }
+        }
+      }
+    }
+  }
+
+  // .event-list {
+  //   .searchinputBox {
+  //     width: 90%;
+  //   }
+  //   .filter-cover {
+  //     margin: 0 auto;
+  //     width: 90%;
+  //   }
+  // }
+
+  .event-detail {
+
+    .event-detail-banner {
+      font-size: $text-base;
+
+      .banner-bg-image {
+        padding: 130px 0 80px 0;
+      }
+
+      .eventDetails-title h1 {
+        font-size: 2.5rem;
+      }
+    }
+
+    .eventDetails-body {
+      padding: 2rem 0;
+
+      .long_desc {
+        font-size: $text-base;
+      }
+    }
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .home-featured-events #mod_jticketing_container .jticketing_pin_item .caption {
+    h4 {
+      font-size: $text-xl;
+    }
+
+    .desc,
+    .enrollmentCount,
+    .event-date,
+    .events-pin-location {
+      font-size: $text-sm;
+    }
+  }
+
+  // .event-list {
+  //   .searchinputBox,
+  //   .filter-cover {
+  //     width: 90%;
+  //   }
+  // }
+
+  .event-detail {
+    .event-detail-banner {
+      .banner-bg-image {
+        padding: 200px 0 140px 0;
+      }
+
+      .eventDetails-title h1 {
+        font-size: 2.813rem;
+        line-height: 50px;
+      }
+    }
+  }
+}

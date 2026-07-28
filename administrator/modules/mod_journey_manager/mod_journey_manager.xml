@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" version="5.0" client="administrator" method="upgrade">
+    <name>Journey Manager</name>
+    <version>1.0.0</version>
+    <description>Administrator module for managing course journeys.</description>
+    <files>
+        <filename module="mod_journey_manager">mod_journey_manager.php</filename>
+        <filename>helper.php</filename>
+        <filename>tmpl/default.php</filename>
+        <folder>media</folder>
+    </files>
+</extension>

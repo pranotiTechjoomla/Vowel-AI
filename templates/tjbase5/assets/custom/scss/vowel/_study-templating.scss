@@ -1,0 +1,451 @@
+/* WRAPPER CSS */
+
+.study-layout #header,
+.study-layout.com_users.view-login .tjbase-header {
+	background: #2C5B70 none repeat scroll 0 0 !important;
+}
+
+/* HEADER CSS */
+
+.study-layout {
+	#header, #header .logo {
+		height: 130px;
+	}
+	.tjbase-header > li > a, #offcanvas-toggler {
+		line-height: 28px;
+	}
+	li.active > a, li.active > a:hover {
+		color: #694728;
+		transition: color 0.4s ease 0s;
+	}
+	.tjbase-header >li >a,
+	.tjbase-header >li >span,
+	.tjbase-header span,
+	.tjBs3 .tjbase-header .nav-pills>li>a {
+		color: #dedede;
+		background-color: transparent;
+		text-shadow: unset;
+		text-transform: uppercase;
+		font-size: 11px;
+		letter-spacing: 0.5px;
+	}
+	.tjBs3 .tjbase-header .nav-pills>li:hover>a,
+	.tjBs3 .tjbase-header .nav-pills>li:focus>a,
+	.tjBs3 .tjbase-header .nav-pills>li.active>a,
+	.tjBs3 .tjbase-header .nav-pills>li.active>a:hover,
+	.tjBs3 .tjbase-header .nav-pills>li.active>a:focus {
+		color: #74CC61 !important;
+	}
+	.tjBs3 .tjbase-header .nav-pills>li.active>a,
+	.tjBs3 .tjbase-header .nav-pills>li.active>a:hover,
+	.tjBs3 .tjbase-header .nav-pills>li.active>a:focus {
+		font-weight: 700;
+	}
+
+	.footer-wrapper {
+		border-top: 1px solid #2C5B70;
+		background: linear-gradient(#2C5B70 0%, #112630 100%);
+	}
+	.tjbase-header .sclogin .sclogin-greeting {
+	  margin-bottom: 0;
+	}
+	.sourcecoast .btn.dropdown-toggle .caret {
+		border-top: 4px solid #fafafa;
+	}
+	.forgotlinks ul>li {
+		list-style: none;
+		text-align: center;
+	}
+	.tjlms-wrapper .js-stools-container-filters select,
+	.js-stools-container-filters .chzn-container {
+		width: 165px !important;
+		display: inline-block;
+	}
+	#list_limit_chzn.chzn-container {
+		width: 65px !important;
+	}
+	.view-assessments .js-stools .btn-secondary,
+	.view-assessments .js-stools .search-btn {
+		line-height: 21px !important;
+		margin-top: -3px !important;
+	}
+	.view-assessments .js-stools .search-btn {
+		margin-left: 5px;
+	}
+	.tjBs3 input, .tjBs3 select, .tjBs3 textarea, .tjlms-wrapper .input-append input {
+		padding-left: 5px;
+		font-size: 13px;
+	}
+	.cat {
+		border: 1px solid #bcbcbc;
+	}
+	.tjlms-course-toc .panel-title>span:nth-child(2) {
+		flex-grow: 1;
+	}
+	.js-stools-container-list .chzn-container {
+		min-width: 165px;
+	}
+	.tjBs3 img.img-logo {
+		height: auto;
+		padding-top: 10px;
+	}
+
+	/* ORDERS VIEW CSS */
+
+	.tjBs3 .payment-orders .table-bordered > tbody > tr > td,
+	.tjBs3 .payment-orders .table-bordered > tbody > tr > th {
+		padding: 15px;
+		border-right: unset;
+		border-left: unset;
+	}
+	.tjBs3 .payment-orders .table-bordered > tbody > tr.bg-grey{
+		background-color: #eee;
+	}
+	.tjBs3 .payment-orders .table-bordered > tbody > tr {
+		 border: 2px solid #ece7e7;
+	}
+	.tjlms-wrapper .list-group-item.has-children i.fa {
+		right: 8px;
+		top: 8px;
+	}
+
+	/* SHIKA COURSE DETAIL + PANEL CSS */
+
+	.tjBs3 .tjlms-course-toc .panel-default > .panel-heading + .panel-collapse > .panel-body,
+	.tjBs3 .course-content .panel-default > .panel-heading + .panel-collapse > .panel-body {
+		border-top: none !important;
+	}
+	.tjBs3 .tjlms-course-toc .panel-default > .panel-heading + .panel-collapse > .panel-body {
+		padding: 0;
+	}
+	.tjBs3 .tjlms-course-toc .panel-default > .panel-heading + .panel-collapse > .panel-body > .lessons-module_inner:not(:last-child) {
+		border-bottom: 1px solid #ccc;
+	}
+	.lesson_statusinfo {
+		padding-left: 50px !important;
+	}
+	.width-auto {
+		width: auto !important;
+	}
+	.custom-toc .sidebar-module_inner nav ul li a.active {
+		border-bottom: none !important;
+		font-weight: 700;
+	}
+	.custom-fields-unaccordion .panel-heading a:before {
+		font-family: "FontAwesome";
+		content: "\f0d7";
+		float: right;
+		transition: all 0.5s;
+	}
+	.custom-fields-unaccordion .panel-heading.active a:before {
+		-webkit-transform: rotate(180deg);
+		-moz-transform: rotate(180deg);
+		transform: rotate(180deg);
+	}
+	.tjlms-course-toc .panel-heading .panel-title:after, 
+	.tjlms-lesson__playlist .panel-heading .panel-title:after{
+	   content: "\f0d8" !important;
+	}
+	.tjlms-course-toc .panel-heading.collapsed .panel-title:after, 
+	.tjlms-lesson__playlist .panel-heading.collapsed .panel-title:after{
+	  content: "\f0d7" !important;
+	}
+
+	/* Course TOC header styling */
+	.tjlms-course-header h1 {
+		color: #fff;
+		margin-top: 35px;
+		font-size: 36px;
+	}
+	.tjBs3 .tjlms-course-header .nav-tabs > li > a {
+		font-size: 20px;
+		color: #fff;
+		text-transform: uppercase;
+		padding: 10px 0px;
+		margin-right: 30px;
+	}
+	.tjBs3 .tjlms-course-header .nav-tabs > li.active > a,
+	.tjBs3 .tjlms-course-header .nav-tabs > li.active > a:hover,
+	.tjBs3 .tjlms-course-header .nav-tabs > li.active > a:focus {
+		color: #fff;
+		cursor: default;
+		background-color: transparent;
+		border-bottom: 1px solid #ddd !important;
+		border: none;
+		font-weight: 600;
+	}
+	.tjBs3 .tjlms-course-header .nav-tabs > li > a:hover {
+		border-color: transparent;
+	}
+	.tjBs3 .tjlms-course-header .nav > li > a:hover,
+	.tjBs3 .tjlms-course-header .nav > li > a:focus {
+		text-decoration: none;
+		background-color: transparent;
+	}
+	.tjBs3 .tjlms-course-header .nav-tabs {
+		border-bottom: none;
+		box-shadow: none;
+	}
+
+	/* COURSE-HEADER, SUBSCRIPTION PLAN AND ENROL SECTION CSS */
+
+	.tjlms_course_plan .sclogin .btn span {
+		display:none;
+	}
+	.tjlms_course_plan .sclogin .btn:after{
+		content:'Buy Now';
+	}
+
+	/* Course TOC LABELS CSS */
+
+	.tjBs3 .tjlms-course-toc .label-warning {
+		background-color: #535353;
+	}
+	.tjBs3 .tjlms-course-toc .label-success {
+		background-color: #418baf;
+	}
+
+	/* TJLMS COURSE SPECIFIC CSS */
+	
+	.tjBs3 h1.classes_heading {
+		color: #7F5E3F;
+		text-transform: uppercase;
+		font-size: 35px;
+		font-weight: 500;
+		text-align: right;
+		margin-top: 0;
+		float: right;
+		margin-bottom: 40px;
+	}
+	.tjlmspin__caption_title {
+		height: 76px;
+		text-overflow: ellipsis;
+		overflow: hidden;
+		white-space: inherit;
+		line-height: 1.42 !important;
+	}
+	.tjlms-course-header-desc {
+		border-bottom: 1px solid #ddd;
+		padding-bottom: 30px;
+	}
+	.tjlms-course-header__info h1,
+	h1>.order-heading {
+		font-size: 18px;
+	}
+	
+	/* LESSONS CSS */
+	
+	.plan_value {
+		font-size: 19px;
+	}
+	.tjBs3 #total_amt b {
+		font-weight:300;
+	}
+	.tjlms-wrapper .label-info {
+		background-color: #7f5e3f;
+	}
+	h4.tjlmspin__caption_title a {
+		font-weight: 500;
+	}
+	.course-select-plan, 
+	.checkout-first-step-billing-info, 
+	#payment-info,
+	.payment-orders {
+		background-color: #fff;
+	}
+	#coursesubsplan_radio,.section-billing select,
+	.tjlms-wrapper #coupon_plan_div input[type=text] {
+		width: 100% !important;
+		border: 1px solid #ddd;
+		height: 38px !important;
+		border-radius: 0;
+	}
+	.tjlms-wrapper #coupon_plan_div input[type=text] {
+		width: 74% !important;
+	}
+	.course-info-inner {
+		border: 1px solid #ccc;
+		padding: 0 20px 25px;
+	}
+	#billing-info-tab .section-billing {
+		padding: 0 60px;
+	}
+	.section-line {
+		border-right: 2px solid #eee;
+	}
+	.tjBs3 .gateways-options .controls {
+		margin-left: 0;
+	}
+	.tjlms-course-toc .panel-heading .panel-title:after {
+		top: 10px;
+	}
+}
+
+/* JT and ALERT CSS */
+
+.study-layout.view-orders {
+	.alert.alert-message, .com-users .alert-warning, .alert-error {
+		background-color: #ffffff;
+		padding: 8px 12px 0;
+		border-color: #9BBE28;
+		border-width: 2px;
+		color: #232323;
+		border-radius: 0;
+	}
+}
+
+
+/* Checkout flow */
+.study-layout.com_tjlms  {
+	#com_tjlms_course_content .alert-warning,
+	.sidebar-module .alert-success {
+		color: #4f6909;
+		padding: 12px 15px;
+		background-color: transparent;
+		border-color: #4f690947;
+	}
+	.techjoomla-bootstrap .tjlms_steps_parent .tjlms-steps-ol li.active {
+		background: transparent;
+		position: relative;
+		border-top: none;
+		border-bottom: none;
+	}
+	.techjoomla-bootstrap .tjlms_steps_parent .tjlms-steps-ol li.active .badge {
+		background-color: #9fc731;
+	}
+	.techjoomla-bootstrap .tjlms_steps_parent .tjlms-steps-ol li.active .steps-title, .steps-title{
+		color: #9fc731;
+	}
+	.techjoomla-bootstrap .tjlms_steps_parent .tjlms-steps-ol li .badge+span {
+		display: inline-block !important;
+	}
+	.techjoomla-bootstrap .tjlms_steps_parent .tjlms-steps-ol li .badge {
+		background-color: #b9b7b7;
+		padding: 5px 10px;
+		font-size: 15px;
+		border-radius: 15px;
+	}
+	.techjoomla-bootstrap .tjlms_steps_parent .tjlms-steps-ol li .steps-title {
+		color: #b9b7b7;
+		text-transform: uppercase;
+		font-weight: 600;
+		font-size: 16px;
+		vertical-align: bottom;
+		cursor: pointer;
+	}
+	.techjoomla-bootstrap .tjlms_steps_parent .tjlms-steps-ol li {
+		padding-top: 15px!important;
+		padding-bottom: 20px!important;
+	}
+	.techjoomla-bootstrap .tjlms_steps_parent .tjlms-steps-ol {
+		border-top: none;
+		border-bottom: none;
+	}
+	.form-actions {
+		background-color: transparent;
+		border-top: none;
+		margin: 0px;
+		padding: 0px 20px 20px;
+	}
+}
+
+/* SHIKA VIEW BUY - CHECKOUT CSS */
+
+.study-layout.view-buy {
+	.tjBs3 label {
+		font-weight: normal;
+	}
+	.techjoomla-bootstrap {
+		font-size: 14px;
+	}
+	.study-layout.view-buy .tjBs3 #step_payment_info .form-horizontal .control-label {
+		width: 100%;
+		text-align: left;
+	}
+	.techjoomla-bootstrap .tjlms_steps_parent .wizard {
+		background: transparent;
+	}
+	.body-innerwrapper, .view-orders section#sp-main-body {
+		background: #f1f1f1;
+	}
+	#mainbodyblock {
+		/* background: url('../../../images/whiteimg.png') !important; */
+		background-repeat: repeat-x !important;
+	}
+	.techjoomla-bootstrap .tjlms_steps_parent .tjlms-steps-ol li.active:after {
+		display: none;
+	}
+	.tjlms-wrapper .checkout-first-step-billing-info input[type=text],
+	.tjlms-wrapper .checkout-first-step-billing-info input[type=email],
+	.tjlms-wrapper .checkout-first-step-billing-info textarea {
+		width: 100% !important;
+		border: 1px solid #ddd;
+		height: 38px !important;
+		border-radius: 0;
+	}
+}
+
+/* Course TOC */
+
+.study-layout.view-course {
+	.tjlms-wrapper.tjBs3 {
+		padding-bottom: 0;
+	}
+	.tjBs3 .panel-default:not(:first-child) {
+		margin-top: 20px;
+	}
+	.lessons-module_inner .btn-small {
+		text-transform: uppercase;
+		font-weight: 600;
+		font-size: 10px !important;
+		letter-spacing: 0.5px;
+		min-width: auto !important;
+		border-radius: 50%;
+	}
+	.com_tjlms_content {
+		margin-top: 0;
+	}
+
+	/* Version 2 design Changes */
+	.tjBs3 .panel-default > .panel-heading {
+		border: 1px solid #ccc !important;
+		padding: 10px;
+		background-color: transparent;
+		text-transform: capitalize;
+		line-height: 20px;
+		font-weight: 600;
+		color: #232323;
+		letter-spacing: 0.5px;
+	}
+	.tjBs3 .sidebar-module .panel-default > .panel-heading {
+		border-bottom: 1px solid #ddd !important;
+	}
+	.tjBs3 .panel-default {
+		border-color: transparent;
+		box-shadow: unset;
+	}
+	.partition-line {
+		border-right: 1px solid #ddd;
+		padding-right: 30px !important;
+	}
+
+	/* Course TOC plans collapse Section */
+	.tjBs3 .panel-default:not(:first-child) {
+		margin-top: 2px !important;
+	}
+	.tjBs3 .course-content .panel-default > .panel-heading {
+		border: none !important;
+	}
+	.tjBs3 .course-content .panel-default {
+		border: 1px solid #ddd !important;
+	}
+	
+	/* Full width container for view-course TOC view only */
+	#maincontent {
+		padding: 0;
+	}
+	#mainbodyblock>.container-fluid {
+		width: 100% !important;
+		padding: 0;
+	}
+}

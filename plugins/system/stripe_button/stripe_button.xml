@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="3.0" type="plugin" group="system" method="upgrade">
+	<name>Stripe Button System Plugin</name>
+	<author>FasterJoomla</author>
+	<creationDate>2nd Jan 2019</creationDate>
+	<copyright>FasterJoomla. All Rights Reserved.</copyright>
+	<authorEmail>code@fasterjoomla.com</authorEmail>
+	<authorUrl>https://www.fasterjoomla.com</authorUrl>
+	<license>https://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<version>2.2.3</version>
+	<description>Replace the {stripe-button} with a payment button</description>
+
+	<files>
+		<filename plugin="stripe_button">stripe_button.php</filename>
+		<filename>index.html</filename>
+		<filename>install.php</filename>
+		<folder>assets</folder>
+		<folder>language</folder>
+	</files>
+	<scriptfile>install.php</scriptfile>
+
+	<config name="params">
+		<fields name="params">
+			<fieldset name="basic">
+				<field  type="spacer"
+					label="PLG_SYSTEM_STRIPE_BUTTON_INFO"
+					/>
+			</fieldset>
+		</fields>
+	</config>
+
+
+</extension>

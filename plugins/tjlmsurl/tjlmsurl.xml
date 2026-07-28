@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="3.1" type="plugin" group="api" method="upgrade">
+	<name>plg_api_tjlmsurl</name>
+	<description>PLG_API_TJLMSURL_XML_DESCRIPTION</description>
+	<author>Techjoomla</author>
+	<authorEmail>contact@techjoomla.com</authorEmail>
+	<authorUrl>https:/techjoomla.com</authorUrl>
+	<creationDate>14 Dec 2020</creationDate>
+	<copyright>Copyright (C) 2009 - 2019 Techjoomla. All rights reserved.</copyright>
+	<license>http:/www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<version>1.0.0</version>
+
+	<files>
+		<filename plugin="tjlmsurl">tjlmsurl.php</filename>
+		<filename>index.html</filename>
+		<folder>tjlmsurl</folder>
+	</files>
+
+	<languages folder="language">
+		<language tag="en-GB">en-GB/en-GB.plg_api_tjlmsurl.ini</language>
+		<language tag="en-GB">en-GB/en-GB.plg_api_tjlmsurl.sys.ini</language>
+	</languages>
+
+	<config>
+		<fields name="params">
+			<fieldset name="basic">
+
+				<field
+					name="tjlms_urls"
+					type="textarea"
+					label="PLG_API_TJLMSURL_URLS"
+					description="PLG_API_TJLMSURL_URLS_DESC"
+					>
+				</field>
+
+			</fieldset>
+		</fields>
+	</config>
+
+</extension>

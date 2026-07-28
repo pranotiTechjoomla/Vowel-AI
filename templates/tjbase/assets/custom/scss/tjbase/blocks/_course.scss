@@ -1,0 +1,389 @@
+.course-list-view{
+    .course-bg-img{
+        background-position: center center;
+        height: 200px;
+        background-color: #f2f2f2;
+        border-radius: 5px 5px 0 0;
+    }
+    .tjlmspin__caption_title{
+        a{
+            font-weight: 700;
+            font-size: 20px;
+            line-height: 24px;
+            color: #333333;
+            height: 50px;
+            display: inline-block;
+        }
+    }
+    .tjlmspin__thumbnail{
+        border-radius: 5px;
+        box-shadow: 1px 1px 20px 0 #ccc;
+        height: 100%;
+    }
+    .tjlmspin__caption_desc{
+        font-weight: 400;
+        font-size: $text-base;
+        line-height: 24px;
+        color: #8F8F8F;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 3;
+        overflow: hidden;
+        height: 50px;
+    }
+    .enroll-now {
+        a,
+        .tjlms-btn-flat {
+            font-weight: 700;
+            font-size: $text-base;
+            line-height: 24px;
+            color: $link-color;
+            background-color: transparent !important;
+            border: none !important;
+            text-align: left;
+            padding: 0 !important;
+
+            &:hover {
+                color: $link-hover-color;
+            }
+
+            .fa {
+                font-size: 14px;
+                line-height: 24px;
+            }
+        }
+    }
+    #filter_search{
+        border-right: 0 !important;
+    }
+    .search-border{
+        border-width:1px 1px 1px 0 !important;
+        border-style:solid !important;
+        border-color:#ccc !important;
+    }
+    .reset-border{
+        background-color: #222;
+        color: #fff !important;
+        border: 1px solid #222;
+    }
+}
+.tjlms-wrapper .chzn-container .chzn-single,
+.tjlms-wrapper a.btn, .tjlms-wrapper button,
+.tjlms-wrapper button.btn, .tjlms-wrapper input[type=text],
+.tjlms-wrapper select{
+    height:40px !important;
+}
+
+
+//Course-deatil-view
+.course-detail {
+    .label {
+        // display: inline;
+        // padding: .2em .6em .3em;
+        // font-size: 75%;
+        // font-weight: bold;
+        // line-height: 1;
+        // color: #fff;
+        // text-align: center;
+        // white-space: nowrap;
+        // vertical-align: baseline;
+        // border-radius: .25em;
+        font-size: 1rem;
+        font-weight: 600;
+    }
+
+    .label-default {
+        color: #777;
+        font-size: $text-base;
+    }
+    .label-success {
+        color: #5cb85c;
+        font-size: $text-base;
+    }
+    .label-warning {
+        color: #eea236;
+        font-size: $text-base;
+    }
+
+    .btn {
+        border-radius: 3px !important;
+    }
+    .event-detail-banner{
+        padding: 70px 0 70px 0;
+        background: #F4FAFF;
+
+        .tjlms-course-header__img{
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            height: 300px;
+            border-radius: 5px;
+        }
+
+        .enroll-to-course {
+            .extended-enroll,
+            .native-jlike {
+                display: inline-block;
+
+                .btn {
+                    border-radius: 3px;
+                    font-weight: 600;
+                    padding: 8px 35px;
+                    height: auto !important;
+                }
+            }
+        }
+    }
+
+    .progress.course-progress {
+        height: 6px;
+
+        .progress-bar {
+            width: 100%;
+            background-image: linear-gradient(90deg, #F9DB43 35%, #FD495E 100%);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-color: rgb(254,254,98);
+        }
+    }
+
+    .course-thumbnail-image {
+        img {
+            background-color: #fff;
+            padding: 4px 10px;
+            border-radius: 3px;
+            max-height: 55px;
+            display: inline-block;
+        }
+    }
+
+    .course-title{
+        font-style: normal;
+        font-weight: 700;
+        font-size: 42px;
+        line-height: 52px;
+        color: #000000;
+    }
+    .tjlms-course-header__desc{
+        font-style: normal;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 20px;
+        color: #8F8F8F;
+    }
+    .social-share{
+        vertical-align: bottom;
+    }
+    .section-title{
+        font-style: normal;
+        font-weight: 500;
+        font-size: 32px;
+        line-height: 40px;
+        color: #000000;
+
+    }
+    .about-the-course{
+        .tjlms-course-header__desc,
+        .tjlms-course-header__desc p {
+            font-weight: 400;
+            font-size: $text-base;
+            line-height: 24px;
+            color: #8F8F8F;
+            margin-bottom: 0;
+        }
+
+        .r-more,
+        .r-less {
+            color: $link-color
+        }
+    }
+    .what-you-get{
+
+        .icons{
+            color: #E76F51;
+        }
+    }
+    .who-is-this-for{
+        .green-icons{
+            color: #048B32;
+        }
+    }
+    .facility{
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 20px;
+        color: #666666;
+        .fa{
+            font-size: 18px;
+        }
+
+    }
+    .overview-content,
+    .overview-content p {
+        font-weight: 400;
+        font-size: $text-base;
+        line-height: 24px;
+        color: #8F8F8F;
+        margin-bottom: 0;
+    }
+    .certification{
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 20px;
+        color: #444444;
+
+        .complete-course-msg {
+            color: $link-hover-color;
+        }
+
+        .img-cover {
+            display: inline-block;
+            position: relative;
+
+            &:before {
+                content: "";
+                background: rgba(0, 0, 0, 0.7);
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+            }
+            .fa {
+                color:#fff;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                font-size: $text-2xl;
+            }
+        }
+    }
+    .syllabus {
+        .lessons-module_inner {
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 1rem;
+            margin-bottom: 1rem;
+        }
+        .panel.panel-default {
+            padding: 10px 0;
+            border-bottom: 2px solid #ccc !important;
+        }
+
+        .panel-heading .panel-title {
+            position: relative;
+
+            a {
+                padding: 0 25px;
+            }
+
+            &:after {
+                float: none;
+                position: absolute;
+                left: 0;
+                content: "\f106";
+            }
+        }
+
+        .panel-collapse {
+            padding: 0 25px;
+        }
+
+        .panel-heading.collapsed .panel-title:after {
+            content: "\f107";
+            float: none;
+        }
+
+
+        .panel-title{
+            font-weight: 500;
+            font-size: 20px;
+            line-height: 24px;
+            color: #444;
+
+            a {
+                font-weight: 500;
+                font-size: 20px;
+                line-height: 24px;
+                color: #444;
+                display: inline-block;
+            }
+        }
+
+        .lesson-title {
+            font-size: $text-base;
+            line-height: 24px;
+            color:#444;
+            font-weight: 500;
+        }
+
+        .collapse.in {
+            display: block!important;
+        }
+    }
+    .related-courses{
+        background: #F4FAFF;
+    }
+}
+// .courses-view{
+//     header{
+//         background: #000000 !important;
+//         height: unset !important;
+//     }
+// }
+
+/*Course Card module design*/
+.courses-card {
+    .card-cover {
+        height: 100%;
+        border-radius: 5px;
+        background-color: #fff;
+        box-shadow: (0px 0px 35px rgba(0, 0, 0, 0.04));
+
+        .caption {
+            padding: 1.5rem;
+        }
+
+        .course-bg-img {
+            border-radius: 5px 5px 0px 0px;
+            background-position: center center;
+            height: 200px;
+            background-color: #f2f2f2;
+        }
+
+        h4.course-title {
+            font-weight: 700;
+            font-size: 20px;
+            line-height: 24px;
+            height: 50px;
+
+            a {
+                color: #000;
+
+                &:hover {
+                    color: $link-color;
+                }
+            }
+        }
+
+        .tjlmspin__caption_desc {
+            font-weight: 400;
+            font-size: 1rem;
+            line-height: 24px;
+            color: #8F8F8F;
+        }
+
+        .enroll-now {
+            a {
+                font-weight: 700;
+                font-size: 1rem;
+                line-height: 24px;
+                color: $link-color;
+
+                &:hover {
+                    color: $link-hover-color
+                }
+            }
+        }
+    }
+}

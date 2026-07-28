@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields name="params">
+        <fields name="widget_settings">
+            <fieldset name="widget_settings">
+                <field type="spacer" label="COM_JFBCONNECT_CONFIG_GOOGLE_IDENTITY" />
+            </fieldset>
+        </fields>
+    </fields>
+</form>

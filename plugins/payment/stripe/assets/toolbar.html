@@ -1,0 +1,115 @@
+<style>
+  .fj-toolbar {
+    background-color: lightgray;
+    box-shadow: 2px 2px 2px gray;
+    color: #444444;
+    font-size: 1em;
+    padding: 0.5rem 1rem;
+    display: block;
+  }
+
+  .fj-toolbar .hide {
+    display: none;
+  }
+
+  .fj-toolbar .loading {}
+
+  .fj-columns {
+    display: flex;
+  }
+
+  .fj-columns>* {
+    flex-basis: 50%;
+    border-right: 1px solid white;
+    padding: 0.2rem;
+  }
+
+  .fj-columns>*:last-child {
+    border-right: 0;
+  }
+
+  #fj-version {}
+</style>
+
+<div class="fj-toolbar">
+  <div class="loading">...</div>
+  <div class="fj-columns">
+    <div id="fj-version" class="hide">
+      Current Version: <span class="fj-current"></span><br>
+      Available Version: <span class="fj-online"></span>
+    </div>
+    <div id="fj-sandbox">
+      <span class="sandbox hide">
+        The site is in Test / Sandbox mode<br>
+        use 4242 4242 4242 4242 for testing.
+      </span>
+      <span class="live hide">
+        The site is Live and you are accepting payments
+      </span>
+    </div>
+    <div id="fj-webhooks">
+      <span class="sandbox hide">
+        Test webhook is missing
+      </span>
+      <span class="live hide">
+        Live webhook is missing
+      </span>
+    </div>
+    <div id="fj-connect" class="hide">
+      Connect is enabled
+      <br>
+      <span class="sandbox hide">
+        Test webhook is missing
+      </span>
+      <span class="live hide">
+        Live webhook is missing
+      </span>
+    </div>
+    <div id="fj-canwrite" class="hide">
+      Cannot write to temp folder
+    </div>
+
+
+  </div>
+
+</div>
+
+<script>
+  let url = window.location.href;
+  url = url.replace(/administrator.*$/, '', url);
+  url = url + 'administrator/index.php?action=stripepayment_config_toolbar';
+  //console.log('about to load data from  host ', url);
+  jQuery.get(url, (data) => {
+    //console.log('RECEIVED', data);
+    const stripeInfo = JSON.parse(data);
+    updateToolbar(stripeInfo);
+
+  });
+  function updateToolbar(stripeInfo) {
+    jQuery('.fj-toolbar .loading').hide();
+    jQuery('#fj-version .fj-current').text(stripeInfo.version);
+    jQuery('#fj-version .fj-online').text(stripeInfo.remoteVersion);
+    jQuery('#fj-version').show();
+    updateSandboxLive('#fj-sandbox', stripeInfo.sandbox, !stripeInfo.sandbox);
+    updateSandboxLive('#fj-webhooks', !stripeInfo.webhook_sandbox, !stripeInfo.webhook_live);
+    updateSandboxLive('#fj-connect', !stripeInfo.webhook_connect_sandbox, !stripeInfo.webhook_connect_live);
+    if (stripeInfo.connect) {
+      jQuery('#fj-connect').show();
+    }
+    if (!stripeInfo.can_write_in_tmp) {
+      jQuery('#fj-canwrite').show();
+    }
+  }
+
+  function updateSandboxLive(selector, conditionSandbox, conditionLive) {
+    if (conditionSandbox) {
+      jQuery(selector + ' .sandbox').show();
+    }
+    if (conditionLive) {
+      jQuery(selector + ' .live').show();
+    }
+    if (!conditionLive && !conditionSandbox) {
+      jQuery(selector).hide();
+    }
+  }
+</script>

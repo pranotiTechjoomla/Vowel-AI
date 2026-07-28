@@ -1,0 +1,57 @@
+.form-control {
+  appearance: auto;
+
+  &.form-select {
+    appearance: none;
+  }
+
+  &:focus {
+    border-color: #ced4da;
+    outline: 0;
+    box-shadow: 1px 1px 10px 3px rgb(89 0 0 / 52%);
+  }
+}
+
+input {
+  &.form-control {
+    padding: 0.5rem 0.75rem;
+  }
+
+  &::placeholder,
+  &::-webkit-input-placeholder {
+    font-size: $text-sm;
+    color: #ADB5BD;
+    font-weight: 400;
+  }
+}
+
+.chosen-container-single {
+  .chosen-single {
+    background: transparent;
+    border-radius: 3px;
+    height: 40px;
+    font-size: $text-sm;
+    padding: 8px 20px 8px 12px;
+
+    div {
+      top: 8px;
+    }
+  }
+}
+
+@media screen and (min-width: 991px) {
+  input::placeholder,
+  input::-webkit-input-placeholder {
+    font-size: 0.9rem;
+  }
+}
+
+/* Ask a question */
+.ask-a-question {
+  .btn-primary {
+    width: 100%;
+    font-size: $text-base;
+    line-height: 1.2rem;
+    padding: 9px 35px;
+  }
+}

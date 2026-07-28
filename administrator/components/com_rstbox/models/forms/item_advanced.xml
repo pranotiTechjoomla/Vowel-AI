@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fieldset name="advanced">
+        <field name="customcss" type="editor"
+            label="COM_RSTBOX_ITEM_CUSTOMCSS"
+            description="COM_RSTBOX_ITEM_CUSTOMCSS_DESC"
+            rows="10"
+            class="span12 input-full"
+            editor="codemirror|none"
+            syntax="css"
+        />
+        <field name="customcode" type="editor"
+            label="COM_RSTBOX_ITEM_CUSTOMCODE" filter="raw"
+            description="COM_RSTBOX_ITEM_CUSTOMCODE_DESC"
+            rows="10"
+            class="span12 input-full"
+            editor="codemirror|none"
+            syntax="javascript"
+        />
+        
+        
+        <field name="@preventpagescroll" type="nr_pro"
+            label="COM_RSTBOX_PREVENT_PAGE_SCROLL"
+            url="https://www.tassos.gr/joomla-extensions/engagebox/"
+        />
+        
+        <field name="stats" type="list"
+            default=""
+            label="COM_RSTBOX_STATS"
+            description="COM_RSTBOX_STATS_DESC">
+            <option value="">NR_USEGLOBAL</option>
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+        <field name="assign_offline" type="list"
+            default=""
+            label="COM_RSTBOX_ASSIGN_OFFLINE"
+            description="COM_RSTBOX_ASSIGN_OFFLINE_DESC">
+            <option value="">NR_USEGLOBAL</option>
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+        <field name="classsuffix" type="text" 
+            label="COM_RSTBOX_ITEM_CLASSSUFFIX"
+            description="COM_RSTBOX_ITEM_CLASSSUFFIX_DESC"
+        /> 
+        <field name="zindex" type="nrnumber" 
+            label="COM_RSTBOX_ITEM_ZINDEX"
+            description="COM_RSTBOX_ITEM_ZINDEX_DESC"
+            hint="99999"
+            step="1000"
+        /> 
+    </fieldset>
+</form>

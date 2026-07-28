@@ -1,0 +1,61 @@
+.tjbase-header {
+  width: 100%;
+  padding: 0.75rem 0 0.75rem 0;
+  height: 60px;
+  z-index: 9;
+  position: fixed;
+  background: #fff;
+
+  &::after {
+    clear: both;
+  }
+}
+
+.blank {
+  height: 60px;
+}
+
+.header-top {
+  display: none;
+}
+
+.without-banner-layout {
+  header {
+    height: auto !important;
+    padding: 0.875rem 0px 0.5rem !important;
+    background: rgb(11, 21, 30) !important;
+  }
+}
+
+@media screen and (min-width: 768px) {
+
+}
+
+@media screen and (min-width: 1200px) {
+  .blank {
+    height: 102px;
+  }
+
+  .header-top {
+    display: block;
+  }
+
+  .tjbase-header {
+    position: fixed;
+    transition: all 0.5s;
+    padding: 1rem 0;
+    height: auto;
+    background: rgb(11, 21, 30);
+
+    .logo-img {
+      float: left;
+      transition: all 0.5s;
+    }
+
+    .header-top {
+      padding-bottom: 0.5rem;
+      margin-bottom: 0.5rem;
+      border-bottom: 1px solid rgba(143,143,143,0.2);
+    }
+  }
+}

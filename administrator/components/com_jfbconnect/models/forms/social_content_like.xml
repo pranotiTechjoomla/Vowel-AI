@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fieldset name="social_like_article">
+        <field name="social_like_article_view"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_SHOW_ARTICLE_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SHOW_ARTICLE_DESC2"
+               default="0"
+               filter="integer"
+        >
+            <option value="1">COM_JFBCONNECT_SOCIAL_TOP_LABEL</option>
+            <option value="2">COM_JFBCONNECT_SOCIAL_BOTTOM_LABEL</option>
+            <option value="3">COM_JFBCONNECT_SOCIAL_BOTH_LABEL</option>
+            <option value="4">COM_JFBCONNECT_SOCIAL_AFTER_TITLE_LABEL</option>
+            <option value="0">COM_JFBCONNECT_SOCIAL_NONE_LABEL</option>
+        </field>
+        <field name="social_article_like_layout_style"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_LAYOUT_STYLE_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_LAYOUT_STYLE_DESC"
+               default="standard"
+               filter="string"
+               showon="social_like_article_view:1[OR]social_like_article_view:2[OR]social_like_article_view:3[OR]social_like_article_view:4"
+        >
+            <option value="standard">COM_JFBCONNECT_SOCIAL_STANDARD_LABEL</option>
+            <option value="box_count">COM_JFBCONNECT_SOCIAL_BOX_COUNT_LABEL</option>
+            <option value="button_count">COM_JFBCONNECT_SOCIAL_BUTTON_COUNT_LABEL</option>
+            <option value="button">COM_JFBCONNECT_SOCIAL_BUTTON_LABEL</option>
+        </field>
+        <field name="social_article_like_show_facebook"
+               type="radio"
+               label="COM_JFBCONNECT_SOCIAL_SHOW_FACEBOOK_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SHOW_FACEBOOK_DESC"
+               default="1"
+               class="btn-group"
+               filter="boolean"
+               showon="social_like_article_view:1[OR]social_like_article_view:2[OR]social_like_article_view:3[OR]social_like_article_view:4"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="social_article_like_show_faces"
+               type="radio"
+               label="COM_JFBCONNECT_SOCIAL_SHOW_FACES_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SHOW_FACES_DESC"
+               default="1"
+               class="btn-group"
+               filter="boolean"
+               showon="social_like_article_view:1[OR]social_like_article_view:2[OR]social_like_article_view:3[OR]social_like_article_view:4"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="social_article_like_show_send_button"
+               type="radio"
+               label="COM_JFBCONNECT_SOCIAL_SHOW_SEND_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SHOW_SHARE_DESC"
+               default="1"
+               class="btn-group"
+               filter="boolean"
+               showon="social_like_article_view:1[OR]social_like_article_view:2[OR]social_like_article_view:3[OR]social_like_article_view:4"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="social_article_like_show_linkedin"
+               type="radio"
+               label="COM_JFBCONNECT_SOCIAL_SHOW_LINKEDIN_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SHOW_LINKEDIN_DESC"
+               default="1"
+               class="btn-group"
+               filter="boolean"
+               showon="social_like_article_view:1[OR]social_like_article_view:2[OR]social_like_article_view:3[OR]social_like_article_view:4"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="social_article_like_show_twitter"
+               type="radio"
+               label="COM_JFBCONNECT_SOCIAL_SHOW_TWITTER_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SHOW_TWITTER_DESC"
+               default="1"
+               class="btn-group"
+               filter="boolean"
+               showon="social_like_article_view:1[OR]social_like_article_view:2[OR]social_like_article_view:3[OR]social_like_article_view:4"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="social_article_like_show_pinterest"
+               type="radio"
+               label="COM_JFBCONNECT_SOCIAL_SHOW_PINTEREST_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SHOW_PINTEREST_DESC"
+               default="1"
+               class="btn-group"
+               filter="boolean"
+               showon="social_like_article_view:1[OR]social_like_article_view:2[OR]social_like_article_view:3[OR]social_like_article_view:4"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="social_article_like_size"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_SIZE_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SIZE_DESC"
+               default="large"
+               filter="string"
+               showon="social_like_article_view:1[OR]social_like_article_view:2[OR]social_like_article_view:3[OR]social_like_article_view:4"
+        >
+            <option value="small">COM_JFBCONNECT_SOCIAL_SIZE_SMALL_LABEL</option>
+            <option value="large">COM_JFBCONNECT_SOCIAL_SIZE_LARGE_LABEL</option>
+        </field>
+        <field name="social_article_like_verb_to_display"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_VERB_DISPLAY_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_VERB_DISPLAY_DESC"
+               default="like"
+               filter="string"
+               showon="social_like_article_view:1[OR]social_like_article_view:2[OR]social_like_article_view:3[OR]social_like_article_view:4"
+        >
+            <option value="like">COM_JFBCONNECT_SOCIAL_LIKE_LABEL</option>
+            <option value="recommend">COM_JFBCONNECT_SOCIAL_RECOMMEND_LABEL</option>
+        </field>
+        <field name="social_article_like_color_scheme"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_COLOR_SCHEME_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_COLOR_SCHEME_DESC3"
+               default="light"
+               filter="string"
+               showon="social_like_article_view:1[OR]social_like_article_view:2[OR]social_like_article_view:3[OR]social_like_article_view:4"
+        >
+            <option value="light">COM_JFBCONNECT_SOCIAL_COLOR_SCHEME_LIGHT</option>
+            <option value="dark">COM_JFBCONNECT_SOCIAL_COLOR_SCHEME_DARK</option>
+        </field>
+        <field name="social_article_like_font"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_FONT_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_FONT_DESC"
+               default="arial"
+               filter="string"
+               showon="social_like_article_view:1[OR]social_like_article_view:2[OR]social_like_article_view:3[OR]social_like_article_view:4"
+        >
+            <option value="arial">COM_JFBCONNECT_SOCIAL_FONT1</option>
+            <option value="lucida grande">COM_JFBCONNECT_SOCIAL_FONT2</option>
+            <option value="segoe ui">COM_JFBCONNECT_SOCIAL_FONT3</option>
+            <option value="tahoma">COM_JFBCONNECT_SOCIAL_FONT4</option>
+            <option value="trebuchet ms">COM_JFBCONNECT_SOCIAL_FONT5</option>
+            <option value="verdana">COM_JFBCONNECT_SOCIAL_FONT6</option>
+        </field>
+        <field name="social_article_like_width"
+               type="text"
+               label="COM_JFBCONNECT_SOCIAL_WIDTH_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_WIDTH_DESC3"
+               default=""
+               length="20"
+               filter="string"
+               showon="social_like_article_view:1[OR]social_like_article_view:2[OR]social_like_article_view:3[OR]social_like_article_view:4"
+        />
+        <field name="social_article_like_intro_text"
+               type="textarea"
+               label="COM_JFBCONNECT_SOCIAL_INTRO_TEXT_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_INTRO_TEXT_DESC"
+               default=""
+               filter="string"
+               showon="social_like_article_view:1[OR]social_like_article_view:2[OR]social_like_article_view:3[OR]social_like_article_view:4"
+        />
+    </fieldset>
+    <fieldset name="social_like_blog">
+        <field name="social_like_frontpage_view"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_SHOW_FRONTPAGE_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SHOW_FRONTPAGE_DESC2"
+               default="0"
+               filter="integer"
+        >
+            <option value="1">COM_JFBCONNECT_SOCIAL_TOP_LABEL</option>
+            <option value="2">COM_JFBCONNECT_SOCIAL_BOTTOM_LABEL</option>
+            <option value="3">COM_JFBCONNECT_SOCIAL_BOTH_LABEL</option>
+            <option value="4">COM_JFBCONNECT_SOCIAL_AFTER_TITLE_LABEL</option>
+            <option value="0">COM_JFBCONNECT_SOCIAL_NONE_LABEL</option>
+        </field>
+        <field name="social_like_category_view"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_SHOW_CATEGORY_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SHOW_CATEGORY_DESC2"
+               default="0"
+               filter="integer"
+               showon="social_like_blog:1[OR]social_like_blog:2[OR]social_like_blog:3[OR]social_like_blog:4"
+        >
+            <option value="1">COM_JFBCONNECT_SOCIAL_TOP_LABEL</option>
+            <option value="2">COM_JFBCONNECT_SOCIAL_BOTTOM_LABEL</option>
+            <option value="3">COM_JFBCONNECT_SOCIAL_BOTH_LABEL</option>
+            <option value="4">COM_JFBCONNECT_SOCIAL_AFTER_TITLE_LABEL</option>
+            <option value="0">COM_JFBCONNECT_SOCIAL_NONE_LABEL</option>
+        </field>
+        <field name="social_blog_like_layout_style"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_LAYOUT_STYLE_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_LAYOUT_STYLE_DESC2"
+               default="standard"
+               filter="string"
+               showon="social_like_blog:1[OR]social_like_blog:2[OR]social_like_blog:3[OR]social_like_blog:4"
+        >
+            <option value="standard">COM_JFBCONNECT_SOCIAL_STANDARD_LABEL</option>
+            <option value="box_count">COM_JFBCONNECT_SOCIAL_BOX_COUNT_LABEL</option>
+            <option value="button_count">COM_JFBCONNECT_SOCIAL_BUTTON_COUNT_LABEL</option>
+            <option value="button">COM_JFBCONNECT_SOCIAL_BUTTON_LABEL</option>
+        </field>
+        <field name="social_blog_like_show_facebook"
+               type="radio"
+               label="COM_JFBCONNECT_SOCIAL_SHOW_FACEBOOK_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SHOW_FACEBOOK_DESC2"
+               default="1"
+               class="btn-group"
+               filter="boolean"
+               showon="social_like_blog:1[OR]social_like_blog:2[OR]social_like_blog:3[OR]social_like_blog:4"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="social_blog_like_show_faces1"
+               type="radio"
+               label="COM_JFBCONNECT_SOCIAL_SHOW_FACES_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SHOW_FACES_DESC2"
+               default="1"
+               class="btn-group"
+               filter="boolean"
+               showon="social_like_blog:1[OR]social_like_blog:2[OR]social_like_blog:3[OR]social_like_blog:4"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="social_blog_like_show_send_button"
+               type="radio"
+               label="COM_JFBCONNECT_SOCIAL_SHOW_SEND_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SHOW_SHARE_DESC2"
+               default="1"
+               class="btn-group"
+               filter="boolean"
+               showon="social_like_blog:1[OR]social_like_blog:2[OR]social_like_blog:3[OR]social_like_blog:4"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="social_blog_like_show_linkedin"
+               type="radio"
+               label="COM_JFBCONNECT_SOCIAL_SHOW_LINKEDIN_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SHOW_LINKEDIN_DESC2"
+               default="1"
+               class="btn-group"
+               filter="boolean"
+               showon="social_like_blog:1[OR]social_like_blog:2[OR]social_like_blog:3[OR]social_like_blog:4"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="social_blog_like_show_twitter1"
+               type="radio"
+               label="COM_JFBCONNECT_SOCIAL_SHOW_TWITTER_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SHOW_TWITTER_DESC2"
+               default="1"
+               class="btn-group"
+               filter="boolean"
+               showon="social_like_blog:1[OR]social_like_blog:2[OR]social_like_blog:3[OR]social_like_blog:4"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="social_blog_like_show_pinterest"
+               type="radio"
+               label="COM_JFBCONNECT_SOCIAL_SHOW_PINTEREST_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SHOW_PINTEREST_DESC2"
+               default="1"
+               class="btn-group"
+               filter="boolean"
+               showon="social_like_blog:1[OR]social_like_blog:2[OR]social_like_blog:3[OR]social_like_blog:4"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="social_blog_like_size"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_SIZE_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_SIZE_DESC"
+               default="large"
+               filter="string"
+               showon="social_like_blog:1[OR]social_like_blog:2[OR]social_like_blog:3[OR]social_like_blog:4"
+        >
+            <option value="small">COM_JFBCONNECT_SOCIAL_SIZE_SMALL_LABEL</option>
+            <option value="large">COM_JFBCONNECT_SOCIAL_SIZE_LARGE_LABEL</option>
+        </field>
+        <field name="social_blog_like_verb_to_display"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_VERB_DISPLAY_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_VERB_DISPLAY_DESC2"
+               default="like"
+               filter="string"
+               showon="social_like_blog:1[OR]social_like_blog:2[OR]social_like_blog:3[OR]social_like_blog:4"
+        >
+            <option value="like">COM_JFBCONNECT_SOCIAL_LIKE_LABEL</option>
+            <option value="recommend">COM_JFBCONNECT_SOCIAL_RECOMMEND_LABEL</option>
+        </field>
+        <field name="social_blog_like_color_scheme"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_COLOR_SCHEME_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_COLOR_SCHEME_DESC2"
+               default="light"
+               filter="string"
+               showon="social_like_blog:1[OR]social_like_blog:2[OR]social_like_blog:3[OR]social_like_blog:4"
+        >
+            <option value="light">COM_JFBCONNECT_SOCIAL_COLOR_SCHEME_LIGHT</option>
+            <option value="dark">COM_JFBCONNECT_SOCIAL_COLOR_SCHEME_DARK</option>
+        </field>
+        <field name="social_blog_like_font"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_FONT_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_FONT_DESC2"
+               default="arial"
+               filter="string"
+               showon="social_like_blog:1[OR]social_like_blog:2[OR]social_like_blog:3[OR]social_like_blog:4"
+        >
+            <option value="arial">COM_JFBCONNECT_SOCIAL_FONT1</option>
+            <option value="lucida grande">COM_JFBCONNECT_SOCIAL_FONT2</option>
+            <option value="segoe ui">COM_JFBCONNECT_SOCIAL_FONT3</option>
+            <option value="tahoma">COM_JFBCONNECT_SOCIAL_FONT4</option>
+            <option value="trebuchet ms">COM_JFBCONNECT_SOCIAL_FONT5</option>
+            <option value="verdana">COM_JFBCONNECT_SOCIAL_FONT6</option>
+        </field>
+        <field name="social_blog_like_width"
+               type="text"
+               label="COM_JFBCONNECT_SOCIAL_WIDTH_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_WIDTH_DESC4"
+               default=""
+               length="20"
+               filter="string"
+               showon="social_like_blog:1[OR]social_like_blog:2[OR]social_like_blog:3[OR]social_like_blog:4"
+        />
+        <field name="social_blog_like_intro_text"
+               type="textarea"
+               label="COM_JFBCONNECT_SOCIAL_INTRO_TEXT_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_INTRO_TEXT_DESC"
+               default=""
+               filter="string"
+               showon="social_like_blog:1[OR]social_like_blog:2[OR]social_like_blog:3[OR]social_like_blog:4"
+        />
+    </fieldset>
+    <fieldset name="social_like_category">
+        <field name="social_like_cat_include_type"
+               type="list"
+               label="COM_JFBCONNECT_SOCIAL_CATEGORY_SETTING"
+               description="COM_JFBCONNECT_SOCIAL_CATEGORY_SETTING_DESC2"
+               default="0"
+               filter="integer"
+        >
+            <option value="0">COM_JFBCONNECT_SOCIAL_ALL_LABEL</option>
+            <option value="1">COM_JFBCONNECT_SOCIAL_INCLUDE_LABEL</option>
+            <option value="2">COM_JFBCONNECT_SOCIAL_EXCLUDE_LABEL</option>
+        </field>
+        <field name="social_like_cat_ids"
+               type="category"
+               extension="com_content"
+               label="Select a category"
+               description="Select one or more categories"
+               show_root="false"
+               multiple="multiple"
+               labelclass="config_setting"
+               showon="social_like_cat_include_type:1[OR]social_like_cat_include_type:2"
+        />
+        <field name="social_like_article_include_ids"
+               type="text"
+               label="COM_JFBCONNECT_SOCIAL_INCLUDE_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_ARTICLE_INCLUDE_DESC"
+               default=""
+               length="100"
+               filter="string"
+               showon="social_like_cat_include_type:1[OR]social_like_cat_include_type:2"
+        />
+        <field name="social_like_article_exclude_ids"
+               type="text"
+               label="COM_JFBCONNECT_SOCIAL_EXCLUDE_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_ARTICLE_EXCLUDE_DESC"
+               default=""
+               length="100"
+               filter="string"
+               showon="social_like_cat_include_type:1[OR]social_like_cat_include_type:2"
+        />
+    </fieldset>
+</form>

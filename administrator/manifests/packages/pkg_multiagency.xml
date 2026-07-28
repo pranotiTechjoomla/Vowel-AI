@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+	<extension type="package" version="3.0" method="upgrade">
+	<name>Multiagency Package</name>
+	<author>Techjoomla</author>
+	<authorUrl>www.techjoomla.com</authorUrl>
+	<copyright>Copyright(C)2012-20 TechJoomla</copyright>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<creationDate>28th December 2020</creationDate>
+	<packagename>Multiagency</packagename>
+	<version>1.2.0</version>
+	<packager>Techjoomla Team</packager>
+	<description></description>
+	<scriptfile>script.pkg_multiagency.php</scriptfile>
+
+	<files folder="packages">
+		<file type="component" id="com_cluster">com_cluster.zip</file>
+		<file type="component" id="com_subusers">com_subusers.zip</file>
+		<file type="component" id="com_multiagency">com_multiagency.zip</file>
+	</files>
+
+</extension>

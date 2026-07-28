@@ -1,0 +1,920 @@
+/* Template according fixes CSS */
+body {
+    font-size: 14px;
+}
+.tjBs3 .logo img{
+   height: auto;
+    width: 120px;
+}
+
+.tjBs3 .nav-tabs > li > a {
+    border: 1px solid transparent !important;
+}
+.tjBs3 .nav > li > a:hover,
+.tjBs3 .nav > li > a:focus {
+    background-color: transparent;
+}
+.footer-wrapper .nav.navbar-nav.footer-nav a {
+	padding: 0;
+    margin-bottom: 5px;
+    font-weight: 500 !important;
+    font-size: 12px;
+}
+.footer-wrapper .nav.navbar-nav.footer-nav li {
+    display: block;
+    width: 100%;
+}
+.view-course .un-tjbase-message, 
+.view-course .tjbase-mainbodyblock {
+    background: inherit;
+}
+.seperator-line {
+    font-size: 17px;
+    font-weight: 100;
+    color: #d6d6d6a6;
+}
+.view-login .footer-wrapper,
+.seperator-line {
+    display: none;
+}
+.tjbase-wrapper {
+    background: #ffffff;
+}
+.view-courses .tjlms-modal iframe,
+.view-course .tjlms-modal iframe {
+    height: 100%;
+}
+.sourcecoast.modal-backdrop {
+    z-index: 1041 !important;
+}
+#login-modal.sourcecoast.modal {
+    top: 20%;
+}
+.tjbase-wrapper {
+    /* padding-top: 55px; */
+    padding-top: 80px;
+}
+.view-course .tjbase-mainbodyblock,
+.view-event .tjbase-mainbodyblock {
+    padding-top: 38px;
+}
+
+/* Extra */
+.ongoing-programs .pin.basic-pin.ongoing-sliderpin .pin__title {
+    height: 60px;
+}
+.resume-module .tjlmspin__caption_desc {
+    padding: 5px 0;
+}
+/* .view-course .col-xs-12.pull-left.mobile-sticky-button {
+    display: flex;
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+} */
+/* Classroom Training */
+.pin__body--btn {
+    text-align: center;
+}
+.ordering-select .chzn-container {
+    width: 165px !important;
+}
+
+/* Banner-if DJ Image-Slider is used */
+.home-slider .djslider-default {
+	height: 250px !important;
+}
+@media (min-width: 1440px) {
+    #banner .home-slider .djslider-default {
+		height: 320px !important;
+    }
+}
+@media (max-width: 767px) and (orientation : portrait) {
+    #banner .home-slider .djslider-default {
+		height: 85px !important;
+    }
+    div#login-modal.sourcecoast.modal {
+		width: 295px;
+	}
+}
+@media (max-width: 823px) and (orientation : landscape) {
+    #banner .home-slider .djslider-default {
+		height: 155px !important;
+    }
+}
+/* End Banner CSS */
+
+/* SClogin alignment and uppercase name CSS */
+.sclogin.login-header .sclogin-greeting {
+    text-transform: capitalize;
+}
+.sclogin #scprofile-pic a img {
+    vertical-align: unset;
+}
+
+/* TMT and thankyou page CSS */
+h3.thankyou__heading {
+    margin: 0 !important;
+    text-align: center;
+    color: #0b5d0b;
+    line-height: 22px;
+}
+.tmt-test-heading {
+    font-weight: 700;
+}
+.success-title {
+    color: #047E04;
+}
+.fail-title {
+    color: #efb719;
+}
+.success-title,
+.fail-title {
+    font-size: 21px;
+}
+.alert.alert-no-items {
+	color: #856404;
+    background-color: #fff3cd;
+    border-color: #cab885;
+}
+
+/* TJcertificate-linked in Icon fix */
+.tj-certificate-sharing ul li {
+    padding-left: 0;
+    padding-right: 0;
+}
+.tj-certificate-sharing ul li a {
+    padding: 10px 5px;
+}
+.tj-certificate .thumbnail {
+    width: 100%;
+    min-height: auto;
+}
+.tj-certificate .thumbnail:hover {
+    transform: none;
+    transition: none;
+}
+/* Order view -Invoice design */
+.order-invoice .table>thead:first-child>tr:first-child>td {
+	background-color: #3f6682;
+	color: #fff;
+	height: 45px;
+	padding: 10px 10px;
+}
+.order-invoice .table-striped>tbody>tr:nth-of-type(even){
+	background-color: #ededed;
+}
+.order-invoice .table-striped>tbody>tr:nth-of-type(odd) {
+	background-color: #d0caca;
+}
+.order-invoice .panel.panel-default {
+	box-shadow: unset;
+}
+.pay-info {
+	font-size: 12px;
+}
+/* JT- Hide Prev btn on checkout */
+.view-order #payment-info .btn-prev {
+	display: none;
+}
+/* For modal fluctuation fix on Events-pin > view recordings JT*/
+.view-events .tjBs3 .thumbnail:hover {
+    transform: unset;
+}
+.js-stools .js-stools-container-filters select.active, .js-stools .js-stools-container-filters .chzn-container.active .chzn-single {
+	border-color: #ced4da;
+    border-style: solid;
+    border-width: 0 0 1px 0;
+}
+@media screen and (max-width: 767px) {
+	.table-responsive {
+		border: none;
+	}
+	#no-more-tables td {
+		width: auto;
+		word-break: break-word;
+	}
+	.view-course .mobile-sticky-button {
+		padding: 15px 10px !important;
+	}
+}
+.tjBs3 .pin {
+    padding: 0px 10px;
+}
+.owl-carousel .owl-stage {
+    margin-bottom: 30px;
+}
+/* hide Joomla loading/progress bar */
+.view-certificate div#loading-logo {
+    background-image: url("/images/ajax-loader.gif") !important;
+}
+/* Course Library filters in one line */
+.custom-form-style #filter-bar .chzn-container, 
+#filter-bar .filter_search #filter_search {
+    width: 132px !important;
+}
+/* SClogin alignment fix */
+.sclogin #scprofile-pic, .sclogin .sclogin-greeting, .sclogin .sclogin-profile-link {
+    margin-bottom: 0 !important;
+    margin-left: 5px;
+}
+
+/* Full page scroll issue */
+
+.deatil-page .tabs {
+  margin-top : 15px;
+}
+
+.com_tjlms_course_content .deatil-page .courseHeader-fix {
+	position: inherit;
+}
+
+.com_tjlms_course_content .deatil-page .course_tabs-fix {
+	position: inherit;
+}
+
+.com_tjlms_course_content .deatil-page .tabs {
+	padding-top: inherit;
+}
+
+.tjBs3 .deatil-page .tabs .tab-content {
+    padding-top: inherit;
+}
+
+.tjBs3 .tabs .course_tabs-fix li:first-child {
+    margin-left: 0%;
+}
+
+.plainstyled-filters #filter-bar .filter_search .filter-search-btn .btn {
+    left: 106px !important;
+    top: 2px !important;
+}
+
+.module-content .owl-item .active
+{
+	margin-right: 73px !important;
+}
+.chosen-container.chosen-container-single .chosen-single {
+    height: 45.2px;
+    vertical-align: middle;
+    background-image: none \9;
+    border: 1px solid #ced4da;
+    box-shadow: none;
+    appearance: none;
+    border-radius: 0px;
+    padding: 10px 10px;
+    line-height: 1.5;
+    background: transparent;
+} 
+.chosen-container-single .chosen-single div {
+    top: 10px;
+}
+.nav>li>a {
+    position: relative;
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    text-shadow: 0.1px 0.1px 0px #fff;
+
+}
+.tjBs3 .coursepin .course-lesson-progress .pin__body--lesson {
+    height: auto;
+}
+.tjBs3 .basic-pin .pin__body--lesson {
+    height: 56px;
+}
+.forgotlinks ul li{
+    list-style-type: none;
+    padding-left: 0rem;
+}
+.forgotlinks ul {
+    padding-left: 0rem;
+}
+.sclogin-desc  p{
+    font-size: 14px;
+  font-weight:600;
+} 
+.certificate-filter-bar {
+    width: auto;
+}
+.breadcrumb .divider .fa{
+    padding: 0px 5px;
+   color: #ff8800;
+}
+.view-courses .tjlms-wrapper button, .tjlms-wrapper button.no-border{
+    border:none!important;
+}
+.tjBs3 .deatil-page .course_inner .course-desc .pin__body--btn{
+ position: relative; 
+ width: 50%;
+
+}
+a {
+    color: #337ab7;
+    text-decoration: none!important;
+}
+.breadcrumb {
+    padding: 8px 0px;
+    margin-bottom: 20px;
+    list-style: none;
+    background-color: #f5f5f5;
+    border-radius: 4px;
+}
+#tmt_test #jlikeToolbar_bottom .btn{
+	    margin: 10px;
+}
+.test-question__answers span.radiobtn {
+    background-color: #e1e1e1;
+}
+/* .tjBs3 .deatil-page .course_inner .course-desc .buy-btn{
+   position: absolute; 
+   bottom: 5px;
+}  */
+.tjBs3 .form-control-feedback {
+    width: 35%;
+}
+#login-modal-151 .modal-dialog{
+    width:450px;
+}
+.tjlms-coupon-view .chosen-container-multi{
+    width: 100%!important;
+}
+.tjlms-coupon-view .form-control-feedback {
+    width: 117%;
+    left: 134px;
+}
+.tjlms-coupon-view .radio .btn:hover {
+  color: #fff!important;
+}
+.tjlms-coupon-view .radio .btn:active {
+  color: #fff!important;
+}
+.tjlms-coupon-view .btn-check:checked+.btn-outline-secondary{
+    color: #fff !important;
+}
+.view-attendees iframe{
+    height: 70vh;
+}
+.lesson-type {
+    padding: 0 20px 0 0px;
+}
+.js-stools-container-bar {
+  padding: 20px 10px;
+}
+
+.js-stools-container-bar .btn-toolbar > * {
+  margin: 4px 0;
+  /* margin-inline-end: 8px; */
+}
+
+.js-stools-container-bar .btn-toolbar .js-stools-btn-clear {
+  background-color: #30638d;
+  border: 0;
+}
+
+.js-stools-container-bar .ordering-select {
+  display: flex;
+  justify-content: end;
+}
+
+.js-stools-container-filters {
+  margin-bottom: 20px;
+  padding: 0 20px;
+  display: none;
+}
+
+.js-stools-container-filters-visible {
+  /* grid-gap: 8px; */
+  background-color: #fff;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  padding: 0px;
+  display: grid;
+}
+
+.js-stools-container-filters > * {
+  margin: 4px 0;
+  margin-inline-end: 8px;
+}
+
+.js-stools-field-list + .js-stools-field-list {
+  margin-inline-start: 8px;
+}
+
+.js-stools-field-selector .form-select {
+  width: auto;
+}
+.test-question__answers-options-textarea{
+    overflow: auto;
+}
+@media only screen and (-webkit-device-pixel-ratio >= 1.5), only screen and (resolution >= 144dpi), only screen and (resolution >= 1.5x) {
+  .chosen-rtl .chosen-search input[type="text"], .chosen-container-single .chosen-single abbr, .chosen-container-single .chosen-single div b, .chosen-container-single .chosen-search input[type="text"], .chosen-container-multi .chosen-choices .search-choice .search-choice-close, .chosen-container .chosen-results-scroll-down span, .chosen-container .chosen-results-scroll-up span {
+  
+    background: url("chosen-sprite.png?v=8b55a8") 100% -20px no-repeat;
+  }
+}
+.assignUsers__action,.recommendUsers__action a{
+   color: #337ab7!important; 
+}
+div#recommend-table-container {
+    height: auto !important;
+}
+.tjBs3 .course_tabs-fix li a.active{
+    border-bottom: 2px solid #3299ff !important;
+    color: #0099FF;
+    font-weight: 600;
+}
+.tjBs3 .eventForm__tab li a.active {
+    border-bottom: 2px solid #3299ff !important;
+    color: #0099FF;
+    font-weight: 600;
+}
+.sclogin .fa:before {
+    position: relative;
+}
+.tjbase5-banner2{
+    background-color: #CDDBE4;
+}
+.tjbase5-banner3 {
+    background-color: #CDDBE4;
+    position: relative;
+    z-index: 0;
+}
+.view-events .pin__details {
+    position: relative;
+}
+.banneritem img {
+    width: 100%;
+}
+.mt-minus{
+    margin-top: -12em;
+}
+.tjbase5-banner4 {
+    background-color: #005C99;
+}
+#es.es-main {
+    padding-top: 10px;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+}
+.com_easysocial .breadcrumb span {
+    color: #fff;
+}
+#jtwrap .jtFilters .btn-toolbar{
+    display: flex!important;
+}
+.mt-minus5 {
+    margin-top: -5rem !important;
+}
+.view-course .tjbase-mainbodyblock {
+    overflow: visible;
+}
+.tjBs3 .label-success {
+    background-color: #DAFCD4;
+    color: #239F3F;
+    border: 1px solid #239F3F;
+    padding: .6em .6em;
+    font-weight: 500;
+}
+.tabs-lesson_inner .label-warning {
+    padding: .6em .6em .6em;
+    color: #060E79;
+    background-color: #E7E8FE;
+    border: 1px solid #060E79;
+    font-weight: 500;
+}
+.detail-subtext-small {
+    font-size: 13px;
+    line-height: 22px;
+    font-weight: 400;
+    color: #859EAD;
+  }
+  .signin-form {
+    padding: 80px;
+}
+/* sclogin landing page */
+.sourcecoast label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.signin-title h3 {
+    font-size: 32px !important;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+}
+
+.sclogin-joomla-login.vertical input.sclogin-username.input-block-level,
+.sclogin-joomla-login.vertical input.sclogin-passwd.input-block-level {
+    width: 100% !important;
+    height: 48px;
+}
+.sclogin-desc.pretext p {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 22px;
+    font-family: "Poppins", sans-serif;
+    color: grey;
+    font-weight: 500;
+}
+.sourcecoast .btn[disabled] {
+    height: 48px !important;
+    background-color: #CDDBE4 !important;
+    color: #fff !important;
+    font-size: 13px !important;
+    opacity: 1;
+    width: 100%;
+}
+.sourcecoast select,
+.sourcecoast textarea,
+.sourcecoast input[type="text"],
+.sourcecoast input[type="password"],
+.sourcecoast input[type="datetime"],
+.sourcecoast input[type="datetime-local"],
+.sourcecoast input[type="date"],
+.sourcecoast input[type="month"],
+.sourcecoast input[type="time"],
+.sourcecoast input[type="week"],
+.sourcecoast input[type="number"],
+.sourcecoast input[type="email"],
+.sourcecoast input[type="url"],
+.sourcecoast input[type="search"],
+.sourcecoast input[type="tel"],
+.sourcecoast input[type="color"],
+.sourcecoast .uneditable-input {
+    border: 1px solid #cccccc;
+}
+.sclogin-joomla-login.vertical #form-sclogin-submitcreate .btn-signin {
+    height: 48px !important;
+    background-color: #001F33;
+    color: #fff;
+    font-size: 13px !important;
+    background-image: none;
+    width: 100%;
+}
+.forgotlinks a {
+    color: #2C5FE8!important;
+    font-size: 13px!important;
+    font-weight: 600!important;
+}
+.top-goback-link {
+    color: #2C5FE8!important;
+    font-size: 13px!important;
+    font-weight: 600!important;
+    line-height: 24px;
+}
+.annotation-snippet textarea {
+    padding: 10px;
+    font-size: 13px;
+}
+.header-menus {
+    position: absolute;
+    left: 19%;
+    top: 15px;
+}
+/* dashboard widget css */
+.points {
+    font-size: 32px;
+    /* background: -webkit-linear-gradient(left, #0099FF, #FFC600); */
+    background: -webkit-linear-gradient(left, #18b4ff 60%, #4bba18 75%, #a0ce38 90%, #FFC600 100%);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 600;
+}
+.view-dashboard .btn-buy,.btn-enroll{
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.huge .br-left-nunbers {
+    border-left: 2px solid #ccc;
+    margin: 0px 0px 12px 0px;
+}
+#dashboard-widget-24 .card{
+    border:none;
+    border-radius:0;
+}
+.dashboard-widget-row-1{
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 10px;
+}
+.highlight-line {
+    font-size: 40px !important;
+    font-weight: 700;
+    line-height: 41px;
+    color: #001F33;
+}
+.tjBs3 .deatil-page .course_inner .course-desc .btn-buy {
+  padding-left: 0px;
+  }
+.module-header h3 {
+    font-weight: 600;
+    color: #859EAD;
+    font-size: 16px;
+}
+ .sourcecoast .nav-tabs>li {
+    width: 33%;
+}
+.sclogin {
+   text-align: left !important; 
+}
+.forgotlinks .help-links {
+    padding: 8px;
+    border-bottom: 1px solid #CDDBE4;
+    height: 48px;
+}
+.forgot-form {
+    padding: 80px;
+}
+.forgot-btn{
+    height: 48px!important;
+    background-color: #001F33;
+    color: #fff;
+    font-size: 13px !important;
+    background-image: none;
+    width: 50%;
+}
+#member-registration #jform_username-lbl{
+    display: none;
+}
+#member-registration #jform_password2-lbl{
+    display: none;
+}
+#member-registration #jform_email2-lbl{
+    display: none;
+}
+#member-registration .input-password-toggle,#jform_spacer-lbl {
+    display: none;
+}
+.sclogin-joomla-login #panel2 #member-registration .group-control input {
+    font-size: 12px;
+    padding: 15px 8px 10px 15px;
+}
+.sourcecoast .btn[disabled] {
+    height: 48px !important;
+    background-color: #CDDBE4 !important;
+    color: #fff !important;
+    font-size: 13px !important;
+    opacity: 1;
+}
+.sclogin-joomla-login.vertical .btn-registration {
+    height: 48px !important;
+    background-color: #001F33;
+    color: #fff;
+    font-size: 13px !important;
+    background-image: none;
+     width: 100%;
+}
+.view-test #tmt_test #jlikeToolbar_bottom .btn, #tmt_test #jlikeToolbar_bottom .btn:hover, #tmt_test #jlikeToolbar_bottom .btn:active, #tmt_test #jlikeToolbar_bottom .btn:focus {
+      background: #001F33!important;
+    border: 1px solid #001F33!important;
+}
+.view-test #tmt_test #jlikeToolbar_bottom .btn:hover{
+      background: #001F33!important;
+    border: 1px solid #001F33!important; 
+}
+.sclogin .dropdown-menu {
+    overflow-y:auto;
+    max-height: 80vh;
+    top: 20px;
+}
+.techjoomla-bootstrap .jlike_textarea {
+    padding: 5px;
+}
+.jlike_comments .media.jlike_commentingArea {
+    margin-left: -15px !important;
+}
+@media (max-width: 1440px) {
+    .signin-form {
+    padding: 45px;
+}
+.forgot-form {
+    padding: 45px;
+}
+}
+@media (max-width: 1300px) {
+  #annotation-list .list-unstyled a span {
+    font-size: 11px;
+}
+.view-lesson .nav-tabs>li>a.toolbar_buttons {
+    padding: 10px 3px;
+}
+.sclogin-joomla-login .loginBtn,.registerBtn,.needHelpBtn{
+    font-size: 10px!important;
+}
+/* .signin-form {
+    padding: 45px;
+}
+.forgot-form {
+    padding: 45px;
+} */
+.signin-title h3 {
+    font-size: 30px !important;
+}
+.sclogin-desc.pretext p {
+    font-size: 13px;
+}
+}
+@media screen and (max-width: 480px) {
+.highlight-line {
+  font-size: 30px !important;
+}
+.tab-pane .overview__inst {
+  margin-top: 15px;
+}
+.view-dashboard .basic-pin .course-lesson-progress.row {
+  height: 120px;
+}
+.huge .br-left-nunbers {
+  border-left:0;
+}
+.footer-wrapper .footer-heading h3{
+    text-align: center;
+}
+.footer-wrapper .footer-right-img {
+    text-align: center!important;
+}
+.RightNavOpen {
+    position: fixed;
+    top: 60%;
+}
+}
+.sclogin .dropdown-menu li a {
+    font-weight: 400 !important;
+    font-size: 13px;
+    color: #859EAD !important;
+}
+.dropdown-menu .divider {
+    height: 1px;
+    margin: 9px 0;
+    line-height: 19px;
+    overflow: hidden;
+    background-color: #e5e5e5;
+}
+.dropdown-menu .divider {
+    margin: 5px 0;
+}
+.tjBs3 .dropdown-menu > li > a {
+    line-height: 15px;
+     margin: 5px 0;
+}
+.sourcecoast .nav-header {
+    display: block;
+    padding: 3px 15px;
+    font-size: 11px;
+    font-weight: bold;
+    line-height: 20px;
+    color: #999999;
+    text-shadow: 0 1px 0 rgba(255, 255, 255, 0.5);
+    text-transform: uppercase;
+}
+#jtwrap .form-check-input{
+    height: 15px!important;
+}
+.techjoomla-bootstrap.native-jlike .jlike_count_box {
+    border: 0!important;
+}
+.jlike_comments div:not(:first-child).jlike_commentingArea {
+    margin-top: 30px!important;
+}
+.techjoomla-bootstrap.native-jlike .jlike_text_decoration a {
+    padding-right: 10px;
+}
+.modal-dialog{
+    max-height:80%;
+}
+.view-todocalendar .fc-unthemed {
+    margin-top: 30px;
+}
+.view-todocalendar .fc-header-toolbar  button{
+height: 38px;
+}
+.view-todocalendar .fc-header-toolbar .fc-button-group button{
+height: 38px;
+}
+.fc-state-active, .fc-state-down {
+    background-color: #0099FF;
+    color: #fff;
+}
+.assignUsers iframe{
+    height: 80vh;
+}
+.recommendUsers iframe{
+    height: 80vh;
+}
+/* .view-courses .tjlms-wrapper button, .tjlms-wrapper button.btn {
+    height: 45px !important;
+} */
+.form-select {
+appearance: auto;
+}
+.overview__inst .panel-default .panel-heading{
+    color:#859EAD;
+    font-weight: 500;
+}
+.overview__inst .panel-default .panel-body p {
+    color: #859EAD;
+    font-size: 13px;
+}
+.fw-600{
+    font-weight: 600;
+}
+.assignUsers .panel-body img, .courseTaughtBy .panel-body img, .recommendUsers .panel-body img, .enrolledUsers .panel-body img {
+    width: 50px;
+    height: 50px;
+}
+.footer-wrapper .footer-right-img{
+    text-align: end;
+}
+.assignUsers.panel-group.panel-default:first-child>.panel-heading {
+    border-top: 0px!important;
+}
+.sclogin-modal form{
+    width: 100%!important;
+}
+.sclogin-modal .sclogin-joomla-login.vertical input.sclogin-username.input-block-level{
+    width: 100%!important;
+}
+.sclogin-modal .sclogin-joomla-login.vertical input.sclogin-passwd.input-block-level{
+    width: 100%!important;
+}
+.ticketBookBtn span{
+    width: 40%;
+}
+.edit-option:hover .dropdown-menu{
+    display: block !important;
+}
+.edit-option .jlike_edit_dropdown {
+    margin-left: 28.3% !important;
+    min-width: 100px !important;
+}
+.discussion_inner .jlike_edit_dropdown{
+    inset: 0px auto auto -6px;
+}
+.chatclick button{
+position: fixed;
+    bottom: 5%;
+    right: 5%;
+    z-index: 1;
+}
+#chatdiv{
+    z-index: 1;
+}
+.pin__details {
+    padding: 15px 0px 10px;
+}
+.tjBs3 .deatil-page .course_inner .course-image {
+    height: 300px;
+}
+.view-course .course_inner .course-image {
+    background-position: center center;
+}
+.tjBs3 .tabs-lesson h5, .tjBs3 .tabs-lesson .h5 {
+    padding: 5px 5px;
+}
+.price-ribbon>span {
+    bottom:-10px;
+    right: 0px;
+}
+.price-ribbon-events>span {
+    bottom: 0px;
+    right: 0px;
+}
+.tjlms-wrapper .chzn-container .chzn-single, .tjlms-wrapper a.btn, .tjlms-wrapper button, .tjlms-wrapper button.btn, .tjlms-wrapper input[type=text], .tjlms-wrapper select {
+    height: auto!important;
+}
+.tjBs3 .basic-pin .course-lesson-progress.row {
+    height: 100px;
+}
+.view-assessments .filter-search-actions .btn{
+height: 45.2px !important;
+}
+.page-header {
+    padding-bottom: 9px;
+    margin: 40px 0 20px;
+    border-bottom: 1px solid #eee;
+}
+.row:before, .row:after {
+    display: table;
+    content: " ";
+}
+.owl-carousel .owl-item .pin__body--event img {
+    width:5%;
+}
+.pt-50{
+    padding-top: 50px;
+}
+#carousel-container-event .owl-stage-outer .pin__details {
+    padding: 15px 0px 0px!important;
+}
+.custom-form-style #filter_tag_chosen{
+    width: 132px !important;
+}
+#es .mod-es-menu-bar {
+    padding: 4px 8px !important;
+}
+.tjBs3 button.btn {
+    height: 48px !important;
+}
+.tjBs3 .basic-pin .tjlmspin__caption_desc.percent {
+    height: auto;
+    padding: 5px 0;
+}

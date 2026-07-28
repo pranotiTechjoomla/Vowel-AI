@@ -1,0 +1,146 @@
+
+/* Button Effects */
+.effect {
+    width: 110px;
+    position: relative;
+    overflow: hidden;
+}
+.effect.effect-5 {
+    transition: all 0.2s linear 0s;
+}
+.effect.effect-5:before {
+    color: #fff;
+    content: "\f054";
+    font-family: FontAwesome;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 0;
+    right: -30px;
+    width: 30px;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.3);
+    transition: all 0.2s linear 0s;
+    text-align: center;
+}
+.effect.effect-5:hover {
+    text-indent: -30px;
+}
+.effect.effect-5:hover:before {
+    right: 0;
+    text-indent: 0px;
+}
+.btn-transparent {
+	background-color: transparent !important;
+}
+.btn.btn-disable, .btn.disabled {
+    cursor: not-allowed;
+}
+.btn.btn-default.btn-choose:before {
+    content: "\f093";
+    font-family: "FontAwesome";
+    position: relative;
+    right: 4px;
+}
+.btn.btn-disable:hover,
+.btn.btn-disable:focus,
+.btn.disabled:hover,
+.btn.disabled:focus {
+    color: #9E9E9E !important;
+    opacity: .65;
+    outline: none !important;
+    background: #9e9e9e40;
+}
+.btn.btn-default.btn-choose:hover,
+.btn.btn-default.btn-choose:focus {
+    outline: 0px;
+    color: #000046;
+    box-shadow: none !important;
+}
+ 
+/*===============*  Ripple effect *===============*/
+.tjBs3 .ripple {
+    background-position: center;
+    transition: background 0.8s;
+}
+.tjBs3 .ripple:hover {
+    background: #3398fc radial-gradient(circle, transparent 1%, #47a7f5 1%) center/15000%;
+    color: #fff;
+}
+.tjBs3 .ripple:hover .lesson_attempt_action{
+    color: #fff;
+}
+.tjBs3 .ripple:active {
+    background-color: #6eb9f7;
+    background-size: 100%;
+    transition: background 0s;
+}
+/*===============* Button related styling * ===============*/
+.tjBs3 {
+	btn {
+		border: none;
+		box-shadow: 0 0 4px #999;
+		outline: none;
+	}
+	.btn {
+		font-size: 12px;
+		font-weight: bold;
+		line-height: 16px;
+		text-align: center;
+	}
+	a.btn,
+	button.btn {
+		height: auto !important;
+		border-radius: 4px !important;
+	}
+	.btn.btn-primary {
+		color: #fff;
+		background: #3299FF;
+		border: 1px solid #3299FF;
+	}
+	.btn a,
+	.btn a:hover {
+		color: #fff;
+	}
+	.btn.btn-course {
+		display: inline-block;
+		padding: 5px 30px;
+		text-transform: uppercase;
+	}
+	.btn-primary:focus, 
+	.btn-primary.focus {
+		color: #fff;
+		background-color: #286090;
+		border-color: #3299FF;
+		outline: unset;
+		outline-offset: unset;
+		border-color: #286090;
+	}
+	.btn.btn-default.btn-choose {
+		border: 0px;
+		font-size: 15px;
+		position: absolute;
+		right: 0px;
+		top: -3px;
+		background-color: #fff;
+		z-index: 3;
+	}
+	.btn.btn-course,
+	a.btn,
+	button.ripple {
+		display: inline-block;
+	}
+	a.btn,
+	button.ripple {
+		height: auto;
+		border-radius: 4px;
+	}
+	.btn.btn-disabled {
+		border: 1px solid #ababab;
+	}
+	.btn.btn-disabled .lesson_attempt_action {
+		color: #6a6a6a;
+	}
+}

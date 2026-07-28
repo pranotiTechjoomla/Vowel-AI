@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset>
+		<field name="id" type="hidden"/>
+		<field name="ordering" />
+		<field name="state" default="1" type="list" label="JSTATUS" description="JFIELD_PUBLISHED_DESC" class="inputbox" size="1">
+			<option value="1">JPUBLISHED</option>
+			<option value="0">JUNPUBLISHED</option>
+			<option value="2">JARCHIVED</option>
+			<option value="-2">JTRASHED</option>
+		</field>
+		<field name="checked_out" type="hidden" filter="unset" />
+		<field name="checked_out_time" default="0000-00-00 00:00:00" type="hidden" filter="unset" />
+		<field name="title" type="text" required="true" label="COM_MULTIAGENCY_FORM_LBL_MULTIAGENCY_TITLE" description="COM_MULTIAGENCY_FORM_DESC_MULTIAGENCY_TITLE" hint="COM_MULTIAGENCY_FORM_LBL_MULTIAGENCY_TITLE" />
+		<field name="manager_id" type="list" multiple="false" label="COM_MULTIAGENCY_FORM_LBL_MULTIAGENCY_MANAGER_ID" description="COM_MULTIAGENCY_FORM_DESC_MULTIAGENCY_MANAGER_ID" hint="COM_MULTIAGENCY_FORM_LBL_MULTIAGENCY_MANAGER_ID" />
+		<field name="phone_no" class="validate-numeric" type="text" label="COM_MULTIAGENCY_FORM_LBL_MULTIAGENCY_PHONE_NO" description="COM_MULTIAGENCY_FORM_DESC_MULTIAGENCY_PHONE_NO" hint="COM_MULTIAGENCY_FORM_LBL_MULTIAGENCY_PHONE_NO" />
+		<field name="country_id" type="list" required="true" multiple="false" label="COM_MULTIAGENCY_FORM_LBL_MULTIAGENCY_COUNTRY_ID" description="COM_MULTIAGENCY_FORM_DESC_MULTIAGENCY_COUNTRY_ID" hint="COM_MULTIAGENCY_FORM_LBL_MULTIAGENCY_COUNTRY_ID" />
+		<field name="address" type="textarea" required="true" label="COM_MULTIAGENCY_FORM_LBL_MULTIAGENCY_STATE_ID" description="COM_MULTIAGENCY_FORM_DESC_MULTIAGENCY_STATE_ID" hint="COM_MULTIAGENCY_FORM_LBL_MULTIAGENCY_STATE_ID" />
+	</fieldset>
+</form>

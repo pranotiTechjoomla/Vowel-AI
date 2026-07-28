@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+	<extension type="package" version="3.0" method="upgrade">
+	<name>Vowel template Package</name>
+	<author>Techjoomla</author>
+	<authorUrl>https://techjoomla.com</authorUrl>
+	<copyright>Copyright (C) 2009 - 2018 Techjoomla. All rights reserved.</copyright>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<creationDate>23rd July 2019</creationDate>
+	<packagename>voweltemplate</packagename>
+	<version>1.0.0</version>
+	<packager>Techjoomla Team</packager>
+	<description></description>
+	<scriptfile>script.pkg.php</scriptfile>
+
+	<files folder="pkg">
+		<file type="template" id="vowel" client="site">tpl_vowel.zip</file>
+		<file type="module" id="coursegraph" client="administrator">mod_coursegraph.zip</file>
+  		<file type="module" id="logoutlink" client="administrator">mod_logoutlink.zip</file>
+  		<file type="module" id="tjdashboard" client="administrator">mod_tjdashboard.zip</file>
+	</files>
+</extension>

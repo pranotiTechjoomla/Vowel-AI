@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="3.1" type="plugin" group="search" method="upgrade">
+	<name>plg_search_tjlmscourse</name>
+	<author>Techjoomla</author>
+	<creationDate>20th May 2024</creationDate>
+	<copyright>Copyright (C) 2014 - 2024 Techjoomla. All rights reserved.</copyright>
+	<authorEmail>extensions@techjoomla.com</authorEmail>
+	<authorUrl>https://techjoomla.com</authorUrl>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<version>5.0.0</version>
+	<description>PLG_SEARCH_TJLMSCOURSE_XML_DESCRIPTION</description>
+	<files>
+		<filename plugin="tjlmscourse">tjlmscourse.php</filename>
+		<filename>index.html</filename>
+	</files>
+	<languages folder="administrator/language">
+		<language tag="en-GB">language/en-GB/en-GB.plg_search_tjlmscourse.ini</language>
+		<language tag="en-GB">language/en-GB/en-GB.plg_search_tjlmscourse.sys.ini</language>
+	</languages>
+	<config>
+		<fields name="params">
+
+			<fieldset name="basic">
+				<field name="search_limit" type="text"
+					default="50"
+					description="PLG_SEARCH_TJLMSCOURSE_FIELD_SEARCHLIMIT_DESC"
+					label="PLG_SEARCH_TJLMSCOURSE_FIELD_SEARCHLIMIT_LABEL"
+					size="5"
+				/>
+
+				<field name="search_tjlmscourse" type="radio"
+					class="btn-group btn-group-yesno"
+					default="0"
+					description="PLG_SEARCH_TJLMSCOURSE_FIELD_COURSE_DESC"
+					label="PLG_SEARCH_TJLMSCOURSE_FIELD_COURSE_LABEL"
+				>
+					<option value="0">JOFF</option>
+					<option value="1">JON</option>
+				</field>
+
+				<!--<field name="search_archived" type="radio"
+					class="btn-group btn-group-yesno"
+					default="0"
+					description="PLG_SEARCH_TJLMSCOURSE_FIELD_ARCHIVED_DESC"
+					label="PLG_SEARCH_TJLMSCOURSE_FIELD_ARCHIVED_LABEL"
+				>
+					<option value="0">JOFF</option>
+					<option value="1">JON</option>
+				</field>-->
+				<field name="search_in_tjlmslesson"
+					type="radio"
+					default="0"
+					class="btn-group btn-group-yesno"
+					description="PLG_SEARCH_COURSE_IN_LESSON_DESC"
+					label="PLG_SEARCH_COURSE_IN_LESSON" >
+					<option value="0">JOFF</option>
+					<option value="1">JON</option>
+				</field>
+			</fieldset>
+
+		</fields>
+	</config>
+</extension>

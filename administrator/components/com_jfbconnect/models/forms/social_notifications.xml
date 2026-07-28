@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fieldset name="social_notifications">
+        <field name="social_notification_comment_enabled"
+               type="radio"
+               label="COM_JFBCONNECT_SOCIAL_NOTIFICATIONS_NEW_COMMENTS_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_NOTIFICATIONS_NEW_COMMENTS_DESC"
+               default="0"
+               class="btn-group"
+               filter="boolean"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="social_notification_email_address"
+               type="text"
+               label="COM_JFBCONNECT_SOCIAL_NOTIFICATIONS_ADDRESS_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_NOTIFICATIONS_ADDRESS_DESC"
+               default=""
+               filter="string"
+               />
+        <field name="social_notification_google_analytics"
+               type="radio"
+               label="COM_JFBCONNECT_SOCIAL_NOTIFICATIONS_GOOGLE_ANALYTICS_LABEL"
+               description="COM_JFBCONNECT_SOCIAL_NOTIFICATIONS_GOOGLE_ANALYTICS_DESC"
+               default="0"
+               class="btn-group"
+               filter="boolean"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+
+
+    </fieldset>
+</form>

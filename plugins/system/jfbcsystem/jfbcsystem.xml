@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension  type="plugin" group="system" method="upgrade" client="site">
+    <name>System - JFBCSystem</name>
+    <version>9.1.55</version>
+    <creationDate>2023/11/27</creationDate>
+    <author>SourceCoast | www.sourcecoast.com</author>
+    <authorEmail>support@sourcecoast.com</authorEmail>
+    <authorUrl>http://www.sourcecoast.com</authorUrl>
+    <copyright>Copyright (C) 2010-2023 SourceCoast. All rights reserved.</copyright>
+    <license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+    <description>This plugin is required for JFBConnect to function properly.</description>
+    <files>
+        <filename plugin="jfbcsystem">jfbcsystem.php</filename>
+    </files>
+</extension>

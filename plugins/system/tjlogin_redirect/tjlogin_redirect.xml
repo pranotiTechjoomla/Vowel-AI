@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="1.0" type="plugin" group="system" method="upgrade">
+	<name>plg_system_tjlogin_redirect</name>
+	<author>Techjoomla</author>
+	<creationDate>September 2020</creationDate>
+	<copyright>Copyright (C) 2009 - 2020 Techjoomla. All rights reserved.</copyright>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<authorEmail>contact@techjoomla.com</authorEmail>
+	<authorUrl>https://techjoomla.com</authorUrl>
+	<version>1.0.0</version>
+	<description>PLG_SYSTEM_TJLOGIN_REDIRECT_XML_DESCRIPTION</description>
+
+	<files>
+		<filename plugin="tjlogin_redirect">tjlogin_redirect.php</filename>
+		<filename>index.html</filename>
+	</files>
+
+	<languages folder="language">
+		<language tag="en-GB">en-GB/en-GB.plg_system_tjlogin_redirect.ini</language>
+		<language tag="en-GB">en-GB/en-GB.plg_system_tjlogin_redirect.sys.ini</language>
+	</languages>
+
+	<config>
+		<fields name="params">
+
+			<fieldset name="users">
+				<field name="com_user_redirect" type="radio" class="btn-group btn-group-yesno" default="1" label="PLG_SYSTEM_TJLOGIN_ENABLE_COM_USER_REDIRECTION" description="PLG_SYSTEM_TJLOGIN_ENABLE_COM_USER_REDIRECTION_DESC">
+					<option value="1">JYes</option>
+					<option value="0">JNo</option>
+				</field>
+				<field name="com_user_registration_redirect" type="radio" class="btn-group btn-group-yesno" default="1" label="PLG_SYSTEM_TJLOGIN_ENABLE_COM_USER_REGISTRATION_REDIRECTION" description="PLG_SYSTEM_TJLOGIN_ENABLE_COM_USER_REGISTRATION_REDIRECTION_DESC">
+					<option value="1">JYes</option>
+					<option value="0">JNo</option>
+				</field>
+				<field name="com_user_login_redirect" type="radio" class="btn-group btn-group-yesno" default="1" label="PLG_SYSTEM_TJLOGIN_ENABLE_COM_USER_LOGIN_REDIRECTION" description="PLG_SYSTEM_TJLOGIN_ENABLE_COM_USER_LOGIN_REDIRECTION_DESC">
+					<option value="1">JYes</option>
+					<option value="0">JNo</option>
+				</field>
+				<field name="com_user_profile_redirect" type="radio" class="btn-group btn-group-yesno" default="1" label="PLG_SYSTEM_TJLOGIN_ENABLE_COM_USER_PROFILE_REDIRECTION" description="PLG_SYSTEM_TJLOGIN_ENABLE_COM_USER_PROFILE_REDIRECTION_DESC">
+					<option value="1">JYes</option>
+					<option value="0">JNo</option>
+				</field>
+			</fieldset>
+			<fieldset name="easySocial">
+				<field name="es_redirect" type="radio" class="btn-group btn-group-yesno" default="1" label="PLG_SYSTEM_TJLOGIN_ENABLE_COM_ES_REDIRECTION" description="PLG_SYSTEM_TJLOGIN_ENABLE_COM_ES_REDIRECTION_DESC">
+					<option value="1">JYes</option>
+					<option value="0">JNo</option>
+				</field>
+				<field name="es_registration_redirect" type="radio" class="btn-group btn-group-yesno" default="1" label="PLG_SYSTEM_TJLOGIN_ENABLE_COM_ES_REGISTRATION_REDIRECTION" description="PLG_SYSTEM_TJLOGIN_ENABLE_COM_ES_REGISTRATION_REDIRECTION_DESC">
+					<option value="1">JYes</option>
+					<option value="0">JNo</option>
+				</field>
+				<field name="es_login_redirect" type="radio" class="btn-group btn-group-yesno" default="1" label="PLG_SYSTEM_TJLOGIN_ENABLE_COM_ES_LOGIN_REDIRECTION" description="PLG_SYSTEM_TJLOGIN_ENABLE_COM_ES_LOGIN_REDIRECTION_DESC">
+					<option value="1">JYes</option>
+					<option value="0">JNo</option>
+				</field>
+				<field name="es_profile_redirect" type="radio" class="btn-group btn-group-yesno" default="1" label="PLG_SYSTEM_TJLOGIN_ENABLE_COM_ES_PROFILE_REDIRECTION" description="PLG_SYSTEM_TJLOGIN_ENABLE_COM_ES_PROFILE_REDIRECTION_DESC">
+					<option value="1">JYes</option>
+					<option value="0">JNo</option>
+				</field>
+			</fieldset>
+
+		</fields>
+	</config>
+</extension>

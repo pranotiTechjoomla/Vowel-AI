@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields name="attribs">
+        <fieldset name="attribs">
+            <field name="size_image"
+                   type="list"
+                   label="COM_JFBCONNECT_CHANNEL_FACEBOOK_SIZE_IMAGE_LABEL"
+                   description="COM_JFBCONNECT_CHANNEL_FACEBOOK_SIZE_IMAGE_DESCRIPTION"
+                   default="thumb"
+                   labelclass="config_setting"
+            >
+                <option value="thumb">COM_JFBCONNECT_CHANNEL_FACEBOOK_SIZE_IMAGE_OPTION_THUMBNAIL</option>
+                <option value="full">COM_JFBCONNECT_CHANNEL_FACEBOOK_SIZE_IMAGE_OPTION_FULL</option>
+            </field>
+        </fieldset>
+    </fields>
+</form>

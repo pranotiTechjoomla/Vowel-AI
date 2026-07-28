@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="3.0" type="plugin" group="tjtextmedia" method="upgrade">
+	<name>PLG_TJTEXTMEDIA_HTMLCREATOR</name>
+	<author>Techjoomla</author>
+	<creationDate>20th May 2024</creationDate>
+	<copyright>Copyright (C) 2014 - 2024 Techjoomla. All rights reserved.</copyright>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<authorEmail>extensions@techjoomla.com</authorEmail>
+	<authorUrl>https://techjoomla.com</authorUrl>
+	<version>5.0.0</version>
+	<description>PLG_TJTEXTMEDIA_HTMLCREATOR</description>
+
+	<files>
+		<file plugin="htmlcreator">htmlcreator.php</file>
+		<folder>htmlcreator</folder>
+		<folder>tmpl</folder>
+	</files>
+	<languages folder="language">
+			<language tag="en-GB">en-GB/en-GB.plg_tjtextmedia_htmlcreator.ini</language>
+			<language tag="en-GB">en-GB/en-GB.plg_tjtextmedia_htmlcreator.sys.ini</language>
+	</languages>
+
+	<!-- Fields for Joomla 1.8.x and onwards -->
+	<config name="params">
+		<fields name="params">
+			<fieldset name="basic" label="PLG_TJTEXTMEDIA_HTMLCREATOR_PARAMETER" >
+				<field name="plugin_name" type="text" default="Drag and Drop Content Builder" label="PLG_TJTEXTMEDIA_HTMLCREATOR_NAME" description="" />
+					<field name="assessment" type="hidden" default="0" label="PLG_TJTEXTMEDIA_HTMLCREATOR_ASSESMENT_LABEL" description="PLG_TJTEXTMEDIA_HTMLCREATOR_ASSESMENT_LABEL_DESC" class="btn-group" />
+			</fieldset>
+		</fields>
+	</config>
+</extension>

@@ -1,0 +1,80 @@
+.owl-pins-carousel {
+    .pin {
+        padding: 0;
+        .thumbnail{
+            min-height: 319px;
+        }
+    }
+    .owl-item{
+        img{
+            display: initial !important;
+            width: initial !important;
+        }
+    }
+    .owl-nav {
+        width: 100%;
+        margin-top: 0 !important;
+        button {
+            position: absolute;
+            top: 45%;
+            transform: translateY(-50%);
+            border: 1px solid #3299ff !important;
+            color: #3299ff !important;
+            width: 25px;
+            height: 25px;
+            border-radius: 3px !important;
+            &.owl-next {
+                right: -35px;
+            }
+            &.owl-prev {
+                left: -35px;
+            }
+            &:hover {
+                color: #fff !important;
+                background:#3299ff !important;
+            }
+            &.disabled{
+                pointer-events: none;
+            }
+        }
+    }
+    .owl-dots{
+        .owl-dot{
+            &.active,
+            &:hover{
+                span{
+                    background:#3299ff !important;
+                }
+            }
+        } 
+    }
+}
+.mobile{
+    @include respond-below(md) {  
+        .tjlms-slider{
+            .owl-item{
+                .pin{
+                    .thumbnail{
+                        width:auto !important;
+                    }
+                } 
+            }
+        }
+    }
+    @media screen and (max-width: 480px){  
+        .tjlms-slider{
+            padding: 0 60px;
+        }
+    }
+
+    @media screen and (max-width: 320px){  
+        .tjlms-slider{
+            padding: 0 30px;
+        }
+    }
+    @media screen and (max-width: 768px) and (orientation: landscape) {
+        .tjlms-slider{
+            padding: 0 100px;
+        }
+    }
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="3.1" type="plugin" group="tjdashboardsource" method="upgrade">
+	<name>PLG_TJDASHBOARDSOURCE_TJLMS</name>
+	<author>Techjoomla</author>
+	<creationDate>20th May 2024</creationDate>
+	<copyright>Copyright (C) 2014 - 2024 Techjoomla. All rights reserved.</copyright>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<authorEmail>extensions@techjoomla.com</authorEmail>
+	<authorUrl>https://techjoomla.com</authorUrl>
+	<version>5.0.0</version>
+	<description>PLG_TJDASHBOARDSOURCE_TJLMS</description>
+
+	<files>
+		<filename plugin="tjlms">tjlms.php</filename>
+		<folder>tjlms</folder>
+	</files>
+
+	<languages folder="language">
+		<language tag="en-GB">en-GB/en-GB.plg_tjdashboardsource_tjlms.ini</language>
+		<language tag="en-GB">en-GB/en-GB.plg_tjdashboardsource_tjlms.sys.ini</language>
+	</languages>
+
+</extension>

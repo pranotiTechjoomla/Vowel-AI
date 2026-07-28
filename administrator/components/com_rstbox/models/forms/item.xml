@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fieldset name="top">
+        <field name="name" type="text" 
+            class="input-large-text"
+            label="NR_TITLE"
+            required="true"
+            hint="Enter title"
+        />  
+    </fieldset>
+    <fieldset name="general" addfieldpath="administrator/components/com_rstbox/models/forms/fields">
+        
+        <field name="boxtype" value="custom" type="hidden" />
+        
+        
+        <field name="published" type="nrtoggle" 
+            label="JENABLED"
+            checked="true"
+        /> 
+        <field name="showtitle" type="nrtoggle" 
+            label="COM_RSTBOX_ITEM_SHOWTITLE" 
+            description="COM_RSTBOX_ITEM_SHOWTITLE_DESC"
+            checked="true"
+        />
+        <field name="testmode" type="nrtoggle" 
+            label="COM_RSTBOX_ITEM_TESTMODE" 
+            description="COM_RSTBOX_ITEM_TESTMODE_DESC"
+        /> 
+        <field name="note" type="textarea" 
+            label="COM_RSTBOX_ITEM_NOTE" 
+            description="COM_RSTBOX_ITEM_NOTE_DESC"
+        />
+        <field name="colorgroup" type="color" 
+            default="transparent"
+            label="NR_COLOR"
+            description="COM_RSTBOX_ITEM_COLORGROUP_DESC"
+            control="simple"
+            split="4"
+        />
+        <field name="id" type="hidden" />
+    </fieldset>
+</form>

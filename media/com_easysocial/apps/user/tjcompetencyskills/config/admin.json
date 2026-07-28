@@ -1,0 +1,33 @@
+[
+	{
+		"title"		: "APP_TJCOMPETENCYSKILLS_PARAMS_PROFILE_GROUP",
+		"desc"		: "APP_TJCOMPETENCYSKILLS_PARAMS_PROFILE_GROUP_DESC",
+		"fields"	:
+		[
+			{
+				"label"		: "APP_TJCOMPETENCYSKILLS_LIMIT",
+				"tooltip"	: "APP_TJCOMPETENCYSKILLS_LIMIT_DESC",
+				"name"		: "total",
+				"class"		: "input-mini center",
+				"type"		: "text",
+				"default"	: 7
+			},
+			{
+				"label"		: "APP_TJCOMPETENCYSKILLS_TITLE",
+				"tooltip"	: "APP_TJCOMPETENCYSKILLS_TITLE_DESC",
+				"name"		: "title",
+				"class"		: "center",
+				"type"		: "text",
+				"default"	: "Acquired Skills"
+			},
+			{
+				"label"		: "APP_TJCOMPETENCYSKILLS_SHOW_SCALE",
+				"tooltip"	: "APP_TJCOMPETENCYSKILLS_SHOW_SCALE_DESC",
+				"name"		: "show_scale",
+				"class"		: "center",
+				"type"		: "boolean",
+				"default"	: true
+			}
+		]
+	}
+]

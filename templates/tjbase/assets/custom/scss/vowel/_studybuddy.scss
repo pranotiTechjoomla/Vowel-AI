@@ -1,0 +1,100 @@
+/* PIN STYLING  */
+.study-layout {
+	.tjBs3 {
+		.thumbnail {
+			border-radius: 12px !important;
+		}
+		.course_tags {
+			display: none;
+		}
+		.pin.basic-pin {
+			.pin__image {
+				height: 200px;
+				border-bottom: 1px solid #fff;
+				border-bottom-right-radius: 55px;
+				border-top-left-radius: 10px;
+				border-top-right-radius: 10px;
+			}
+		}
+		.pin.studypin {
+			.thumbnail {
+				width: 350px;
+				background-color: #fafafa;
+			}
+			.pin__image {
+				height: 342px;
+			}
+			.pin__title {
+				height: 35px;
+				text-overflow: ellipsis;
+				overflow: hidden;
+				width: 95%;
+				white-space: nowrap;
+
+				h4 {
+					font-size: 22px;
+					line-height: 26px;
+					color: #333333;
+				}
+				a h4 {
+					width: 98%;
+					overflow: hidden;
+					white-space: nowrap;
+					text-overflow: ellipsis;
+				}
+			}
+			.pin__body--lesson {
+				height: 15px;
+			}
+			.pin__body--btn .btn.btn-primary {
+				width: 100%;
+				padding: 10px;
+			}
+			.col-xs-12.pin__btn-center {
+				bottom: 21px;
+			}
+		}
+	}
+}
+
+/* PIN STYLING ENDS */
+
+.study.view-course .tjbase-mainbodyblock, 
+.study.view-event .tjbase-mainbodyblock {
+    padding-top: 0;
+}
+
+.study.com_tjlms.view-course {
+	.tjBs3 .tjlms-course-header {
+		.btn.btn-primary,
+		.btn.btn-primary.ripple {
+		    background-color: #ffffff !important;
+			border-color: #ccc;
+		    box-shadow: 0 2px 10px 0 #5876AE;
+			border-radius: 4px;
+			padding: 10px 35px;
+			height: 42px !important;
+			color: #4590b5;
+			text-shadow: 0px 1px 0px #58abd2;
+		}
+	}
+}
+
+.study-layout {
+	.tjbase-wrapper {
+		padding-top: 0;
+	}
+	.tjbase-mainbodyblock, 
+	.tjbase-mainbodyblock {
+		padding-top: 0;
+	}
+	.techjoomla-bootstrap .tjlms_steps_parent .tjlms-steps-ol li .badge+span {
+		display: inline-block !important;
+	}
+	.course-plans .alert {
+		display: block !important;
+	}
+	.row-fluid.custom-toc.d-flex {
+		  width: 100%;
+	}
+}

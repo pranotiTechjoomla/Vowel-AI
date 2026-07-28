@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--~
+  ~ @package   admintools
+  ~ @copyright Copyright (c)2010-2025 Nicholas K. Dionysopoulos / Akeeba Ltd
+  ~ @license   GNU General Public License version 3, or later
+  -->
+
+<extension type="plugin" group="console" method="upgrade">
+	<name>PLG_CONSOLE_ADMINTOOLS</name>
+	<version>7.8.0</version>
+	<creationDate>2025-05-09</creationDate>
+	<author>Nicholas K. Dionysopoulos</author>
+	<authorEmail>nicholas@dionysopoulos.me</authorEmail>
+	<authorUrl>https://www.akeeba.com</authorUrl>
+	<copyright>Copyright (c)2010-2025 Nicholas K. Dionysopoulos / Akeeba Ltd</copyright>
+	<license>GNU General Public License version 3, or later</license>
+	<description>PLG_CONSOLE_ADMINTOOLS_XML_DESCRIPTION</description>
+	<namespace path="src">Akeeba\Plugin\Console\AdminTools</namespace>
+	<files>
+		<folder plugin="admintools">services</folder>
+		<folder>src</folder>
+
+		<filename>.htaccess</filename>
+		<filename>web.config</filename>
+	</files>
+	<languages folder="language">
+		<language tag="en-GB">en-GB/plg_console_admintools.ini</language>
+		<language tag="en-GB">en-GB/plg_console_admintools.sys.ini</language>
+	</languages>
+</extension>

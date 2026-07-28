@@ -1,0 +1,82 @@
+.study-layout {
+	/*-------- Course TOC hyperlinking customization ----------*/
+	.custom-toc nav ul {
+	  padding: 0;
+	  list-style: none;
+	}
+	.custom-toc nav ul li {
+	  margin: 12px 0;
+	}
+	.custom-toc nav ul li a {
+	  padding: 10px 0;
+	  color: #2C5B70;
+	  text-transform: uppercase;
+	  font-size: 15px;
+	  letter-spacing: 1.5px;
+	  transition: all 0.2s ease;
+	}
+	.custom-toc nav ul li a:hover {
+	  color: #34495E;
+	}
+	.custom-toc a.active {
+	  border-bottom: 2px solid #ecf0f1;
+	}
+	.sections h4 {
+		color: #4590B2;
+		font-weight: 500;
+		text-shadow: 0px 1px 1px #4690b3;
+	}
+	.course-body {
+		padding: 30px !important;
+	}
+	.vl {
+		border-left: 1px solid #eee;
+		box-shadow: 1px 2px 1px rgba(0, 0, 0, 0.06);
+		position: relative;
+		display: inline-block;
+	}
+
+	/* sidebar scroll and normal styling */
+	.sidebar-module {
+		padding-top: 25px !important;
+	}
+	.sidebar-module_inner.fixed {
+		margin-top: 145px;
+		top: 0;
+	}
+
+	/* Sections CSS */
+	.custom-toc section {
+		margin-bottom: 40px;
+	}
+
+	/* Course TOC header Banner Section */
+	.tjmasshead {
+		position: relative;
+		width: 100%;
+		background-size: cover;
+		background-position: left;
+		background-repeat: no-repeat;
+		height: 220px;
+		box-shadow: 0px 1px 3px #5da2c2;
+		background-color: #282840;
+	}
+
+	/* Temporary */
+	.tjmasshead.height-shrink {
+		height: 220px !important;
+	}
+	.height-shrink .tjlms-course-header h1 {
+		font-size: 37px;
+		margin-top: 5px;
+		margin-bottom: 5px;
+		max-width: 100%;
+		text-overflow: ellipsis;
+		overflow: hidden;
+		white-space: nowrap;
+	}
+	.height-shrink .tabs,
+	.height-shrink .subscription-alerts {
+		display: none;
+	}
+}

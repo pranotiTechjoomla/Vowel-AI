@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+	<fieldset label="COM_TJLOGIN" name="tjlogin" addfieldpath="/administrator/components/com_tjlogin/models/fields">
+		<field name="registration_options" type="note" label="COM_TJLOGIN_CONFIG_REGISTRATION_OPTIONS" />
+		<field name="register_show_username" type="radio" default="1" class="btn-group btn-group-yesno" label="COM_TJLOGIN_CONFIG_REGISTER_SHOW_USERNAME_LBL" description="COM_TJLOGIN_CONFIG_REGISTER_SHOW_USERNAME_DESC" hint="COM_TJLOGIN_CONFIG_REGISTER_SHOW_USERNAME_LBL">
+			<option value="1">JYES</option>
+			<option value="0">JNO</option>
+		</field>
+		<field name="register_show_email" type="radio" default="1" class="btn-group btn-group-yesno" label="COM_TJLOGIN_CONFIG_REGISTER_SHOW_EMAIL_LBL" description="COM_TJLOGIN_CONFIG_REGISTER_SHOW_EMAIL_DESC" hint="COM_TJLOGIN_CONFIG_REGISTER_SHOW_EMAIL_LBL">
+			<option value="1">JYES</option>
+			<option value="0">JNO</option>
+			<option value="2">COM_TJLOGIN_CONFIG_OPTIONAL</option>
+		</field>
+
+		<field name="phoneNumber_options" type="note" label="COM_TJLOGIN_CONFIG_PHONENUMBER_OPTIONS" />
+		<field name="phonenumber_as_username" type="radio" default="0" class="btn-group btn-group-yesno" label="COM_TJLOGIN_CONFIG_PHONENUMBER_AS_USERNAME_LBL" description="COM_TJLOGIN_CONFIG_PHONENUMBER_AS_USERNAME_DESC" hint="COM_TJLOGIN_CONFIG_PHONENUMBER_AS_USERNAME_LBL">
+			<option value="1">JYES</option>
+			<option value="0">JNO</option>
+		</field>
+		<field name="register_edit_countrycode" type="radio" default="0" class="btn-group btn-group-yesno" label="COM_TJLOGIN_CONFIG_COUNTRYCODE_EDITABLE_LBL" description="COM_TJLOGIN_CONFIG_COUNTRYCODE_EDITABLE_DESC" hint="COM_TJLOGIN_CONFIG_COUNTRYCODE_EDITABLE_LBL" showon="phonenumber_as_username:1">
+			<option value="1">JYES</option>
+			<option value="0">JNO</option>
+		</field>
+		<field name="default_country_dialcode" type="countriesdialcode" default="+91" label="COM_TJLOGIN_CONFIG_DEFAULT_COUNTRY_CODE_LBL" description="COM_TJLOGIN_CONFIG_DEFAULT_COUNTRY_CODE_DESC" showon="phonenumber_as_username:1" />
+		<field name="validation_regex" type="text" value="^([0|\+[0-9]{1,5})?([7-9][0-9]{9})$" label="COM_TJLOGIN_CONFIG_PHONENUMBER_VALIDATION_REGEX_LBL" description="COM_TJLOGIN_CONFIG_PHONENUMBER_VALIDATION_REGEX_DESC" showon="phonenumber_as_username:1" />
+
+		<field name="password_options" type="note" label="COM_TJLOGIN_CONFIG_PASSWORD_OPTIONS" />
+		<field name="login_using_password" type="radio" default="1" class="btn-group btn-group-yesno" label="COM_TJLOGIN_CONFIG_REGISTER_USE_PASSWORD_LBL" description="COM_TJLOGIN_CONFIG_REGISTER_USE_PASSWORD_DESC" hint="COM_TJLOGIN_CONFIG_REGISTER_USE_PASSWORD_LBL">
+			<option value="1">JYES</option>
+			<option value="0">JNO</option>
+		</field>
+		<field name="login_using_otp" type="radio" default="0" class="btn-group btn-group-yesno" label="COM_TJLOGIN_CONFIG_REGISTER_USE_OTP_LBL" description="COM_TJLOGIN_CONFIG_REGISTER_USE_OTP_DESC" hint="COM_TJLOGIN_CONFIG_REGISTER_USE_OTP_LBL">
+			<option value="1">JYES</option>
+			<option value="0">JNO</option>
+		</field>
+
+		<field name="verification_via" type="note" label="COM_TJLOGIN_CONFIG_VERIFICATION_OPTIONS" />
+		<field name="email_verification" type="radio" default="1" class="btn-group btn-group-yesno" label="COM_TJLOGIN_CONFIG_VERIFICATION_VIA_EMAIL_LBL" description="COM_TJLOGIN_CONFIG_VERIFICATION_VIA_EMAIL_DESC" hint="COM_TJLOGIN_CONFIG_VERIFICATION_VIA_EMAIL_LBL">
+			<option value="1">JYES</option>
+			<option value="0">JNO</option>
+		</field>
+		<field name="otp_verification" type="radio" default="0" class="btn-group btn-group-yesno" label="COM_TJLOGIN_CONFIG_VERIFICATION_VIA_OTP_LBL" description="COM_TJLOGIN_CONFIG_VERIFICATION_VIA_OTP_DESC" hint="COM_TJLOGIN_CONFIG_VERIFICATION_VIA_OTP_LBL">
+			<option value="1">JYES</option>
+			<option value="0">JNO</option>
+		</field>
+
+		<field name="dummy_email_options" type="note" label="COM_TJLOGIN_CONFIG_DUMMY_EMAIL_OPTIONS" />
+		<field name="dummy_email_pattern" type="text" value="{username}@localhost.com" label="COM_TJLOGIN_CONFIG_DUMMY_EMAIL_PATTERN_LBL" description="COM_TJLOGIN_CONFIG_DUMMY_EMAIL_PATTERN_DESC" />
+
+		<field name="auto_login_options" type="note" label="COM_TJLOGIN_AUTO_LOGIN_OPTIONS" />
+		<field name="auto_login" type="radio" default="0" class="btn-group btn-group-yesno" label="COM_TJLOGIN_CONFIG_USER_AUTOLOGIN_LBL" description="COM_TJLOGIN_CONFIG_USER_AUTOLOGIN_DESC" hint="COM_TJLOGIN_CONFIG_USER_AUTOLOGIN_LBL">
+			<option value="1">JYES</option>
+			<option value="0">JNO</option>
+		</field>
+		<field name="login_redirect" type="menuitem" default="" disable="separator" label="COM_TJLOGIN_CONFIG_LOGIN_REDIRECTIONURL_LBL" showon="auto_login:1" class="btn-group" description="COM_TJLOGIN_CONFIG_LOGIN_REDIRECTIONURL_DESC">
+			<option value="">COM_TJLOGIN_CONFIG_VALUE_SAMEPAGE</option>
+		</field>
+	</fieldset>
+
+	<fieldset label="COM_TJLOGIN_CONFIG_OTP_OPTIONS" name="otp_options">
+		<field name="tjsms_plugin" type="sql" default="" label="COM_TJLOGIN_CONFIG_CHOOSE_SMS_PLUGIN" description="COM_TJLOGIN_CONFIG_CHOOSE_SMS_PLUGIN_DESC" query="SELECT element, name FROM #__extensions WHERE type='plugin' AND folder='tjsms' AND enabled=1" key_field="element" value_field="name" />
+
+		<field name="totp_period" type="number" default="60" label="COM_TJLOGIN_CONFIG_TOTP_PERIOD" description="COM_TJLOGIN_CONFIG_TOTP_PERIOD_DESC" filter="int" min="30" />
+		<field name="totp_length" type="number" default="8" label="COM_TJLOGIN_CONFIG_TOTP_LENGTH" description="COM_TJLOGIN_CONFIG_TOTP_LENGTH_DESC" filter="int" min="6" />
+
+		<field name="otp_resend_time" type="number" default="60" label="COM_TJLOGIN_CONFIG_TOTP_RESEND_BTN_LBL" description="COM_TJLOGIN_CONFIG_TOTP_RESEND_BTN_DESC" filter="int" min="30" />
+	</fieldset>
+
+	<fieldset label="COM_TJLOGIN_OPTIONS_INTEGRATIONS" name="integrations">
+		<field name="captcha" type="plugins" label="COM_TJLOGIN_CONFIG_FIELD_CAPTCHA_LABEL" description="COM_TJLOGIN_CONFIG_FIELD_CAPTCHA_DESC" folder="captcha" filter="cmd" useglobal="true">
+			<option value="0">JOPTION_DO_NOT_USE</option>
+		</field>
+
+		<field name="integration_sef" type="note" label="JGLOBAL_SEF_TITLE" />
+		<field name="sef_advanced" type="radio" class="btn-group btn-group-yesno btn-group-reversed" default="0" label="JGLOBAL_SEF_ADVANCED_LABEL" description="JGLOBAL_SEF_ADVANCED_DESC" filter="integer">
+			<option value="0">JGLOBAL_SEF_ADVANCED_LEGACY</option>
+			<option value="1">JGLOBAL_SEF_ADVANCED_MODERN</option>
+		</field>
+		<field name="sef_ids" type="radio" class="btn-group btn-group-yesno" default="0" label="JGLOBAL_SEF_NOIDS_LABEL" description="JGLOBAL_SEF_NOIDS_DESC" showon="sef_advanced:1" filter="integer">
+			<option value="1">JYES</option>
+			<option value="0">JNO</option>
+		</field>
+	</fieldset>
+
+	<fieldset name="permissions" description="JCONFIG_PERMISSIONS_DESC" label="JCONFIG_PERMISSIONS_LABEL">
+		<field name="rules" type="rules" component="com_tjlogin" class="inputbox" filter="rules" validate="rules" label="JCONFIG_PERMISSIONS_LABEL" section="component" />
+	</fieldset>
+</config>

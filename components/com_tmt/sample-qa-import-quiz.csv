@@ -1,0 +1,7 @@
+id,Unique Id,Grading Type,Question type,Question Title,Question Description,Ideal time,Category id,Marks Difficulty Level (easy|medium|hard),marks,published,answer1/rating(Answer/lower-range|marks for question|1(correct)/0(incorrect)|comments),answer2/rating(Answer/upper-range|marks for question|1(correct)/0(incorrect)|comments)
+,,quiz,mcq,What is LMS,What is full form of LMS,1,12,easy,1,1,LMS is Learning Management System|1|1|comments,Local Management System|0|0|comments
+,,quiz,mrq,Open source testing tool,Which of the following is an opensource testing tool,1,12,easy,1,1,Selenium|1|1|comments,QC|0|0|comments
+,,quiz,Subjective,What is Hardware?Explain,What is Hardware?Explain,1,12,easy,1,1,Describe your answer,
+,,quiz,Subjective_Text,Who is father of modern computers?,Who is father of modern computers?,1,12,easy,1,1,Charles Babbage|1|1,
+,,quiz,File_Upload,Explain Database?,,1,12,easy,1,1,,
+,,quiz,Rating,Rate yourself in LMS knowledge ?,,1,12,easy,1,1,1,10

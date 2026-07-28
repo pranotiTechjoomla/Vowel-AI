@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fieldset name="canvas_settings">
+        <field name="canvas_canvas_template"
+               type="canvastemplate"
+               label="COM_JFBCONNECT_CANVAS_FIELD_DISPLAY_TEMPLATE_LABEL"
+               description="COM_JFBCONNECT_CANVAS_FIELD_DISPLAY_TEMPLATE_DESC2"
+               default=""
+               filter="string"
+        />
+        <field name="canvas_canvas_resize_enabled"
+               type="radio"
+               label="COM_JFBCONNECT_CANVAS_FIELD_PAGE_AUTOMATIC_RESIZING_LABEL"
+               description="COM_JFBCONNECT_CANVAS_FIELD_PAGE_AUTOMATIC_RESIZING_DESC"
+               default="0"
+               class="btn-group"
+               filter="boolean"
+        >
+            <option value="1">JENABLED</option>
+            <option value="0">JDISABLED</option>
+        </field>
+    </fieldset>
+</form>

@@ -1,0 +1,68 @@
+/*======================================
+ * Header - Menu
+ * =====================================*/
+
+.header-fix {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 10000;
+}
+
+.header-fix-1 {
+    position: fixed;
+    width: 100%;
+    z-index: 99;
+    top: 50px;
+}
+
+
+/*======================================
+ * Logo
+ * =====================================*/
+
+.tj-logo a {
+    display: block;
+}
+
+img.img-logo {
+    max-width: none;
+}
+
+.Mod-headerLogo {
+    padding: 5px;
+    float: left;
+    display: inline-block;
+}
+
+img.logo-xl {
+    display: none;
+    margin-top: 10px;
+}
+
+img.logo-xs {
+    width: 120px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+@media screen and (min-width:992px) {
+    img.logo-xl {
+        display: inline-block;
+    }
+    img.logo-xs {
+        display: none;
+    }
+    .header-fix img.logo-xl {
+        display: none;
+    }
+    .header-fix img.logo-xs {
+        display: inline-block;
+    }
+}
+
+#es .o-media__body.mod-es-dropdown-menu__body {
+    flex: none;
+    -ms-flex: none;
+    -webkit-flex: none;
+}

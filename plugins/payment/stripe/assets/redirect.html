@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0" />
+  <style>
+    body {
+      background-color: lightgray;
+      color: #444444;
+      font-family: sans-serif;
+      font-size: 1em;
+      overflow: hidden;
+    }
+
+    .container {
+      width: 90vw;
+      max-width: 90vw;
+      height: 90vh;
+      margin: 5vh 5vw;
+      background-color: white;
+      display: flex;
+      align-content: center;
+      align-items: center;
+      box-shadow: 5px 5px 10px #cccccc;
+    }
+
+    .waiting {
+      color: black;
+      width: 40rem;
+      min-width: 50vw;
+      max-width: 80vw;
+      /* background-color: lightgray; */
+      margin: 0 auto;
+      padding: 2rem;
+      display: flex;
+      position: relative;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .waitingback {
+      position: absolute;
+      left: -8rem;
+      top: 0;
+      width: 200vw;
+      opacity: 0.5;
+      height: 100%;
+      background: linear-gradient(to right, #ffb76b 0%, #ffa73d 50%, #ff7c00 51%, #ff7f04 100%);
+      /*transition: all 0s ease-in-out 5s;*/
+      animation: shiftL 3s infinite;
+      z-index: -1;
+    }
+
+    .waitingback.status_paid {
+      background: linear-gradient(to right, #b4e391 0%, #61c419 50%, #b4e391 53%, #b4e391 53%, #b4e391 100%);
+
+    }
+
+    @keyframes shiftL {
+      0% {
+        left: 0;
+        width: 100vw;
+      }
+
+      50% {
+        left: -100vw;
+        width: 200vw;
+      }
+
+      100% {
+        left: 0;
+        width: 100vw;
+      }
+    }
+
+    .waiting>* {
+      align-self: center;
+    }
+
+    @media screen and (max-width: 500px) {
+      .waiting {
+        flex-direction: column;
+      }
+    }
+
+    .stripe {
+      background-image: url(/plugins/payment/stripe/assets/images/stripe.png);
+      background-repeat: no-repeat;
+      width: 145px;
+      height: 80px;
+    }
+
+    .stripe h3 {
+      margin-top: 3.4rem;
+      text-align: center;
+    }
+
+    .wdesc {
+      font-size: 1.3em;
+      line-height: 1.6em;
+    }
+
+    .result {
+      font-weight: bold;
+      color: red;
+      line-height: 1.3em;
+    }
+
+    .result.status_paid {
+      color: green;
+    }
+
+    .result.status_unpaid {
+      color: #d30000;
+    }
+
+    h3 {
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="waiting">
+      <div class="waitingback %STRIPE_PAYMENT_STYLE%"></div>
+      <div class="stripe">
+        <h3>for Joomla.</h3>
+      </div>
+
+      <div>
+        <div class="wdesc">%STRIPE_REDIRECT_WAITING%</div>
+        <div class="result %STRIPE_PAYMENT_STYLE%">%STRIPE_PAYMENT_STATUS%</div>
+      </div>
+    </div>
+  </div>
+  <form action="%STRIPE_REDIRECT_URL%" method="POST" id="stripe_redirect_form" name="stripe_redirect_form">
+    <input type="hidden" name="stripe_session_id" value="%STRIPE_SESSION_ID%">
+    <input type="hidden" name="button_id" value="%STRIPE_BUTTON_ID%">
+    <input type="hidden" name="action" value="%STRIPE_BUTTON_FINAL_URL%">
+
+    <input type="hidden" name="order_id" value="%STRIPE_ORDER_ID%">
+    <input type="hidden" name="orderid" value="%STRIPE_ORDER_ID%">
+    <input type="hidden" name="status" value="%STRIPE_PAYMENT_STATUS%">
+
+
+    <button type="submit">vai</button>
+  </form>
+  <script>
+    let form = document.getElementById('stripe_redirect_form');
+    form.submit();
+  </script>
+</body>
+
+</html>

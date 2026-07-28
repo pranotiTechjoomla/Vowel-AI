@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="2.5.0" type="plugin" group="editors-xtd" method="upgrade">
+	<name>Stripe Editor Button</name>
+	<author>FasterJoomla</author>
+	<creationDate>Jan 2019</creationDate>
+	<copyright>fasterjoomla.com. All rights reserved.</copyright>
+	<license>GNU General Public License version 3 or later</license>
+	<authorEmail>code@fasterjoomla.com</authorEmail>
+	<authorUrl>www.fasterjoomla.com</authorUrl>
+	<version>3.7.0</version>
+	<description>Editor button to add easily the {stripe-button} shortcode, with test feature.</description>
+	<files>
+		<filename plugin="stripe_xtd">stripe_xtd.php</filename>
+		<filename>index.html</filename>
+		<filename>install.php</filename>
+		<filename>modal.html</filename>
+		<folder>language</folder>
+	</files>
+	<scriptfile>install.php</scriptfile>
+
+</extension>

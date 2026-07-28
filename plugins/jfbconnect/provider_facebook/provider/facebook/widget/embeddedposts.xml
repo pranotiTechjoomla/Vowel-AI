@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields name="params">
+        <fields name="widget_settings">
+            <fieldset name="widget_settings">
+                <field name="href" type="text" label="COM_JFBCONNECT_WIDGET_FACEBOOK_EMBEDDEDPOSTS_LABEL" description="COM_JFBCONNECT_WIDGET_FACEBOOK_EMBEDDEDPOSTS_DESCRIPTION" />
+                <field name="width" type="text" label="COM_JFBCONNECT_WIDGET_FACEBOOK_WIDTH_LABEL" description="COM_JFBCONNECT_WIDGET_FACEBOOK_WIDTH_DESCRIPTION" default="500" />
+                <field name="include_full_post" type="radio" class="btn-group" label="COM_JFBCONNECT_WIDGET_FACEBOOK_EMBEDDEDPOSTS_INCLUDEFULLPOST_LABEL"
+                       description="COM_JFBCONNECT_WIDGET_FACEBOOK_EMBEDDEDPOSTS_INCLUDEFULLPOST_DESCRIPTION" default="0">
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+                <field name="lazy" type="radio" class="btn-group" label="COM_JFBCONNECT_WIDGET_FACEBOOK_LAZY_LABEL" description="COM_JFBCONNECT_WIDGET_FACEBOOK_LAZY_DESCRIPTION" default="0">
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+            </fieldset>
+        </fields>
+    </fields>
+</form>

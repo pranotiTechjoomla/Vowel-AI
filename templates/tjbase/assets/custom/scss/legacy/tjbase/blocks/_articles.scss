@@ -1,0 +1,29 @@
+/*======================================
+ * Page Header
+ * =====================================*/
+.page-header{padding:0;margin: 0 0 20px 0;}
+.page-header h2,
+.page-header h1{margin:10px 0;font-weight: 500;font-size: 20px;line-height: 24px;}
+@media screen and (min-width:768px){
+.page-header h2,
+.page-header h1{margin:0;font-size: 34px;line-height: 36px; margin-bottom:10px;}
+}
+/*======================================
+ * Edit Article View
+ * =====================================*/
+.com_content.view-form .edit.item-page{padding:20px 0;}
+.tab-content>.active#editor{padding:20px 0;}
+.btn-edit-article{display:inline-block; padding: 3px 12px;line-height: 100%;}
+.btn-edit-article+.dropdown-menu{top:16px;}
+.btn-group.open .dropdown-toggle{box-shadow:none;color:#333;}
+.btn-edit-article+.dropdown-menu a{color:#fff;background-color:#666;}
+
+body.com_content.view-form .control-label,
+body.com_content.view-form label{display:block !important; font-weight:600;}
+#jform_images_image_intro, #jform_images_image_fulltext {width: calc( 100% - 130px ); margin-right:5px;}
+
+/*======================================
+ * View Article
+ * =====================================*/
+.icon-cog{font-size:25px;font: normal normal normal 14px/1 FontAwesome;}
+.icon-cog:before{content: "\f044";}

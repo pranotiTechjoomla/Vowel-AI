@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="3.1" type="plugin" group="tjreports" method="upgrade">
+	<name>PLG_TJREPORTS_RSFORM</name>
+	<author>Techjoomla</author>
+	<creationDate>23rd Feb 2016</creationDate>
+	<copyright>(C)techjoomla.com</copyright>
+	<license>http://www.gnu.org/copyleft/gpl.html GNU/GPL</license>
+	<authorEmail>contact@techjoomla.com</authorEmail>
+	<authorUrl>www.techjoomla.com</authorUrl>
+	<version>1.0.1</version>
+	<description>PLG_TJREPORTS_RSFORM_DESC</description>
+
+	<files>
+		<filename plugin="rsform">rsform.php</filename>
+		<filename>index.html</filename>
+		<!-- <folder>language</folder> -->
+	</files>
+	<config>
+		<fields name="params">
+
+			<fieldset name="basic">
+				<field     name="form"
+							type="sql"
+							query="SELECT FormId, FormTitle FROM #__rsform_forms"
+							key_field="FormId"
+							value_field="FormTitle"
+							multiple = "multiple"
+							default= "Feedback Form"
+							description="PLG_RSFORM_SELECT_FORM_DESC"
+							label="PLG_RSFORM_SELECT_FORM"
+				/>
+
+			</fieldset>
+
+		</fields>
+	</config>
+</extension>

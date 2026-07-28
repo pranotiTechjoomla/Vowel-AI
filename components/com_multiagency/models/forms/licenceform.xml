@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+	<fieldset addfieldpath="/components/com_multiagency/models/fields">
+		<field name="id"
+			type="text"
+			readonly="true"
+			class="readonly"
+			default="0"
+			description="JGLOBAL_FIELD_ID_DESC" />
+
+		<field name="ordering" />
+
+		<field name="state"
+			default="1"
+			type="list"
+			label="JSTATUS"
+			description="JFIELD_PUBLISHED_DESC"
+			class="inputbox"
+			size="1">
+			<option value="1">JPUBLISHED</option>
+			<option value="0">JUNPUBLISHED</option>
+			<option value="2">JARCHIVED</option>
+			<option value="-2">JTRASHED</option>
+		</field>
+
+		<field name="checked_out"
+			type="hidden"
+			filter="unset"
+		/>
+
+		<field name="checked_out_time"
+			default="0000-00-00 00:00:00"
+			type="hidden"
+			filter="unset"
+		/>
+
+		<field name="multiagency_id"
+			required="true"
+			type="sql"
+			query="select id, title as value from #__tjmultiagency_multiagency"
+			key_field="id"
+			value_field="value"
+			label="COM_MULTIAGENCY_FORM_LBL_LICENCE_MULTIAGENCY_ID"
+			description="COM_MULTIAGENCY_FORM_DESC_LICENCE_MULTIAGENCY_ID">
+			<option value="">COM_MULTIAGENCY_SELECT</option>
+		</field>
+
+		<field name="course_id"
+			required="true"
+			type="courses"
+			label="COM_MULTIAGENCY_FORM_LBL_LICENCE_COURSE_ID"
+			description="COM_MULTIAGENCY_FORM_DESC_LICENCE_COURSE_ID"
+			hint="COM_MULTIAGENCY_FORM_LBL_LICENCE_COURSE_ID"
+		/>
+
+		<field name="plan_id"
+			required="true"
+			type="plans"
+			label="COM_MULTIAGENCY_FORM_LBL_LICENCE_PLAN_ID"
+			description="COM_MULTIAGENCY_FORM_DESC_LICENCE_PLAN_ID"
+			hint="COM_MULTIAGENCY_FORM_LBL_LICENCE_PLAN_ID"
+		/>
+		<field name="total_seats"
+			type="number"
+			onchange="setSeats()"
+			min="0"
+			required="true"
+			label="COM_MULTIAGENCY_FORM_LBL_LICENCE_TOTAL_LIECENCES"
+			description="COM_MULTIAGENCY_FORM_DESC_LICENCE_TOTAL_LICENCES"
+			hint="COM_MULTIAGENCY_FORM_LBL_LICENCE_TOTAL_LIECENCES"
+		/>
+
+		<field name="used_seats"
+			type="number"
+			class="validate-integer-positive"
+			readonly="true"
+			default="0"
+			label="COM_MULTIAGENCY_LICENCES_USED_LICENCES"
+			description="COM_MULTIAGENCY_FORM_DESC_LICENCE_USED_LICENCES"
+			hint="COM_MULTIAGENCY_LICENCES_USED_LICENCES"
+		/>
+
+		<field name="start_date"
+			required="true"
+			type="calendar"
+			class="inputbox validate-dd-mm-yyyy"
+			filter="safehtml"
+			default="NOW"
+			onchange="setStartDate()"
+			format="%d-%m-%Y"
+			label="COM_MULTIAGENCY_FORM_LBL_LICENCE_START_DATE"
+			description="COM_MULTIAGENCY_FORM_DESC_LICENCE_START_DATE"
+			hint="COM_MULTIAGENCY_FORM_LBL_LICENCE_START_DATE"
+		/>
+
+		<field name="end_date"
+			required="true"
+			type="calendar"
+			class="inputbox validate-yyyy/mm/dd"
+			filter="safehtml"
+			default="NOW"
+			onchange="setEndDate()"
+			format="%d-%m-%Y"
+			label="COM_MULTIAGENCY_FORM_LBL_LICENCE_END_DATE"
+			description="COM_MULTIAGENCY_FORM_DESC_LICENCE_END_DATE"
+			hint="COM_MULTIAGENCY_FORM_LBL_LICENCE_END_DATE"
+		/>
+
+		<field name="comment" type="textarea"
+			label="COM_MULTIAGENCY_FORM_LBL_LICENCE_COMMENT"
+			description="COM_MULTIAGENCY_FORM_DESC_LICENCE_COMMENT"
+			hint="COM_MULTIAGENCY_FORM_LBL_LICENCE_COMMENT"
+		/>
+	</fieldset>
+</form>

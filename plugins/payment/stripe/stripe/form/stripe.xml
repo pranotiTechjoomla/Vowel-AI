@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+        <fieldset name="payment_gateway" label="Stripe Payment Gateway" addfieldpath="/plugins/payment/stripe/elements" class="stripe">
+
+                <field name="custom1" type="spacer" label="STRIPE_CONNECT_CONFIG_STYLES" />
+                <field name="custom2" type="spacer" label="STRIPE_CONNECT_CONFIG_CREATE_ON_STRIPE" />
+                
+                <!--field name="vendorStripeLive" type="stripesandbox" label="Sandbox" /-->
+               <field name="vendorStripeLive" type="list" default="1" label="Sandbox">
+                        <option value="-1">Disable Connect</option>
+                        <option value="0">Use Connect in Sandbox</option>
+                        <option value="1">Use Connect Live (for production)</option>
+                </field>
+
+                <field name="custom3" type="spacer" label="STRIPE_CONNECT_CONFIG_TEST_DATA" />
+                
+                <field name="vendorEmail" type="text" default="" label="STRIPE_CONNECT_VENDOR_EMAIL" description="STRIPE_CONNECT_VENDOR_EMAIL_DESC"/>
+ 
+                <field name="stripeconnectbutton" type="stripeconnect" label="STRIPE_CONNECT_CONNECT" description="STRIPE_CONNECT_CONNECT_DESC"/>
+                <field name="vendorStripeUserId" type="hidden" readonly="true" default="" label="Vendor Stripe User Id" description="This is automatically filled in by the Stripe Connect button"/>
+                <!--field name="vendorStripeRefreshToken" type="text" default="" label="&lt;span class='stripetest'>vendorStripeRefreshToken&lt;/span>" description="This is automatically filled in by the Stripe Connect button"/>
+                <field name="vendorStripeAccessToken" type="text" default="" label="&lt;span class='stripetest'>vendorStripeAccessToken&lt;/span>" description="This is automatically filled in by the Stripe Connect button"/-->
+                
+                <field name="vendorStripeTokenLive" type="hidden" default="" label="&lt;span class='stripetest'>stripeTokenLive&lt;/span>" description="This is automatically filled in by the Stripe Connect button"/>
+                <field name="vendorStripeKeyLive" type="hidden" default="" label="&lt;span class='stripetest'>stripeKeyLive&lt;/span>" description="This is automatically filled in by the Stripe Connect button"/>
+                <field name="vendorStripeTokenTest" type="hidden" default="" label="&lt;span class='stripetest'>stripeTokenTest&lt;/span>" description="This is automatically filled in by the Stripe Connect button"/>
+                <field name="vendorStripeKeyTest" type="hidden" default="" label="&lt;span class='stripetest'>stripeKeyTest&lt;/span>" description="This is automatically filled in by the Stripe Connect button"/>
+                
+                
+        </fieldset>
+</form>
