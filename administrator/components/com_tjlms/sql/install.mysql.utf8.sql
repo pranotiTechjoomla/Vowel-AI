@@ -931,3 +931,30 @@ CREATE TABLE IF NOT EXISTS `#__tjlms_scorm_scoes_track_archive` (
   KEY `scorm_id` (`scorm_id`),
   KEY `sco_id` (`sco_id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 DEFAULT COLLATE=utf8mb4_unicode_ci AUTO_INCREMENT=1 ;
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `#__tjlms_ai_knowledge_artefact`
+--
+
+CREATE TABLE IF NOT EXISTS `#__tjlms_ai_knowledge_artefact` (
+  `id` int(11) unsigned NOT NULL AUTO_INCREMENT,
+  `course_id` int(11) NOT NULL DEFAULT 0,
+  `title` varchar(255) NOT NULL DEFAULT '',
+  `source_type` varchar(50) NOT NULL DEFAULT '',
+  `source_filename` varchar(255) NOT NULL DEFAULT '',
+  `source_path` varchar(255) NOT NULL DEFAULT '',
+  `source_url` varchar(500) NOT NULL DEFAULT '',
+  `material_filename` varchar(255) NOT NULL DEFAULT '',
+  `material_path` varchar(255) NOT NULL DEFAULT '',
+  `storage` varchar(50) NOT NULL DEFAULT 'local',
+  `content` longtext,
+  `status` varchar(50) NOT NULL DEFAULT 'pending',
+  `error_message` text,
+  `created_by` int(11) NOT NULL DEFAULT 0,
+  `created_on` datetime NOT NULL DEFAULT '0000-00-00 00:00:00',
+  `state` tinyint(1) NOT NULL DEFAULT 1,
+  PRIMARY KEY (`id`),
+  KEY `course_id` (`course_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 DEFAULT COLLATE=utf8mb4_unicode_ci AUTO_INCREMENT=1 ;

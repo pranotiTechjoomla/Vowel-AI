@@ -37,6 +37,7 @@ else
 include_once JPATH_COMPONENT . '/js_defines.php';
 
 $allow_paid_courses = $this->tjlmsparams->get('allow_paid_courses', '0', 'INT');
+$enable_ai          = $this->tjlmsparams->get('enable_ai', '0', 'INT');
 
 // Import helper for declaring language constant
 JLoader::import('TjlmsHelper', JPATH_ROOT . '/administrator/components/com_tjlms/helpers/tjlms.php');
@@ -179,7 +180,7 @@ TjlmsHelper::getLanguageConstant();
 				<div class="col-sm-12">
 				<!-- Add tabs in case of only paid,extra or permission data  -->
 				<?php echo HTMLHelper::_('uitab.startTabSet', 'myTab', array('active' => 'general')); ?>
-				<?php if ($this->form_extra || $allow_paid_courses == 1 || $this->canDo->get('core.create')) : ?>
+				<?php if ($this->form_extra || $allow_paid_courses == 1 || $enable_ai == 1 || $this->canDo->get('core.create')) : ?>
 					<?php echo HTMLHelper::_('uitab.addTab', 'myTab', 'general', Text::_('COM_TJLMS_TITLE_COURSE', true)); ?>
 				<?php endif; ?>
 				<!-- End add tabs in case of only paid,extra or permission data  -->
@@ -295,6 +296,498 @@ TjlmsHelper::getLanguageConstant();
 
 				<?php endif; ?>
 
+				<!--KNOWLEDGE ARTEFACT TAB START-->
+
+				<?php if ($enable_ai == 1) : ?>
+					<?php echo HTMLHelper::_('uitab.addTab', 'myTab', 'knowledgeartefact', Text::_('COM_TJLMS_TAB_KNOWLEDGE_ARTEFACT', true)); ?>
+
+					<?php if (empty($this->item->id)) : ?>
+						<div class="alert alert-info">
+							<?php echo Text::_('COM_TJLMS_SAVE_KA_DETAILS_MSG'); ?>
+						</div>
+					<?php else : ?>
+						<?php
+						JLoader::register('TjlmsModelAiknowledgeartefact', JPATH_ADMINISTRATOR . '/components/com_tjlms/models/aiknowledgeartefact.php');
+						$kaModel   = new TjlmsModelAiknowledgeartefact;
+						$kaItems   = $kaModel->getItemsForCourse($this->item->id);
+						$kaLessons = $kaModel->getCourseLessons($this->item->id);
+						?>
+
+						<style type="text/css">
+							.ka-panel { padding: 6px 2px 4px; }
+							.ka-card {
+								background: #fff;
+								border: 1px solid #e3e6ec;
+								border-radius: 10px;
+								padding: 22px 24px 20px;
+								margin-bottom: 22px;
+								box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+							}
+							.ka-card-title {
+								font-size: 15px;
+								font-weight: 600;
+								color: #1f2430;
+								margin: 0 0 18px;
+							}
+							.ka-panel .form-label {
+								font-weight: 500;
+								font-size: 13px;
+								color: #4b5566;
+								margin-bottom: 6px;
+							}
+							.ka-panel .form-control,
+							.ka-panel .form-select {
+								border-radius: 6px;
+							}
+							.ka-form-status {
+								display: inline-block;
+								font-size: 13px;
+								font-weight: 500;
+								margin-top: 14px;
+							}
+							.modal-footer .ka-form-status { margin-top: 0; }
+							.ka-list-heading {
+								font-size: 15px;
+								font-weight: 600;
+								color: #1f2430;
+								margin: 0 0 12px;
+							}
+							.ka-table-wrap {
+								background: #fff;
+								border: 1px solid #e3e6ec;
+								border-radius: 10px;
+								overflow: hidden;
+							}
+							.ka-table-wrap table { margin-bottom: 0; }
+							.ka-table-wrap thead th {
+								background: #f7f8fb;
+								font-size: 11px;
+								text-transform: uppercase;
+								letter-spacing: .04em;
+								color: #6b7280;
+								border-bottom: 1px solid #e3e6ec;
+								font-weight: 600;
+								white-space: nowrap;
+							}
+							.ka-table-wrap td, .ka-table-wrap th {
+								padding: 13px 18px;
+								vertical-align: middle;
+							}
+							.ka-table-wrap tbody tr:not(:last-child) td { border-bottom: 1px solid #eef0f4; }
+							.ka-status-badge {
+								display: inline-block;
+								padding: 3px 11px;
+								border-radius: 999px;
+								font-size: 12px;
+								font-weight: 600;
+								text-transform: capitalize;
+								line-height: 1.6;
+							}
+							.ka-status-processed { background: #e6f6ec; color: #1e8e3e; }
+							.ka-status-processing { background: #eaf1fd; color: #1a56db; }
+							.ka-status-pending { background: #f1f2f4; color: #5f6368; }
+							.ka-status-failed { background: #fdecec; color: #d93025; }
+							.ka-no-items td { text-align: center; color: #8a92a3; padding: 26px 18px; }
+							.ka-edit-textarea {
+								font-family: SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace;
+								font-size: 13px;
+								line-height: 1.5;
+							}
+						</style>
+
+						<div class="ka-panel">
+							<input type="hidden" id="ka_course_id" value="<?php echo (int) $this->item->id; ?>" />
+
+							<div class="ka-card">
+								<h3 class="ka-card-title"><?php echo Text::_('COM_TJLMS_KA_ADD_NEW'); ?></h3>
+
+								<div class="row g-3 align-items-end">
+									<div class="col-md-3">
+										<label class="form-label" for="ka_source_type"><?php echo Text::_('COM_TJLMS_KA_SOURCE_TYPE'); ?></label>
+										<select id="ka_source_type" class="form-select">
+											<option value="pdf"><?php echo Text::_('COM_TJLMS_KA_SOURCE_PDF'); ?></option>
+											<option value="doc"><?php echo Text::_('COM_TJLMS_KA_SOURCE_DOC'); ?></option>
+											<option value="ppt"><?php echo Text::_('COM_TJLMS_KA_SOURCE_PPT'); ?></option>
+											<option value="audio"><?php echo Text::_('COM_TJLMS_KA_SOURCE_AUDIO'); ?></option>
+											<option value="video"><?php echo Text::_('COM_TJLMS_KA_SOURCE_VIDEO'); ?></option>
+											<option value="youtube"><?php echo Text::_('COM_TJLMS_KA_SOURCE_YOUTUBE'); ?></option>
+											<option value="existing_content"><?php echo Text::_('COM_TJLMS_KA_SOURCE_EXISTING'); ?></option>
+										</select>
+									</div>
+									<div class="col-md-3">
+										<label class="form-label" for="ka_title"><?php echo Text::_('COM_TJLMS_KA_TITLE'); ?></label>
+										<input type="text" id="ka_title" class="form-control" />
+									</div>
+									<div class="col-md-4">
+										<div class="ka-field ka-field-file">
+											<label class="form-label" for="ka_source_file"><?php echo Text::_('COM_TJLMS_KA_UPLOAD_FILE'); ?></label>
+											<input type="file" id="ka_source_file" class="form-control" />
+										</div>
+
+										<div class="ka-field ka-field-youtube" style="display:none;">
+											<label class="form-label" for="ka_source_url"><?php echo Text::_('COM_TJLMS_KA_YOUTUBE_URL'); ?></label>
+											<input type="text" id="ka_source_url" class="form-control" placeholder="https://www.youtube.com/watch?v=..." />
+										</div>
+
+										<div class="ka-field ka-field-existing" style="display:none;">
+											<label class="form-label" for="ka_existing_lesson_id"><?php echo Text::_('COM_TJLMS_KA_SELECT_LESSON'); ?></label>
+											<select id="ka_existing_lesson_id" class="form-select">
+												<option value=""><?php echo Text::_('COM_TJLMS_JOPTION_SELECT_DEFAULT'); ?></option>
+												<?php foreach ($kaLessons as $lesson) : ?>
+													<option value="<?php echo (int) $lesson->id; ?>"><?php echo htmlspecialchars($lesson->title); ?></option>
+												<?php endforeach; ?>
+											</select>
+										</div>
+									</div>
+									<div class="col-md-2">
+										<button type="button" class="btn btn-primary w-100" id="ka_upload_btn"><?php echo Text::_('COM_TJLMS_KA_UPLOAD_PROCESS'); ?></button>
+									</div>
+								</div>
+
+								<div class="row">
+									<div class="col-12">
+										<span id="ka_status_msg" class="ka-form-status"></span>
+									</div>
+								</div>
+							</div>
+
+							<h3 class="ka-list-heading"><?php echo Text::_('COM_TJLMS_KA_LIST_HEADING'); ?></h3>
+
+							<div class="ka-table-wrap">
+								<table class="table table-hover align-middle" id="ka_list_table">
+									<thead>
+										<tr>
+											<th><?php echo Text::_('COM_TJLMS_KA_TITLE'); ?></th>
+											<th><?php echo Text::_('COM_TJLMS_KA_SOURCE_TYPE'); ?></th>
+											<th><?php echo Text::_('COM_TJLMS_KA_STATUS'); ?></th>
+											<th><?php echo Text::_('COM_TJLMS_KA_CREATED_ON'); ?></th>
+											<th></th>
+										</tr>
+									</thead>
+									<tbody>
+										<?php foreach ($kaItems as $kaItem) : ?>
+											<tr data-id="<?php echo (int) $kaItem->id; ?>">
+												<td><?php echo htmlspecialchars($kaItem->title); ?></td>
+												<td><?php echo htmlspecialchars($kaItem->source_type); ?></td>
+												<td><span class="ka-status-badge ka-status-<?php echo htmlspecialchars($kaItem->status); ?>"><?php echo htmlspecialchars($kaItem->status); ?></span></td>
+												<td><?php echo htmlspecialchars($kaItem->created_on); ?></td>
+												<td>
+													<?php if ($kaItem->status === 'processed') : ?>
+														<button type="button" class="btn btn-outline-secondary btn-sm ka-edit-btn" data-id="<?php echo (int) $kaItem->id; ?>" data-title="<?php echo htmlspecialchars($kaItem->title); ?>">
+															<?php echo Text::_('COM_TJLMS_KA_EDIT'); ?>
+														</button>
+													<?php endif; ?>
+													<button type="button" class="btn btn-outline-danger btn-sm ka-delete-btn" data-id="<?php echo (int) $kaItem->id; ?>">
+														<?php echo Text::_('COM_TJLMS_KA_DELETE'); ?>
+													</button>
+												</td>
+											</tr>
+										<?php endforeach; ?>
+										<?php if (empty($kaItems)) : ?>
+											<tr class="ka-no-items"><td colspan="5"><?php echo Text::_('COM_TJLMS_KA_NO_ITEMS'); ?></td></tr>
+										<?php endif; ?>
+									</tbody>
+								</table>
+							</div>
+						</div>
+
+						<div class="modal fade" id="ka_edit_modal" tabindex="-1" aria-hidden="true">
+							<div class="modal-dialog modal-lg modal-dialog-scrollable">
+								<div class="modal-content">
+									<div class="modal-header">
+										<h5 class="modal-title" id="ka_edit_modal_title"><?php echo Text::_('COM_TJLMS_KA_EDIT_MATERIAL'); ?></h5>
+										<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+									</div>
+									<div class="modal-body">
+										<textarea id="ka_edit_content" class="form-control ka-edit-textarea" rows="22"></textarea>
+									</div>
+									<div class="modal-footer">
+										<span id="ka_edit_status_msg" class="ka-form-status me-auto"></span>
+										<button type="button" class="btn btn-secondary" data-bs-dismiss="modal"><?php echo Text::_('JCANCEL'); ?></button>
+										<button type="button" class="btn btn-primary" id="ka_edit_save_btn"><?php echo Text::_('JSAVE'); ?></button>
+									</div>
+								</div>
+							</div>
+						</div>
+
+
+						<script type="text/javascript">
+							var ka_file_required_msg = "<?php echo Text::_('COM_TJLMS_KA_FILE_REQUIRED'); ?>";
+							var ka_processing_msg = "<?php echo Text::_('COM_TJLMS_KA_PROCESSING'); ?>";
+							var ka_processing_error_msg = "<?php echo Text::_('COM_TJLMS_KA_PROCESSING_ERROR'); ?>";
+							var ka_delete_confirm_msg = "<?php echo Text::_('COM_TJLMS_KA_DELETE_CONFIRM'); ?>";
+							var ka_delete_label = "<?php echo Text::_('COM_TJLMS_KA_DELETE'); ?>";
+							var ka_edit_label = "<?php echo Text::_('COM_TJLMS_KA_EDIT'); ?>";
+							var ka_no_items_msg = "<?php echo Text::_('COM_TJLMS_KA_NO_ITEMS'); ?>";
+							var ka_edit_load_error_msg = "<?php echo Text::_('COM_TJLMS_KA_MATERIAL_LOAD_FAILED'); ?>";
+							var ka_edit_saving_msg = "<?php echo Text::_('COM_TJLMS_KA_MATERIAL_SAVING'); ?>";
+
+							jQuery(document).ready(function ($) {
+								function kaToggleFields()
+								{
+									var type = $('#ka_source_type').val();
+									$('.ka-field').hide();
+
+									if (type === 'youtube')
+									{
+										$('.ka-field-youtube').show();
+									}
+									else if (type === 'existing_content')
+									{
+										$('.ka-field-existing').show();
+									}
+									else
+									{
+										$('.ka-field-file').show();
+									}
+								}
+
+								$('#ka_source_type').on('change', kaToggleFields);
+								kaToggleFields();
+
+								$('#ka_upload_btn').on('click', function () {
+									var type = $('#ka_source_type').val();
+									var courseId = $('#ka_course_id').val();
+									var statusEl = $('#ka_status_msg');
+
+									var formData = new FormData();
+									formData.append('course_id', courseId);
+									formData.append('source_type', type);
+									formData.append('title', $('#ka_title').val());
+
+									if (type === 'youtube')
+									{
+										formData.append('source_url', $('#ka_source_url').val());
+									}
+									else if (type === 'existing_content')
+									{
+										formData.append('existing_lesson_id', $('#ka_existing_lesson_id').val());
+									}
+									else
+									{
+										var fileInput = $('#ka_source_file')[0];
+
+										if (!fileInput.files.length)
+										{
+											statusEl.text(ka_file_required_msg).removeClass('text-success text-info').addClass('text-danger');
+											return;
+										}
+
+										formData.append('source_file', fileInput.files[0]);
+									}
+
+									statusEl.text(ka_processing_msg).removeClass('text-danger text-success').addClass('text-info');
+									$('#ka_upload_btn').prop('disabled', true);
+
+									$.ajax({
+										url: 'index.php?option=com_tjlms&task=aiknowledgeartefact.upload&tmpl=component',
+										type: 'POST',
+										data: formData,
+										contentType: false,
+										processData: false,
+										dataType: 'json',
+										success: function (response) {
+											$('#ka_upload_btn').prop('disabled', false);
+
+											if (response.success)
+											{
+												statusEl.text(response.message).removeClass('text-danger text-info').addClass('text-success');
+
+												if (response.item)
+												{
+													$('#ka_list_table tbody .ka-no-items').remove();
+
+													var $tr = $('<tr>').attr('data-id', response.item.id);
+													$tr.append($('<td>').text(response.item.title));
+													$tr.append($('<td>').text(response.item.source_type));
+
+													var $badge = $('<span>')
+														.addClass('ka-status-badge ka-status-' + response.item.status)
+														.text(response.item.status);
+													$tr.append($('<td>').append($badge));
+
+													$tr.append($('<td>').text(response.item.created_on));
+
+													var $actionsTd = $('<td>');
+
+													if (response.item.status === 'processed')
+													{
+														var $editBtn = $('<button type="button" class="btn btn-outline-secondary btn-sm ka-edit-btn">')
+															.attr('data-id', response.item.id)
+															.attr('data-title', response.item.title)
+															.text(ka_edit_label);
+														$actionsTd.append($editBtn).append(' ');
+													}
+
+													var $deleteBtn = $('<button type="button" class="btn btn-outline-danger btn-sm ka-delete-btn">')
+														.attr('data-id', response.item.id)
+														.text(ka_delete_label);
+													$actionsTd.append($deleteBtn);
+													$tr.append($actionsTd);
+													$('#ka_list_table tbody').prepend($tr);
+												}
+
+												$('#ka_title').val('');
+												$('#ka_source_url').val('');
+												$('#ka_source_file').val('');
+											}
+											else
+											{
+												statusEl.text(response.message).removeClass('text-info text-success').addClass('text-danger');
+											}
+										},
+										error: function () {
+											$('#ka_upload_btn').prop('disabled', false);
+											statusEl.text(ka_processing_error_msg).removeClass('text-info text-success').addClass('text-danger');
+										}
+									});
+								});
+
+								$('#ka_list_table').on('click', '.ka-delete-btn', function () {
+									var $btn = $(this);
+									var $row = $btn.closest('tr');
+									var itemId = $btn.data('id');
+									var courseId = $('#ka_course_id').val();
+
+									if (!window.confirm(ka_delete_confirm_msg))
+									{
+										return;
+									}
+
+									$btn.prop('disabled', true);
+
+									$.ajax({
+										url: 'index.php?option=com_tjlms&task=aiknowledgeartefact.delete&tmpl=component',
+										type: 'POST',
+										data: {
+											id: itemId,
+											course_id: courseId
+										},
+										dataType: 'json',
+										success: function (response) {
+											if (response.success)
+											{
+												$row.remove();
+
+												if ($('#ka_list_table tbody tr').length === 0)
+												{
+													$('#ka_list_table tbody').append(
+														'<tr class="ka-no-items"><td colspan="5"></td></tr>'
+													);
+													$('#ka_list_table tbody .ka-no-items td').text(ka_no_items_msg);
+												}
+											}
+											else
+											{
+												$btn.prop('disabled', false);
+												window.alert(response.message);
+											}
+										},
+										error: function () {
+											$btn.prop('disabled', false);
+											window.alert(ka_processing_error_msg);
+										}
+									});
+								});
+
+								var kaEditModalEl = document.getElementById('ka_edit_modal');
+								var kaEditModal = kaEditModalEl ? bootstrap.Modal.getOrCreateInstance(kaEditModalEl) : null;
+								var kaEditCurrentId = null;
+
+								$('#ka_list_table').on('click', '.ka-edit-btn', function () {
+									var $btn = $(this);
+									kaEditCurrentId = $btn.data('id');
+									var courseId = $('#ka_course_id').val();
+
+									$('#ka_edit_modal_title').text($btn.data('title'));
+									$('#ka_edit_content').val('').prop('disabled', true);
+									$('#ka_edit_save_btn').prop('disabled', true);
+									$('#ka_edit_status_msg').text('').removeClass('text-danger text-success');
+
+									if (kaEditModal)
+									{
+										kaEditModal.show();
+									}
+
+									$.ajax({
+										url: 'index.php?option=com_tjlms&task=aiknowledgeartefact.getContent&tmpl=component',
+										type: 'POST',
+										data: {
+											id: kaEditCurrentId,
+											course_id: courseId
+										},
+										dataType: 'json',
+										success: function (response) {
+											$('#ka_edit_content').prop('disabled', false);
+											$('#ka_edit_save_btn').prop('disabled', false);
+
+											if (response.success)
+											{
+												$('#ka_edit_content').val(response.content);
+											}
+											else
+											{
+												$('#ka_edit_status_msg').text(response.message).addClass('text-danger');
+											}
+										},
+										error: function () {
+											$('#ka_edit_content').prop('disabled', false);
+											$('#ka_edit_status_msg').text(ka_edit_load_error_msg).addClass('text-danger');
+										}
+									});
+								});
+
+								$('#ka_edit_save_btn').on('click', function () {
+									var courseId = $('#ka_course_id').val();
+									var $saveBtn = $(this);
+									var $statusMsg = $('#ka_edit_status_msg');
+
+									$saveBtn.prop('disabled', true);
+									$statusMsg.text(ka_edit_saving_msg).removeClass('text-danger text-success');
+
+									$.ajax({
+										url: 'index.php?option=com_tjlms&task=aiknowledgeartefact.updateContent&tmpl=component',
+										type: 'POST',
+										data: {
+											id: kaEditCurrentId,
+											course_id: courseId,
+											content: $('#ka_edit_content').val()
+										},
+										dataType: 'json',
+										success: function (response) {
+											$saveBtn.prop('disabled', false);
+
+											if (response.success)
+											{
+												$statusMsg.text(response.message).removeClass('text-danger').addClass('text-success');
+
+												if (kaEditModal)
+												{
+													window.setTimeout(function () {
+														kaEditModal.hide();
+													}, 900);
+												}
+											}
+											else
+											{
+												$statusMsg.text(response.message).removeClass('text-success').addClass('text-danger');
+											}
+										},
+										error: function () {
+											$saveBtn.prop('disabled', false);
+											$statusMsg.text(ka_processing_error_msg).removeClass('text-success').addClass('text-danger');
+										}
+									});
+								});
+							});
+						</script>
+					<?php endif; ?>
+
+					<?php echo HTMLHelper::_('uitab.endTab'); ?>
+				<?php endif; ?>
+
+				<!--KNOWLEDGE ARTEFACT TAB ENDS-->
+
 				<?php /*@TODO : add commened code for tjField integration*/ ?>
 				<!-- Other Details tab -->
 				<?php
@@ -344,7 +837,7 @@ TjlmsHelper::getLanguageConstant();
 				<!-- Permission tab End-->
 
 				<!-- Add tabs in case of only paid,extra or permission data  -->
-				<?php if ($this->form_extra || $allow_paid_courses == 1 || $this->canDo->get('core.admin')) : ?>
+				<?php if ($this->form_extra || $allow_paid_courses == 1 || $enable_ai == 1 || $this->canDo->get('core.admin')) : ?>
 
 					<?php echo HTMLHelper::_('uitab.endTabSet'); ?>
 				<?php endif; ?>

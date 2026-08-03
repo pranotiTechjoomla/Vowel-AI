@@ -29,7 +29,11 @@
 			<option value="gemini">COM_TJLMS_AI_MODEL_GEMINI</option>
 		</field>
 
-		<field name="ai_api_key" type="password" default="" showon="enable_ai:1" autocomplete="off" description="COM_TJLMS_AI_KEY_STORAGE_DESC" label="COM_TJLMS_AI_KEY_STORAGE" />
+		<field name="ai_llm_model" type="text" default="gpt-4o" showon="enable_ai:1" description="COM_TJLMS_AI_LLM_MODEL_DESC" label="COM_TJLMS_AI_LLM_MODEL" />
+
+		<field name="ai_llm_image_model" type="text" default="gpt-4o" showon="enable_ai:1" description="COM_TJLMS_AI_LLM_IMAGE_MODEL_DESC" label="COM_TJLMS_AI_LLM_IMAGE_MODEL" />
+
+		<field name="ai_api_key" type="password" default="" showon="enable_ai:1" autocomplete="off" maxlength="200" description="COM_TJLMS_AI_KEY_STORAGE_DESC" label="COM_TJLMS_AI_KEY_STORAGE" />
 	</fieldset>
 	
 	<fieldset name="course_settings" label="COM_TJLMS_COURSE_SETTING" description="" >
