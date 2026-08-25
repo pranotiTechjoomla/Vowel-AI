@@ -32,8 +32,8 @@ class AicontentModelDashboard extends BaseModel
             'version'     => 'latest', // Or specify a specific version
             'region'      => 'ap-south-1', // E.g., 'us-east-1'
             'credentials' => [
-                'key'    => 'AKIAJAF6SKMXPXJJI7CA', // Replace with your AWS Access Key ID
-                'secret' => 'ATp3s87JWzzmgMoROstb2JlXuIkTZY59fvJnURiK', // Replace with your AWS Secret Access Key
+                'key'    => 'XXXXXXX', // Replace with your AWS Access Key ID
+                'secret' => 'XXXXXXX', // Replace with your AWS Secret Access Key
             ],
         ]);
 

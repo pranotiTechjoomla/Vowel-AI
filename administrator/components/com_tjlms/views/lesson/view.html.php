@@ -127,7 +127,7 @@ class TjlmsViewLesson extends HtmlView
 			}
 
 			$lesson_formats_array = array(
-				'scorm', 'htmlzips', 'tincanlrs', 'video',
+				'scorm', 'htmlzips', 'tincanlrs', 'video','aiscorm',
 				'document', 'textmedia', 'externaltool', 'event',
 				'survey', 'form', 'quiz', 'exercise', 'feedback', 'certificateupload'
 			);

@@ -29,7 +29,64 @@
 			<option value="gemini">COM_TJLMS_AI_MODEL_GEMINI</option>
 		</field>
 
-		<field name="ai_api_key" type="password" default="" showon="enable_ai:1" autocomplete="off" description="COM_TJLMS_AI_KEY_STORAGE_DESC" label="COM_TJLMS_AI_KEY_STORAGE" />
+		<field name="ai_llm_model" type="text" default="gpt-4o" showon="enable_ai:1" description="COM_TJLMS_AI_LLM_MODEL_DESC" label="COM_TJLMS_AI_LLM_MODEL" />
+
+		<field name="ai_llm_image_model" type="text" default="gpt-4o" showon="enable_ai:1" description="COM_TJLMS_AI_LLM_IMAGE_MODEL_DESC" label="COM_TJLMS_AI_LLM_IMAGE_MODEL" />
+
+		<field name="ai_api_key" type="password" default="" showon="enable_ai:1" autocomplete="off" maxlength="200" description="COM_TJLMS_AI_KEY_STORAGE_DESC" label="COM_TJLMS_AI_KEY_STORAGE" />
+
+		<field name="ai_tts_api_key" type="password" default="" showon="enable_ai:1" autocomplete="off" maxlength="200" description="COM_TJLMS_AI_TTS_KEY_STORAGE_DESC" label="COM_TJLMS_AI_TTS_KEY_STORAGE" />
+
+		<field name="ai_tts_voice_id" type="text" default="" showon="enable_ai:1" description="COM_TJLMS_AI_TTS_VOICE_ID_DESC" label="COM_TJLMS_AI_TTS_VOICE_ID" />
+
+		<field name="ai_tts_model" type="text" default="eleven_flash_v2_5" showon="enable_ai:1" description="COM_TJLMS_AI_TTS_MODEL_DESC" label="COM_TJLMS_AI_TTS_MODEL" />
+
+		<field name="ai_podcast_voice_host1" type="text" default="" showon="enable_ai:1" description="COM_TJLMS_AI_PODCAST_VOICE_HOST1_DESC" label="COM_TJLMS_AI_PODCAST_VOICE_HOST1" />
+
+		<field name="ai_podcast_voice_host2" type="text" default="" showon="enable_ai:1" description="COM_TJLMS_AI_PODCAST_VOICE_HOST2_DESC" label="COM_TJLMS_AI_PODCAST_VOICE_HOST2" />
+
+		<field menu="hide" type="legend" id="tjlms-ai-prompt-ka-settings" name="tjlms-ai-prompt-ka-settings" label="" default="COM_TJLMS_AI_PROMPT_KA_LEGEND" hint="" />
+
+		<field name="ai_prompt_ka_conversion" type="textarea" filter="raw" rows="6" default="" showon="enable_ai:1"
+			label="COM_TJLMS_AI_PROMPT_KA_CONVERSION" description="COM_TJLMS_AI_PROMPT_KA_CONVERSION_DESC" />
+
+		<field menu="hide" type="legend" id="tjlms-ai-prompt-lesson-settings" name="tjlms-ai-prompt-lesson-settings" label="" default="COM_TJLMS_AI_PROMPT_LESSON_LEGEND" hint="" />
+
+		<field name="ai_prompt_tldr_text" type="textarea" filter="raw" rows="6" default="" showon="enable_ai:1"
+			label="COM_TJLMS_AI_PROMPT_TLDR_TEXT" description="COM_TJLMS_AI_PROMPT_TLDR_TEXT_DESC" />
+
+		<field name="ai_prompt_tldr_audio" type="textarea" filter="raw" rows="6" default="" showon="enable_ai:1"
+			label="COM_TJLMS_AI_PROMPT_TLDR_AUDIO" description="COM_TJLMS_AI_PROMPT_TLDR_AUDIO_DESC" />
+
+		<field name="ai_prompt_podcast" type="textarea" filter="raw" rows="6" default="" showon="enable_ai:1"
+			label="COM_TJLMS_AI_PROMPT_PODCAST" description="COM_TJLMS_AI_PROMPT_PODCAST_DESC" />
+
+		<field name="ai_prompt_podcast_notes_assets" type="textarea" filter="raw" rows="6" default="" showon="enable_ai:1"
+			label="COM_TJLMS_AI_PROMPT_PODCAST_NOTES_ASSETS" description="COM_TJLMS_AI_PROMPT_PODCAST_NOTES_ASSETS_DESC" />
+
+		<field name="ai_prompt_ready_reckoner" type="textarea" filter="raw" rows="6" default="" showon="enable_ai:1"
+			label="COM_TJLMS_AI_PROMPT_READY_RECKONER" description="COM_TJLMS_AI_PROMPT_READY_RECKONER_DESC" />
+
+		<field name="ai_prompt_simulation_coaching" type="textarea" filter="raw" rows="6" default="" showon="enable_ai:1"
+			label="COM_TJLMS_AI_PROMPT_SIMULATION_COACHING" description="COM_TJLMS_AI_PROMPT_SIMULATION_COACHING_DESC" />
+
+		<field name="ai_prompt_simulation_evaluation" type="textarea" filter="raw" rows="6" default="" showon="enable_ai:1"
+			label="COM_TJLMS_AI_PROMPT_SIMULATION_EVALUATION" description="COM_TJLMS_AI_PROMPT_SIMULATION_EVALUATION_DESC" />
+
+		<field name="ai_prompt_micro_learning" type="textarea" filter="raw" rows="6" default="" showon="enable_ai:1"
+			label="COM_TJLMS_AI_PROMPT_MICRO_LEARNING" description="COM_TJLMS_AI_PROMPT_MICRO_LEARNING_DESC" />
+
+		<field name="ai_prompt_nano_learning" type="textarea" filter="raw" rows="6" default="" showon="enable_ai:1"
+			label="COM_TJLMS_AI_PROMPT_NANO_LEARNING" description="COM_TJLMS_AI_PROMPT_NANO_LEARNING_DESC" />
+
+		<field name="ai_prompt_glossary" type="textarea" filter="raw" rows="6" default="" showon="enable_ai:1"
+			label="COM_TJLMS_AI_PROMPT_GLOSSARY" description="COM_TJLMS_AI_PROMPT_GLOSSARY_DESC" />
+
+		<field name="ai_prompt_quiz_objective" type="textarea" filter="raw" rows="6" default="" showon="enable_ai:1"
+			label="COM_TJLMS_AI_PROMPT_QUIZ_OBJECTIVE" description="COM_TJLMS_AI_PROMPT_QUIZ_OBJECTIVE_DESC" />
+
+		<field name="ai_prompt_quiz_subjective" type="textarea" filter="raw" rows="6" default="" showon="enable_ai:1"
+			label="COM_TJLMS_AI_PROMPT_QUIZ_SUBJECTIVE" description="COM_TJLMS_AI_PROMPT_QUIZ_SUBJECTIVE_DESC" />
 	</fieldset>
 	
 	<fieldset name="course_settings" label="COM_TJLMS_COURSE_SETTING" description="" >

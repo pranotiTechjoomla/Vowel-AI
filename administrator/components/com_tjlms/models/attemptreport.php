@@ -378,7 +378,7 @@ class TjlmsModelAttemptreport extends ListModel
 					// Delete data from tmt_test_answer and tmt_test_atendees
 					$deleteTestAttemptDataForQuiz = $this->deleteTestAttemptDataForQuiz($lessonTrackId);
 				}
-				elseif ($attemptData->format == 'scorm')
+				elseif ($attemptData->format == 'scorm' || $attemptData->format == 'aiscorm')
 				{
 					$lessonId = $attemptData->lesson_id;
 					$userId = $attemptData->user_id;

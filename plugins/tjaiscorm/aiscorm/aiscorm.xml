@@ -1,0 +1,31 @@
+<?xml version = "1.0" encoding = "utf-8" ?>
+<extension version="3.0" type="plugin" group="tjaiscorm" method="upgrade">
+	<name>PLG_TJAISCORM_AISCORM</name>
+	<author>Techjoomla</author>
+	<creationDate>14th August 2026</creationDate>
+	<copyright>Copyright (C) 2014 - 2026 Techjoomla. All rights reserved.</copyright>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<authorEmail>extensions@techjoomla.com</authorEmail>
+	<authorUrl>https://techjoomla.com</authorUrl>
+	<version>5.0.0</version>
+	<description>PLG_TJAISCORM_AISCORM_DESC</description>
+
+	<files>
+		<file plugin="aiscorm">aiscorm.php</file>
+	</files>
+	<languages folder="language">
+			<language tag="en-GB">en-GB.plg_tjaiscorm_aiscorm.ini</language>
+			<language tag="en-GB">en-GB.plg_tjaiscorm_aiscorm.sys.ini</language>
+	</languages>
+
+	<config name="params">
+		<fields name="params">
+			<fieldset name="basic" label="PLG_TJAISCORM_AISCORM_PARAMETER">
+				<field name="launch_in" type="list" label="PLG_TJAISCORM_AISCORM_LAUNCHIN" desc="PLG_TJAISCORM_AISCORM_LAUNCHIN" default="iframe">
+					<option value="iframe">PLG_TJAISCORM_AISCORM_LAUNCHIN_IFRAME</option>
+					<option value="object">PLG_TJAISCORM_AISCORM_LAUNCHIN_OBJECT</option>
+				</field>
+			</fieldset>
+		</fields>
+	</config>
+</extension>

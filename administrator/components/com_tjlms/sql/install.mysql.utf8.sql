@@ -931,3 +931,106 @@ CREATE TABLE IF NOT EXISTS `#__tjlms_scorm_scoes_track_archive` (
   KEY `scorm_id` (`scorm_id`),
   KEY `sco_id` (`sco_id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 DEFAULT COLLATE=utf8mb4_unicode_ci AUTO_INCREMENT=1 ;
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `#__tjlms_ai_knowledge_artefact`
+--
+
+CREATE TABLE IF NOT EXISTS `#__tjlms_ai_knowledge_artefact` (
+  `id` int(11) unsigned NOT NULL AUTO_INCREMENT,
+  `course_id` int(11) NOT NULL DEFAULT 0,
+  `title` varchar(255) NOT NULL DEFAULT '',
+  `source_type` varchar(50) NOT NULL DEFAULT '',
+  `source_filename` varchar(255) NOT NULL DEFAULT '',
+  `source_path` varchar(255) NOT NULL DEFAULT '',
+  `source_url` varchar(500) NOT NULL DEFAULT '',
+  `material_filename` varchar(255) NOT NULL DEFAULT '',
+  `material_path` varchar(255) NOT NULL DEFAULT '',
+  `storage` varchar(50) NOT NULL DEFAULT 'local',
+  `content` longtext,
+  `status` varchar(50) NOT NULL DEFAULT 'pending',
+  `error_message` text,
+  `created_by` int(11) NOT NULL DEFAULT 0,
+  `created_on` datetime NOT NULL DEFAULT '0000-00-00 00:00:00',
+  `state` tinyint(1) NOT NULL DEFAULT 1,
+  PRIMARY KEY (`id`),
+  KEY `course_id` (`course_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 DEFAULT COLLATE=utf8mb4_unicode_ci AUTO_INCREMENT=1 ;
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `#__tjlms_completion_rule_groups`
+--
+
+CREATE TABLE IF NOT EXISTS `#__tjlms_completion_rule_groups` (
+  `id` int(11) unsigned NOT NULL AUTO_INCREMENT,
+  `course_id` int(11) NOT NULL DEFAULT 0,
+  `group_type` varchar(10) NOT NULL DEFAULT 'all',
+  `title` varchar(255) NOT NULL DEFAULT '',
+  `ordering` int(11) NOT NULL DEFAULT 0,
+  `created_by` int(11) NOT NULL DEFAULT 0,
+  `created_on` datetime NOT NULL DEFAULT '0000-00-00 00:00:00',
+  PRIMARY KEY (`id`),
+  KEY `course_id` (`course_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 DEFAULT COLLATE=utf8mb4_unicode_ci AUTO_INCREMENT=1 ;
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `#__tjlms_completion_rule_lessons`
+--
+
+CREATE TABLE IF NOT EXISTS `#__tjlms_completion_rule_lessons` (
+  `id` int(11) unsigned NOT NULL AUTO_INCREMENT,
+  `rule_group_id` int(11) NOT NULL DEFAULT 0,
+  `lesson_id` int(11) NOT NULL DEFAULT 0,
+  PRIMARY KEY (`id`),
+  KEY `rule_group_id` (`rule_group_id`),
+  KEY `lesson_id` (`lesson_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 DEFAULT COLLATE=utf8mb4_unicode_ci AUTO_INCREMENT=1 ;
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `#__tjlms_completion_rule_status`
+--
+
+CREATE TABLE IF NOT EXISTS `#__tjlms_completion_rule_status` (
+  `id` int(11) unsigned NOT NULL AUTO_INCREMENT,
+  `course_id` int(11) NOT NULL DEFAULT 0,
+  `user_id` int(11) NOT NULL DEFAULT 0,
+  `total_groups` int(11) NOT NULL DEFAULT 0,
+  `satisfied_groups` int(11) NOT NULL DEFAULT 0,
+  `status` varchar(10) NOT NULL DEFAULT 'I',
+  `last_evaluated_on` datetime NOT NULL DEFAULT '0000-00-00 00:00:00',
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `unique_course_user` (`course_id`,`user_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 DEFAULT COLLATE=utf8mb4_unicode_ci AUTO_INCREMENT=1 ;
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `#__tjlms_simulation_responses`
+--
+
+CREATE TABLE IF NOT EXISTS `#__tjlms_simulation_responses` (
+  `id` int(11) unsigned NOT NULL AUTO_INCREMENT,
+  `course_id` int(11) NOT NULL DEFAULT 0,
+  `lesson_id` int(11) NOT NULL DEFAULT 0,
+  `user_id` int(11) NOT NULL DEFAULT 0,
+  `attempt_no` int(11) NOT NULL DEFAULT 1,
+  `type` varchar(50) NOT NULL DEFAULT '',
+  `conv_id` varchar(64) NOT NULL DEFAULT '',
+  `from` varchar(20) NOT NULL DEFAULT '',
+  `to` varchar(20) NOT NULL DEFAULT '',
+  `text` longtext,
+  `timestamp` datetime DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  KEY `course_id` (`course_id`),
+  KEY `lesson_id` (`lesson_id`),
+  KEY `user_id` (`user_id`),
+  KEY `conv_id` (`conv_id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 DEFAULT COLLATE=utf8mb4_unicode_ci AUTO_INCREMENT=1 ;
