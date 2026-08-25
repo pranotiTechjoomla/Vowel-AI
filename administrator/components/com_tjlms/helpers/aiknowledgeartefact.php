@@ -66,6 +66,13 @@ class TjlmsHelperAiknowledgeartefact
 			return array('success' => false, 'markdown' => '', 'error' => 'Could not extract text from the source file.');
 		}
 
+		// PDF/DOC text extraction frequently leaves behind invalid UTF-8 byte sequences (broken
+		// ligatures, leftover font encoding tables, stray control bytes) that json_encode() fails
+		// on silently (returns false, no warning) - which then sends OpenAI an empty/malformed
+		// request body instead of the intended JSON payload. Sanitize once here, at the source,
+		// rather than only guarding the json_encode() call itself.
+		$text = $this->sanitizeExtractedText($text);
+
 		if (trim($text) === '')
 		{
 			return array('success' => false, 'markdown' => '', 'error' => 'The source file appears to be empty.');
@@ -118,6 +125,30 @@ class TjlmsHelperAiknowledgeartefact
 		$userMessage = "[COURSE_TITLE]\n" . ($title !== '' ? $title : 'Untitled') . "\n\n[RAW_CONTENT]\n" . $text;
 
 		return $this->callOpenAiForMaterial($systemPrompt, $userMessage, $llmModel, $apiKey);
+	}
+
+	/**
+	 * Force extracted text to valid, clean UTF-8 - repairing/dropping any invalid byte sequences
+	 * (mb_convert_encoding() from-and-to 'UTF-8' is the standard PHP idiom for this) and stripping
+	 * stray control bytes (other than tab/newline/CR) that PDF/DOC extraction sometimes leaves
+	 * behind and that have no place in a text/markdown document.
+	 *
+	 * @param   string  $text
+	 *
+	 * @return  string
+	 *
+	 * @since   5.0.7
+	 */
+	private function sanitizeExtractedText($text)
+	{
+		$text = (string) $text;
+
+		if (!mb_check_encoding($text, 'UTF-8'))
+		{
+			$text = mb_convert_encoding($text, 'UTF-8', 'UTF-8');
+		}
+
+		return preg_replace('/[\x00-\x08\x0B\x0C\x0E-\x1F]/', '', $text);
 	}
 
 	/**
@@ -227,7 +258,16 @@ class TjlmsHelperAiknowledgeartefact
 				array('role' => 'system', 'content' => $systemPrompt),
 				array('role' => 'user', 'content' => $userMessage),
 			),
-		));
+		), JSON_INVALID_UTF8_SUBSTITUTE);
+
+		// Belt-and-suspenders: sanitizeExtractedText() should already prevent this, but
+		// json_encode() can still fail for other reasons (e.g. max recursion depth) - sending a
+		// `false` request body silently produces the confusing "could not parse the JSON body of
+		// your request" error straight from OpenAI, so fail clearly here instead.
+		if ($payload === false)
+		{
+			return array('success' => false, 'markdown' => '', 'error' => 'Could not encode the request to OpenAI as JSON.');
+		}
 
 		$ch = curl_init('https://api.openai.com/v1/chat/completions');
 

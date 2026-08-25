@@ -1,0 +1,1766 @@
+/**
+ * Course detail page — "vowelai" layout (com_tjlms).
+ * Everything is scoped under .vowelai-course-detail so it can't leak into the
+ * other selectable course layouts (vowel, vowel-plain, study, compact, ...).
+ */
+
+.vowelai-course-detail {
+	/*
+	 * Vowel LMS brand palette, sampled from the "Colors" brand sheet (Primary /
+	 * Secondary / Info / Success / Warning / Error / Grey 100-1000). The sheet's
+	 * text layer had no hex values, so these are close visual estimates, not
+	 * exact Figma fills — swap in exact values here if/when available.
+	 */
+	--vowelai-primary: #0ba5ec;
+	--vowelai-primary-dark: #08315c;
+	--vowelai-secondary: #ffc400;
+	--vowelai-info: #3b5bdb;
+	--vowelai-success: #2f9e44;
+	--vowelai-warning: #f76707;
+	--vowelai-error: #e03131;
+
+	--vowelai-grey-100: #e8ecf0;
+	--vowelai-grey-200: #d3d9e0;
+	--vowelai-grey-300: #afb8c2;
+	--vowelai-grey-400: #97a1ad;
+	--vowelai-grey-500: #7c8794;
+	--vowelai-grey-600: #66707d;
+	--vowelai-grey-700: #4f5866;
+	--vowelai-grey-800: #333b47;
+	--vowelai-grey-900: #1d222b;
+	--vowelai-grey-1000: #0b0e13;
+
+	/* Semantic aliases used throughout this file */
+	--vowelai-ink: var(--vowelai-grey-900);
+	--vowelai-ink-soft: var(--vowelai-grey-700);
+	--vowelai-muted: var(--vowelai-grey-500);
+	--vowelai-border: var(--vowelai-grey-200);
+	--vowelai-bg: var(--vowelai-grey-100);
+	--vowelai-accent: var(--vowelai-secondary);
+	--vowelai-link: var(--vowelai-info);
+	--vowelai-dark-surface: var(--vowelai-primary-dark);
+
+	font-family: 'Poppins', sans-serif;
+	color: var(--vowelai-ink);
+}
+
+.vowelai-course-detail * {
+	box-sizing: border-box;
+}
+
+.vowelai-course-detail .container {
+	max-width: 1180px;
+	margin: 0 auto;
+	padding: 24px 16px 48px;
+}
+.tjbase-wrapper {
+    background: rgb(244, 246, 248)!important;
+}
+/* Banners */
+.vowelai-banner {
+	border-radius: 10px;
+	padding: 10px 16px;
+	margin-bottom: 16px;
+	font-size: 13px;
+}
+
+.vowelai-banner--warning {
+	background: #fdf1e3;
+	color: var(--vowelai-warning);
+}
+
+.vowelai-banner--info {
+	background: #e8ecfb;
+	color: var(--vowelai-info);
+}
+.tjbase5-banner3 {
+	background-color: #E3F1FF !important;
+	border-bottom: 1px solid #C9E2FA;
+	padding: 16px 0;
+}
+.sp-page-builder .page-content #section-id-1729273215327 {
+    background-color: #E3F1FF !important;
+    box-shadow: 0 0 0 0 #ffffff;
+}
+.sp-page-builder .page-content #section-id-1729273215327 {
+    max-height: 60px!important;
+}
+#sppb-addon-1729277182374 {
+    padding-top: 10px!important;
+}
+
+#maincontent.mt-minus5 {
+	margin-top: -27px !important;
+}
+
+
+/* Hero */
+.vowelai-hero__inner {
+	display: flex;
+	gap: 32px;
+	align-items: flex-start;
+	flex-wrap: wrap;
+}
+
+.vowelai-hero__image {
+	width: 340px;
+	max-width: 100%;
+	/* height: 220px; */
+    height: 380px;
+	border-radius: 14px;
+	background-color: var(--vowelai-border);
+	background-size: cover;
+	background-position: center;
+	flex: 0 0 auto;
+}
+
+.vowelai-hero__body {
+	flex: 1 1 380px;
+	min-width: 280px;
+	--vowelai-hero-muted: #5C7591;
+	--vowelai-hero-sep: #C3CEDA;
+	--vowelai-hero-icon: #0B8CFF;
+	--vowelai-hero-ink: #0B2138;
+}
+
+.vowelai-hero__meta {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 14px;
+	font-size: 13px;
+	font-weight: 700;
+	letter-spacing: 1.1px;
+	color: var(--vowelai-hero-muted);
+	text-transform: uppercase;
+	margin-bottom: 0;
+}
+
+.vowelai-hero__meta-sep {
+	color: var(--vowelai-hero-sep);
+}
+
+.vowelai-hero__meta-item {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.vowelai-hero__meta-item i {
+	color: var(--vowelai-hero-icon);
+	font-size: 15px;
+}
+
+.vowelai-hero__meta strong {
+	color: var(--vowelai-hero-ink);
+	font-weight: 700;
+}
+
+.vowelai-hero__title {
+	font-size: clamp(24px, 2.6vw, 34px) !important;
+	font-weight: 700 !important;
+	line-height: 1.2;
+	letter-spacing: -0.6px;
+	margin: 10px 0 0;
+	padding-bottom: 0 !important;
+	color: var(--vowelai-hero-ink) !important;
+}
+
+.vowelai-hero__actions {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	flex-wrap: wrap;
+	margin-top: 16px;
+}
+
+/* TL;DR card */
+.vowelai-tldr {
+	--vowelai-tldr-border: #E4E9F0;
+	--vowelai-tldr-divider: #EEF2F6;
+	--vowelai-tldr-accent: #FFC629;
+	--vowelai-tldr-ink: #0B2138;
+	--vowelai-tldr-muted: #5C7591;
+	--vowelai-tldr-body: #41586E;
+	--vowelai-tldr-link: #0B8CFF;
+
+	position: relative;
+	background: #fff;
+	border: 1px solid var(--vowelai-tldr-border);
+	border-radius: 14px;
+	margin-bottom: 8px;
+	overflow: hidden;
+}
+
+.vowelai-tldr__header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 14px 20px;
+	border-bottom: 1px solid var(--vowelai-tldr-divider);
+}
+
+.vowelai-tldr__label {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	font-size: 13px;
+	font-weight: 700;
+	letter-spacing: 1.2px;
+	text-transform: uppercase;
+	color: var(--vowelai-tldr-ink);
+}
+
+.vowelai-tldr__label i {
+	color: var(--vowelai-tldr-accent);
+	font-size: 18px;
+}
+
+.vowelai-tldr__play {
+	width: 36px;
+	height: 36px;
+	border-radius: 9px;
+	background: var(--vowelai-tldr-accent);
+	color: var(--vowelai-tldr-ink);
+	border: none;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	cursor: not-allowed;
+	flex: 0 0 auto;
+}
+
+.vowelai-tldr__cols {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+}
+
+.vowelai-tldr__col {
+	padding: 18px 20px;
+}
+
+.vowelai-tldr__col:not(:last-child) {
+	border-right: 1px solid var(--vowelai-tldr-divider);
+}
+.vowelai-tldr__col h4 {
+	font-size: 11px !important;
+	font-weight: 700;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	color: var(--vowelai-tldr-muted);
+	margin: 0 0 10px;
+	padding-bottom: 0 !important;
+}
+
+.vowelai-tldr__col p {
+	display: -webkit-box;
+	-webkit-line-clamp: 4;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+	font-size: 14px;
+	color: var(--vowelai-tldr-body);
+	margin: 0 0 8px;
+	line-height: 1.6;
+}
+
+/* 2026-08-05: lifts the 4-line clamp above once the "Read more" toggle (added in
+   vowelai-course.js, same date) has expanded this column. */
+.vowelai-tldr__col.is-expanded p {
+	-webkit-line-clamp: unset;
+	overflow: visible;
+}
+
+.vowelai-tldr__toggle {
+	background: none;
+	border: none;
+	padding: 0;
+	margin: 8px 0 0;
+	font-family: inherit;
+	font-size: 13px !important;
+	font-weight: 700 !important;
+	color: var(--vowelai-tldr-link) !important;
+	cursor: pointer;
+}
+
+.vowelai-tldr__list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	font-size: 14px;
+	line-height: 1.5;
+	color: var(--vowelai-tldr-body);
+}
+
+.vowelai-tldr__list li {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;
+}
+
+.vowelai-tldr__list li i {
+	color: var(--vowelai-tldr-link);
+	font-size: 12px;
+	margin-top: 3px;
+}
+
+/* 2026-08-05: collapsed to the first two items by default, matching the "Read more" pattern
+   already used by the other two columns' <p> line-clamp. */
+.vowelai-tldr__list li:nth-child(n+3) {
+	display: none;
+}
+
+.vowelai-tldr__col.is-expanded .vowelai-tldr__list li:nth-child(n+3) {
+	display: flex;
+}
+
+@media (max-width: 640px) {
+	.vowelai-tldr__cols {
+		grid-template-columns: 1fr;
+	}
+
+	.vowelai-tldr__col:not(:last-child) {
+		border-right: none;
+		border-bottom: 1px solid var(--vowelai-tldr-divider);
+	}
+}
+
+/* Buttons */
+
+.vowelai-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 14px;
+	border-radius: 12px;
+	padding: 15px 30px;
+	font-size: 17px;
+	font-weight: 700 !important;
+	border: none;
+	cursor: pointer;
+	text-decoration: none;
+}
+.vowelai-btn--primary {
+	background: #0B8CFF;
+	color: #fff !important;
+	box-shadow: 0 10px 24px rgba(11, 140, 255, 0.28);
+}
+
+.vowelai-btn--primary:hover {
+	background: #0078E0;
+	color: #fff;
+}
+
+.vowelai-btn--disabled {
+	background: var(--vowelai-border);
+	color: var(--vowelai-muted);
+	cursor: not-allowed;
+}
+
+.vowelai-resume {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+
+.vowelai-resume__expired {
+	font-weight: 600;
+	color: var(--vowelai-error);
+}
+/* Tabs (main AI-lesson bar) */
+.vowelai-tabs {
+	margin-top: 28px;
+}
+
+.vowelai-tabs__bar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-bottom: 22px;
+}
+
+.vowelai-tabs__btn {
+	display: flex;
+	align-items: center;
+	gap: 7px;
+    padding: 10px 14px;
+	border-radius: 10px;
+	border: 1px solid #E4E9F0;
+	background: #fff;
+	color: #0B2138;
+	cursor: pointer;
+	transition: background .15s ease, color .15s ease, border-color .15s ease, box-shadow .15s ease;
+}
+
+.vowelai-tabs__btn span:last-child {
+	font-size: 13.3px;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.vowelai-tabs__btn-icon {
+	width: 20px;
+	height: 20px;
+	border-radius: 6px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 11px;
+	flex: none;
+	background: #EAF4FF;
+	color: #0B8CFF;
+	transition: background .15s ease, color .15s ease;
+}
+
+.vowelai-tabs__btn:hover {
+	border-color: #c7ccd4;
+}
+
+.vowelai-tabs__btn.is-active {
+	background: #0B2138;
+	color: #fff;
+	border-color: #0B2138;
+	box-shadow: 0 8px 20px rgba(11, 33, 56, 0.22);
+}
+
+.vowelai-tabs__btn.is-active .vowelai-tabs__btn-icon {
+	background: rgba(255, 255, 255, 0.14);
+	color: #FFC629;
+}
+
+.vowelai-tabs__panel {
+	display: none;
+}
+
+.vowelai-tabs__panel.is-active {
+	display: block;
+}
+
+/* Sub-tabs (Overview / Lesson Plan / Discussions inside Structured Courses) */
+.vowelai-subtabs__bar {
+	display: flex;
+	gap: 24px;
+	border-bottom: 1px solid var(--vowelai-border);
+	margin-bottom: 18px;
+}
+
+.vowelai-subtabs__btn {
+	background: none;
+	border: none;
+	border-bottom: 2px solid transparent;
+	padding: 10px 2px;
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--vowelai-muted);
+	cursor: pointer;
+}
+
+.vowelai-subtabs__btn.is-active {
+	color: var(--vowelai-ink);
+	border-bottom-color: var(--vowelai-accent);
+}
+
+.vowelai-subtabs__panel {
+	display: none;
+}
+
+.vowelai-subtabs__panel.is-active {
+	display: block;
+}
+
+.vowelai-longdesc {
+	font-size: 14px;
+	line-height: 1.6;
+	color: var(--vowelai-ink-soft);
+}
+
+/* Structured Courses layout: main + sidebar */
+.vowelai-structured {
+	display: flex;
+	gap: 24px;
+	align-items: flex-start;
+}
+
+.vowelai-structured__main {
+	flex: 1 1 auto;
+	min-width: 0;
+}
+
+.vowelai-structured__side {
+	width: 300px;
+	flex: 0 0 300px;
+}
+
+@media (max-width: 900px) {
+	.vowelai-structured {
+		flex-direction: column;
+	}
+
+	.vowelai-structured__side {
+		width: 100%;
+		flex: 1 1 auto;
+	}
+}
+
+.vowelai-side-card {
+	background: #fff;
+	border: 1px solid var(--vowelai-border);
+	border-radius: 12px;
+	padding: 18px;
+	margin-bottom: 16px;
+	text-align: center;
+}
+
+.vowelai-side-card--progress .vowelai-side-card__title {
+	font-weight: 700;
+	margin-top: 4px;
+}
+
+.vowelai-side-card__sub {
+	font-size: 12px;
+	color: var(--vowelai-muted);
+}
+
+.vowelai-side-card__heading {
+	font-size: 13px;
+	font-weight: 700;
+	text-align: left;
+	margin: 0 0 12px;
+	color: var(--vowelai-ink);
+}
+
+.vowelai-side-card__list {
+	text-align: left;
+	margin: 0;
+	font-size: 13px;
+}
+
+.vowelai-side-card__list dt {
+	color: var(--vowelai-muted);
+	font-weight: 600;
+	margin-top: 10px;
+}
+
+.vowelai-side-card__list dt:first-child {
+	margin-top: 0;
+}
+
+.vowelai-side-card__list dd {
+	margin: 2px 0 0;
+	color: var(--vowelai-ink-soft);
+}
+
+.vowelai-progress-ring {
+	--pct: 0;
+	width: 88px;
+	height: 88px;
+	border-radius: 50%;
+	margin: 0 auto 8px;
+	background: conic-gradient(var(--vowelai-accent) calc(var(--pct) * 1%), var(--vowelai-border) 0);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.vowelai-progress-ring__inner {
+	width: 68px;
+	height: 68px;
+	border-radius: 50%;
+	background: #fff;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: var(--vowelai-accent);
+	font-size: 20px;
+}
+
+.vowelai-avatars {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+.vowelai-avatar {
+	width: 30px;
+	height: 30px;
+	border-radius: 50%;
+	background: var(--vowelai-dark-surface);
+	color: #fff;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 12px;
+	font-weight: 700;
+}
+
+/* Generic AI-lesson card (podcast / ready reckoner / micro / glossary / nano / simulation) */
+.vowelai-card {
+	background: #fff;
+	border: 1px solid var(--vowelai-border);
+	border-top: 4px solid var(--vowelai-accent);
+	border-radius: 12px;
+	padding: 24px;
+}
+
+.vowelai-card__icon {
+	width: 44px;
+	height: 44px;
+	border-radius: 10px;
+	background: var(--vowelai-accent);
+	color: var(--vowelai-ink);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 18px;
+	margin-bottom: 14px;
+}
+
+.vowelai-card__eyebrow {
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: .04em;
+	text-transform: uppercase;
+	color: var(--vowelai-link);
+	margin-bottom: 6px;
+}
+
+.vowelai-card__title {
+	font-size: 20px;
+	font-weight: 700;
+	margin: 0 0 4px;
+	color: var(--vowelai-ink);
+}
+
+.vowelai-card__meta {
+	font-size: 13px;
+	color: var(--vowelai-muted);
+	margin-bottom: 18px;
+}
+
+.vowelai-placeholder-note {
+	font-size: 12px;
+	color: var(--vowelai-muted);
+	border: 1px dashed var(--vowelai-border);
+	border-radius: 8px;
+	padding: 10px 12px;
+	margin: 18px 0 0;
+	background: var(--vowelai-bg);
+}
+
+.vowelai-empty-copy {
+	font-size: 14px;
+	line-height: 1.6;
+	color: var(--vowelai-ink-soft);
+	margin-bottom: 20px;
+}
+
+/* Audio player (Podcast placeholder) */
+.vowelai-audio {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: 20px;
+}
+
+.vowelai-audio__play {
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	background: var(--vowelai-primary);
+	color: #fff;
+	border: none;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex: 0 0 auto;
+}
+
+.vowelai-audio__track {
+	flex: 1 1 auto;
+	height: 6px;
+	border-radius: 3px;
+	background: var(--vowelai-border);
+	overflow: hidden;
+}
+
+.vowelai-audio__progress {
+	height: 100%;
+	background: var(--vowelai-primary);
+}
+
+.vowelai-audio__time {
+	font-size: 12px;
+	color: var(--vowelai-muted);
+	white-space: nowrap;
+}
+
+/* AI Podcast: Show Notes / Assets tabs (reuses the generic [data-vowelai-tabgroup] JS) */
+.vowelai-podcast-tabs__bar {
+	display: flex;
+	gap: 24px;
+	border-bottom: 1px solid var(--vowelai-border);
+	margin-bottom: 16px;
+}
+
+.vowelai-podcast-tabs__btn {
+	background: none;
+	border: none;
+	border-bottom: 2px solid transparent;
+	padding: 10px 2px;
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--vowelai-ink-soft);
+	cursor: pointer;
+}
+
+.vowelai-podcast-tabs__btn i {
+	margin-right: 6px;
+	color: var(--vowelai-muted);
+}
+
+.vowelai-podcast-tabs__btn.is-active {
+	color: var(--vowelai-link);
+	border-bottom-color: var(--vowelai-link);
+}
+
+.vowelai-podcast-tabs__btn.is-active i {
+	color: var(--vowelai-link);
+}
+
+.vowelai-podcast-tabs__panel {
+	display: none;
+}
+
+.vowelai-podcast-tabs__panel.is-active {
+	display: block;
+}
+
+.vowelai-podcast-tabs__intro {
+	font-size: 13px;
+	color: var(--vowelai-muted);
+	margin: 0 0 14px;
+}
+
+.vowelai-podcast-note,
+.vowelai-podcast-asset {
+	background: var(--vowelai-bg);
+	border: 1px solid var(--vowelai-border);
+	border-radius: 10px;
+	padding: 14px 16px;
+	margin-bottom: 12px;
+}
+
+.vowelai-podcast-note__title {
+	font-weight: 700;
+	font-size: 14px;
+	color: var(--vowelai-ink);
+	margin-bottom: 6px;
+}
+
+.vowelai-podcast-note__body {
+	font-size: 13px;
+	color: var(--vowelai-ink-soft);
+	line-height: 1.5;
+}
+
+.vowelai-podcast-asset__header {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 10px;
+}
+
+.vowelai-podcast-asset__title {
+	font-weight: 700;
+	font-size: 14px;
+	color: var(--vowelai-ink);
+}
+
+.vowelai-podcast-asset__badge {
+	font-size: 11px;
+	font-weight: 700;
+	text-transform: uppercase;
+	color: var(--vowelai-link);
+	background: #fff;
+	border-radius: 999px;
+	padding: 2px 10px;
+}
+
+/* Ready Reckoner: matches the reference "reckoner-wrap" design (checklist / if-then / steps /
+   FAQ / phase pills). The if-then and phase-pill accents intentionally mirror the reference's own
+   fixed semantic palette rather than the site's neutral tokens - those colours are the whole
+   point of those two widgets. */
+.reckoner-wrap {
+	background: #fff;
+	border: 1px solid var(--vowelai-border);
+	border-radius: 12px;
+	overflow: hidden;
+}
+
+.rec-intro {
+	padding: 18px 22px;
+	border-bottom: 1px solid var(--vowelai-border);
+	font-size: 13.5px;
+	color: var(--vowelai-ink-soft);
+	line-height: 1.7;
+}
+
+.rec-intro strong {
+	color: var(--vowelai-ink);
+}
+
+.rec-callout {
+	margin-top: 10px;
+	padding: 8px 12px;
+	background: #fef3c7;
+	border: 1px solid #e0c080;
+	border-radius: 6px;
+	font-size: 12.5px;
+	color: #92400e;
+}
+
+.rec-callout strong {
+	color: #92400e;
+}
+
+.rec-sec {
+	padding: 20px 22px;
+	border-bottom: 1px solid var(--vowelai-border);
+}
+
+.rec-sec:last-child {
+	border-bottom: none;
+}
+
+.rec-sec-hd {
+	font-size: 14px;
+	font-weight: 700;
+	color: var(--vowelai-ink);
+	margin-bottom: 12px;
+}
+
+.rec-sec-intro {
+	font-size: 12.5px;
+	color: var(--vowelai-muted);
+	margin: 0 0 12px;
+}
+
+.rec-formula {
+	margin-bottom: 12px;
+	background: var(--vowelai-bg);
+	border-radius: 6px;
+	padding: 6px 10px;
+	font-size: 12.5px;
+	color: var(--vowelai-link);
+}
+
+/* Phase pills (Strategy/Framework sections) */
+.phase-row {
+	display: flex;
+	gap: 6px;
+	flex-wrap: wrap;
+	margin-bottom: 14px;
+}
+
+.phase-pill {
+	font-size: 11px;
+	font-weight: 600;
+	padding: 4px 12px;
+	border-radius: 99px;
+}
+
+.pp1 { background: #ecfeff; color: #0e7490; }
+.pp2 { background: #fef3c7; color: #92400e; }
+.pp3 { background: #f0fdf4; color: #15803d; }
+.pp4 { background: #ede9fe; color: #7c3aed; }
+.pp5 { background: #fff7ed; color: #c2651a; }
+
+/* Step list (Steps / Calculation / Framework) */
+.step-list {
+	display: flex;
+	flex-direction: column;
+}
+
+.step-row {
+	display: flex;
+}
+
+.step-left {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	width: 24px;
+	flex-shrink: 0;
+	margin-right: 12px;
+}
+
+.step-num {
+	width: 24px;
+	height: 24px;
+	min-width: 24px;
+	background: var(--vowelai-primary);
+	border-radius: 50%;
+	color: #fff;
+	font-size: 11px;
+	font-weight: 700;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.step-line {
+	width: 2px;
+	background: var(--vowelai-border);
+	flex: 1;
+	min-height: 12px;
+	margin: 4px 0;
+}
+
+.step-row:last-child .step-line {
+	display: none;
+}
+
+.step-content {
+	padding-bottom: 14px;
+	flex: 1;
+}
+
+.step-name {
+	font-size: 13px;
+	font-weight: 700;
+	color: var(--vowelai-ink);
+	margin-bottom: 2px;
+}
+
+.step-body {
+	font-size: 12.5px;
+	color: var(--vowelai-ink-soft);
+	line-height: 1.6;
+}
+
+.step-formula {
+	margin-top: 6px;
+	background: var(--vowelai-bg);
+	border-radius: 6px;
+	padding: 6px 10px;
+	font-size: 12px;
+	color: var(--vowelai-link);
+}
+
+/* Checklist / Info / Do's-&-Don'ts: flat rows, no card border - a checkbox for genuinely
+   actionable items, no icon at all for plain reference info, a check/cross icon for do's/don'ts. */
+.cl-list {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.cl-row {
+	display: flex;
+	gap: 10px;
+	align-items: flex-start;
+}
+
+.cl-box {
+	width: 20px;
+	height: 20px;
+	min-width: 20px;
+	border: 2px solid var(--vowelai-border);
+	border-radius: 4px;
+	margin-top: 2px;
+	cursor: pointer;
+	transition: all .15s;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: #fff;
+}
+
+.cl-box.on {
+	background: var(--vowelai-primary);
+	border-color: var(--vowelai-primary);
+}
+
+.cl-box.on::after {
+	content: '\2713';
+	color: #fff;
+	font-size: 12px;
+	font-weight: 800;
+}
+
+.cl-icon {
+	width: 20px;
+	height: 20px;
+	min-width: 20px;
+	border-radius: 4px;
+	margin-top: 2px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 11px;
+	font-weight: 800;
+}
+
+.cl-icon--do {
+	background: #e5f4ea;
+	color: #1e8a4c;
+}
+
+.cl-icon--dont {
+	background: #fbe9e9;
+	color: #c53030;
+}
+
+.cl-icon--neutral {
+	background: var(--vowelai-border);
+	color: var(--vowelai-muted);
+}
+
+.cl-text {
+	font-size: 13px;
+	color: var(--vowelai-ink-soft);
+	line-height: 1.6;
+}
+
+.cl-text strong {
+	color: var(--vowelai-ink);
+}
+
+.cl-note {
+	margin-top: 6px;
+	background: var(--vowelai-bg);
+	border-radius: 6px;
+	padding: 6px 10px;
+	font-size: 11.5px;
+	color: var(--vowelai-muted);
+}
+
+/* If-Then */
+.ifthen-list {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.it {
+	padding: 10px 14px;
+	border-radius: 8px;
+	font-size: 12.5px;
+	line-height: 1.6;
+}
+
+.it-hd {
+	font-weight: 700;
+	margin-bottom: 4px;
+}
+
+.it-body {
+	color: var(--vowelai-ink-soft);
+}
+
+.it.g {
+	background: #f0fdf4;
+	border: 1px solid #bbf7d0;
+	color: #15803d;
+}
+
+.it.r {
+	background: #fef2f2;
+	border: 1px solid #fecaca;
+	color: #991b1b;
+}
+
+/* FAQ */
+.faq-list {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.faq {
+	border: 1px solid var(--vowelai-border);
+	border-radius: 8px;
+	overflow: hidden;
+	background: #fff;
+	cursor: pointer;
+}
+
+.faq-q {
+	padding: 10px 14px;
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--vowelai-ink);
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	user-select: none;
+}
+
+.faq-q:hover {
+	background: var(--vowelai-bg);
+}
+
+.faq .chev {
+	font-size: 11px;
+	color: var(--vowelai-muted);
+	transition: transform .2s;
+}
+
+.faq.open .chev {
+	transform: rotate(180deg);
+}
+
+.faq-a {
+	max-height: 0;
+	overflow: hidden;
+	transition: max-height .3s ease;
+	padding: 0 14px;
+	font-size: 12.5px;
+	color: var(--vowelai-ink-soft);
+	line-height: 1.6;
+}
+
+.faq.open .faq-a {
+	max-height: 500px;
+	padding: 0 14px 12px;
+}
+
+@media (max-width: 640px) {
+	.rec-sec {
+		padding: 16px;
+	}
+}
+
+/* Glossary: searchable, collapsible term list - sits under the shared .vowelai-card header
+   (yellow top border/icon), same as the other AI-lesson cards. */
+.gloss-search-wrap {
+	margin: 18px 0 14px;
+}
+
+.gloss-search {
+	width: 100%;
+	border: 1px solid var(--vowelai-border);
+	border-radius: 8px;
+	padding: 10px 14px;
+	font-size: 13.5px;
+	color: var(--vowelai-ink);
+	background: var(--vowelai-bg);
+}
+
+.gloss-search:focus {
+	outline: none;
+	border-color: var(--vowelai-accent);
+	background: #fff;
+}
+
+.gloss-list {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.gloss-row {
+	border: 1px solid var(--vowelai-border);
+	border-radius: 8px;
+	padding: 12px 16px;
+	cursor: pointer;
+}
+
+.gloss-row-hd {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	font-size: 13.5px;
+	font-weight: 700;
+	color: var(--vowelai-ink);
+}
+
+.gloss-chev {
+	color: var(--vowelai-muted);
+	transition: transform .2s;
+}
+
+.gloss-row.open .gloss-chev {
+	transform: rotate(180deg);
+}
+
+.gloss-row-def {
+	display: none;
+	margin-top: 10px;
+	padding-top: 10px;
+	border-top: 1px solid var(--vowelai-border);
+	font-size: 13px;
+	color: var(--vowelai-ink-soft);
+	line-height: 1.65;
+}
+
+.gloss-row.open .gloss-row-def {
+	display: block;
+}
+
+.gloss-empty {
+	text-align: center;
+	font-size: 13px;
+	color: var(--vowelai-muted);
+	padding: 20px 0;
+}
+
+/* Micro Learning: navigable flashcard deck (CONCEPT/ASSESSMENT) - sits under the shared
+   .vowelai-card header, same as the other AI-lesson cards. */
+.mc-progress-wrap {
+	margin: 4px 0 16px;
+}
+
+.mc-progress-track {
+	height: 5px;
+	background: var(--vowelai-border);
+	border-radius: 99px;
+	overflow: hidden;
+	margin-bottom: 6px;
+}
+
+.mc-progress-fill {
+	height: 100%;
+	background: var(--vowelai-accent);
+	border-radius: 99px;
+	transition: width .25s ease;
+}
+
+.mc-progress-label {
+	font-size: 11px;
+	color: var(--vowelai-muted);
+	text-align: right;
+}
+
+.mc-deck {
+	min-height: 160px;
+}
+
+.mc-card {
+	background: #fff;
+	border: 1px solid var(--vowelai-border);
+	border-radius: 10px;
+	padding: 18px 20px;
+}
+
+.mc-type {
+	font-size: 10.5px;
+	font-weight: 800;
+	letter-spacing: .08em;
+	text-transform: uppercase;
+	margin-bottom: 8px;
+}
+
+.mc-type--concept {
+	color: var(--vowelai-accent);
+}
+
+.mc-type--assessment {
+	color: var(--vowelai-link);
+}
+
+.mc-headline {
+	font-size: 16px;
+	font-weight: 700;
+	color: var(--vowelai-ink);
+	line-height: 1.35;
+	margin-bottom: 8px;
+}
+
+.mc-body {
+	font-size: 13px;
+	color: var(--vowelai-ink-soft);
+	line-height: 1.6;
+}
+
+.mc-bullets {
+	margin: 8px 0 0;
+	padding-left: 18px;
+	font-size: 13px;
+	color: var(--vowelai-ink-soft);
+	line-height: 1.6;
+}
+
+.mc-bullets li {
+	margin-bottom: 3px;
+}
+
+.mc-options {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	margin-top: 14px;
+}
+
+.mc-opt {
+	text-align: left;
+	background: var(--vowelai-bg);
+	border: 1.5px solid var(--vowelai-border);
+	border-radius: 8px;
+	padding: 10px 14px;
+	font-size: 13px;
+	color: var(--vowelai-ink);
+	cursor: pointer;
+	font-family: inherit;
+}
+
+.mc-opt:hover:not(:disabled) {
+	border-color: var(--vowelai-accent);
+}
+
+.mc-opt:disabled {
+	cursor: default;
+}
+
+.mc-opt.mc-correct {
+	background: #e5f4ea;
+	border-color: #1e8a4c;
+	color: #1e8a4c;
+	font-weight: 600;
+}
+
+.mc-opt.mc-wrong {
+	background: #fbe9e9;
+	border-color: #c53030;
+	color: #c53030;
+}
+
+.mc-nav {
+	display: flex;
+	justify-content: space-between;
+	margin-top: 16px;
+}
+
+.mc-nav-btn {
+	font-size: 12px;
+	font-weight: 600;
+	color: var(--vowelai-link);
+	background: none;
+	border: 1px solid var(--vowelai-link);
+	border-radius: 8px;
+	padding: 7px 16px;
+	cursor: pointer;
+	font-family: inherit;
+}
+
+.mc-nav-btn:disabled {
+	color: var(--vowelai-muted);
+	border-color: var(--vowelai-border);
+	cursor: not-allowed;
+}
+
+/* Glossary */
+.vowelai-glossary {
+	margin: 0;
+}
+
+.vowelai-glossary__row {
+	display: flex;
+	gap: 24px;
+	padding: 12px 0;
+	border-top: 1px solid var(--vowelai-border);
+}
+
+.vowelai-glossary__row dt {
+	width: 220px;
+	flex: 0 0 220px;
+	font-weight: 700;
+	font-size: 13px;
+	color: var(--vowelai-ink);
+}
+
+.vowelai-glossary__row dd {
+	margin: 0;
+	font-size: 13px;
+	color: var(--vowelai-ink-soft);
+}
+
+@media (max-width: 640px) {
+	.vowelai-glossary__row {
+		flex-direction: column;
+		gap: 4px;
+	}
+
+	.vowelai-glossary__row dt {
+		width: auto;
+	}
+}
+
+/* Nano learning */
+.nl-list {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.nl-item {
+	background: var(--vowelai-bg);
+	border-radius: 10px;
+	padding: 14px 16px;
+}
+
+.nl-item-day {
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: .05em;
+	text-transform: uppercase;
+	color: var(--vowelai-muted);
+	margin-bottom: 6px;
+}
+
+.nl-item-tip {
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--vowelai-ink);
+	line-height: 1.5;
+	margin-bottom: 6px;
+}
+
+.nl-item-emoji {
+	margin-right: 2px;
+}
+
+.nl-item-why {
+	font-size: 12.5px;
+	color: var(--vowelai-link);
+	margin-bottom: 4px;
+}
+
+.nl-item-think {
+	font-size: 12.5px;
+	color: var(--vowelai-ink-soft);
+	font-style: italic;
+}
+
+/* Simulation placeholders */
+.vowelai-card--placeholder .vowelai-card__icon {
+	background: var(--vowelai-dark-surface);
+	color: #fff;
+}
+
+/* Formative Simulation: live, turn-by-turn coached roleplay - sits under the shared .vowelai-card
+   header, same as the other AI-lesson cards. Summative Simulation (vowelai_simsummative.php) is a
+   separate live simulation with its own .ssim-* block further below - it deliberately does not
+   share these classes since it has no per-turn feedback block or turn badge. */
+.fsim-launcher {
+	text-align: center;
+	padding: 12px 0 4px;
+}
+
+.fsim-launcher-copy {
+	font-size: 14px;
+	line-height: 1.6;
+	color: var(--vowelai-ink-soft);
+	margin: 0 0 18px;
+}
+
+.fsim-start-btn,
+.fsim-restart-btn,
+.fsim-send-btn {
+	font-size: 13px;
+	font-weight: 600;
+	color: #fff;
+	background: var(--vowelai-accent);
+	border: none;
+	border-radius: 8px;
+	padding: 9px 20px;
+	cursor: pointer;
+	font-family: inherit;
+}
+
+.fsim-restart-btn {
+	color: var(--vowelai-link);
+	background: none;
+	border: 1px solid var(--vowelai-link);
+	padding: 6px 14px;
+}
+
+.fsim-toolbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 12px;
+}
+
+.fsim-turn-badge {
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: .04em;
+	text-transform: uppercase;
+	color: var(--vowelai-muted);
+}
+
+.fsim-messages {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	max-height: 420px;
+	overflow-y: auto;
+	margin-bottom: 14px;
+	padding-right: 2px;
+}
+
+.fsim-msg {
+	display: flex;
+}
+
+.fsim-msg--user {
+	justify-content: flex-end;
+}
+
+.fsim-bubble {
+	max-width: 82%;
+	font-size: 13.5px;
+	line-height: 1.6;
+	padding: 10px 14px;
+	border-radius: 10px;
+}
+
+.fsim-msg--ai .fsim-bubble {
+	background: var(--vowelai-bg);
+	border: 1px solid var(--vowelai-border);
+	color: var(--vowelai-ink);
+	border-top-left-radius: 2px;
+}
+
+.fsim-msg--user .fsim-bubble {
+	background: var(--vowelai-accent);
+	color: #fff;
+	border-top-right-radius: 2px;
+}
+
+.fsim-feedback {
+	font-size: 12.5px;
+	line-height: 1.6;
+	color: var(--vowelai-link);
+	background: var(--vowelai-bg);
+	border-left: 3px solid var(--vowelai-link);
+	border-radius: 0 8px 8px 0;
+	padding: 10px 14px;
+}
+
+.fsim-feedback ul {
+	margin: 4px 0 0;
+	padding-left: 18px;
+}
+
+.fsim-scorecard {
+	font-size: 13px;
+	line-height: 1.7;
+	color: var(--vowelai-ink);
+	background: var(--vowelai-bg);
+	border: 1px solid var(--vowelai-border);
+	border-radius: 10px;
+	padding: 16px 18px;
+}
+
+.fsim-scorecard h1,
+.fsim-scorecard h2,
+.fsim-scorecard h3 {
+	color: var(--vowelai-ink);
+	margin: 0 0 8px;
+}
+
+.fsim-scorecard ul {
+	margin: 4px 0 12px;
+	padding-left: 18px;
+}
+
+.fsim-input-area {
+	display: flex;
+	gap: 10px;
+	align-items: flex-end;
+}
+
+.fsim-input {
+	flex: 1;
+	border: 1.5px solid var(--vowelai-border);
+	border-radius: 8px;
+	padding: 9px 12px;
+	font-family: inherit;
+	font-size: 13px;
+	resize: none;
+	outline: none;
+}
+
+.fsim-input:focus {
+	border-color: var(--vowelai-accent);
+}
+
+.fsim-input:disabled,
+.fsim-send-btn:disabled {
+	opacity: .5;
+	cursor: not-allowed;
+}
+
+.fsim-error {
+	font-size: 12px;
+	color: #c53030;
+	margin-top: 8px;
+}
+
+/* Summative Simulation: live, graded roleplay with no per-turn coaching hints and no visible turn
+   counter (unlike Formative, the learner shouldn't be able to see the turn budget and game the
+   wind-down) - ends in a distinct final assessment block once the server reports `done`. */
+.ssim-launcher {
+	text-align: center;
+	padding: 12px 0 4px;
+}
+
+.ssim-launcher-copy {
+	font-size: 14px;
+	line-height: 1.6;
+	color: var(--vowelai-ink-soft);
+	margin: 0 0 18px;
+}
+
+.ssim-start-btn,
+.ssim-restart-btn,
+.ssim-send-btn {
+	font-size: 13px;
+	font-weight: 600;
+	color: #fff;
+	background: var(--vowelai-accent);
+	border: none;
+	border-radius: 8px;
+	padding: 9px 20px;
+	cursor: pointer;
+	font-family: inherit;
+}
+
+.ssim-restart-btn {
+	color: var(--vowelai-link);
+	background: none;
+	border: 1px solid var(--vowelai-link);
+	padding: 6px 14px;
+}
+
+.ssim-toolbar {
+	display: flex;
+	justify-content: flex-end;
+	margin-bottom: 12px;
+}
+
+.ssim-messages {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+	max-height: 420px;
+	overflow-y: auto;
+	margin-bottom: 14px;
+	padding-right: 2px;
+}
+
+.ssim-msg {
+	display: flex;
+}
+
+.ssim-msg--user {
+	justify-content: flex-end;
+}
+
+.ssim-bubble {
+	max-width: 82%;
+	font-size: 13.5px;
+	line-height: 1.6;
+	padding: 10px 14px;
+	border-radius: 10px;
+}
+
+.ssim-msg--ai .ssim-bubble {
+	background: var(--vowelai-bg);
+	border: 1px solid var(--vowelai-border);
+	color: var(--vowelai-ink);
+	border-top-left-radius: 2px;
+}
+
+.ssim-bubble p {
+	margin: 0 0 8px;
+}
+
+.ssim-bubble p:last-child {
+	margin-bottom: 0;
+}
+
+.ssim-bubble ul {
+	margin: 4px 0 0;
+	padding-left: 18px;
+}
+
+.ssim-msg--user .ssim-bubble {
+	background: var(--vowelai-accent);
+	color: #fff;
+	border-top-right-radius: 2px;
+}
+
+.ssim-assessment {
+	font-size: 13px;
+	line-height: 1.7;
+	color: var(--vowelai-ink);
+	background: var(--vowelai-bg);
+	border: 1px solid var(--vowelai-border);
+	border-radius: 10px;
+	padding: 16px 18px;
+}
+
+.ssim-assessment h1,
+.ssim-assessment h2,
+.ssim-assessment h3 {
+	color: var(--vowelai-ink);
+	margin: 0 0 8px;
+}
+
+.ssim-assessment ul {
+	margin: 4px 0 12px;
+	padding-left: 18px;
+}
+
+.ssim-input-area {
+	display: flex;
+	gap: 10px;
+	align-items: flex-end;
+}
+
+.ssim-input {
+	flex: 1;
+	border: 1.5px solid var(--vowelai-border);
+	border-radius: 8px;
+	padding: 9px 12px;
+	font-family: inherit;
+	font-size: 13px;
+	resize: none;
+	outline: none;
+}
+
+.ssim-input:focus {
+	border-color: var(--vowelai-accent);
+}
+
+.ssim-input:disabled,
+.ssim-send-btn:disabled {
+	opacity: .5;
+	cursor: not-allowed;
+}
+
+.ssim-error {
+	font-size: 12px;
+	color: #c53030;
+	margin-top: 8px;
+}
+
+/* Lesson Plan tab — deliberately minimal. The markup reuses extended_toc.php's original
+   classes (panel-heading/accordion-toggle, lesson-img/tabs-lesson_inner, detail-subtext,
+   label label-success/warning/danger/default, tabs-btn) so the existing site-wide CSS
+   (_course.scss/_custom.scss, compiled into mixed.min.css) styles it identically to every
+   other layout. Only the chevron indicator on the module header is new. */
+.vowelai-lesson-module__chev {
+	color: var(--vowelai-muted);
+	transition: transform .15s ease;
+	margin-left: auto;
+}
+
+.panel-heading:not(.collapsed) .vowelai-lesson-module__chev {
+	transform: rotate(90deg);
+}

@@ -820,7 +820,7 @@ class TjlmsModelLesson extends AdminModel
 			$lessonDetails = $this->_db->loadAssoc();
 
 			// Select repected table
-			if ($lessonDetails['format'] == 'scorm' || $lessonDetails['format'] == 'tjscorm')
+			if ($lessonDetails['format'] == 'scorm' || $lessonDetails['format'] == 'tjscorm' || $lessonDetails['format'] == 'aiscorm')
 			{
 				$format_table = $this->_db->qn('#__tjlms_scorm');
 				$where        = $this->_db->qn('lesson_id') . ' = ' . $this->_db->q((int) $lessonid);
@@ -1447,7 +1447,7 @@ class TjlmsModelLesson extends AdminModel
 				$mediaModel->delete($mediaId);
 			}
 
-			if ($format == 'scorm')
+			if ($format == 'scorm' || $format == 'aiscorm')
 			{
 				// Remove extracted scorm from local
 				jimport('joomla.filesystem.folder');
@@ -1625,7 +1625,7 @@ class TjlmsModelLesson extends AdminModel
 
 		$lessonId = $lessonModel->save($data);
 
-		if ($lesson->format == 'scorm')
+		if ($lesson->format == 'scorm' || $lesson->format == 'aiscorm')
 		{
 			$lessonFormatData = array();
 			$lessonFormatData['id'] = $lessonId;
@@ -1635,13 +1635,10 @@ class TjlmsModelLesson extends AdminModel
 				->from($this->_db->qn('#__tjlms_media'))
 				->where($this->_db->qn('id') . ' = ' . $mediaId);
 			$this->_db->setQuery($query);
-			
+
 			$media = $this->_db->loadObject();
 
 			$lessonFormatData['source'] = $media->source;
-
-			$format = 'tj' . $lesson->format;
-			PluginHelper::importPlugin($format);
 
 			// Source and Destination paths
 			$source = JPATH_ROOT . '/media/com_tjlms/lessons/' . $lesson->id;
@@ -1650,14 +1647,57 @@ class TjlmsModelLesson extends AdminModel
 			// Check if source exists
 			if (Folder::exists($source)) {
 				// Copy source to destination (this will create destination if not exists)
-				if (Folder::copy($source, $destination)) 
+				if (Folder::copy($source, $destination))
 				{
-					$results = Factory::getApplication()->triggerEvent('onparsenativescormFormat', array($lessonFormatData));
-				} 
+					if ($lesson->format == 'scorm')
+					{
+						$format = 'tj' . $lesson->format;
+						PluginHelper::importPlugin($format);
+
+						$results = Factory::getApplication()->triggerEvent('onparsenativescormFormat', array($lessonFormatData));
+					}
+					else
+					{
+						// AI Scorm: parse directly via the same shared library nativescorm uses
+						// (libraries/scorm/scormlib.php), independent of the native plugin object -
+						// mirrors administrator/components/com_tjlms/controllers/aiscorm.php::create().
+						$db = $this->_db;
+
+						$scormData = new stdClass;
+						$scormData->lesson_id = $lessonId;
+						$scormData->storage = 'local';
+						$scormData->scormtype = 'aiscorm';
+						$scormData->package = $lessonFormatData['source'];
+						$scormData->version = '';
+						$scormData->grademethod = '0';
+						$scormData->passing_score = '0';
+						$scormData->entry = '0';
+						$scormData->launch = '0';
+
+						$db->insertObject('#__tjlms_scorm', $scormData);
+						$scormId = $db->insertid();
+
+						$libPath = JPATH_SITE . '/plugins/tjscorm/nativescorm/nativescorm/lib/scormlib.php';
+
+						if (File::exists($libPath))
+						{
+							require_once $libPath;
+
+							$ext             = pathinfo($scormData->package, PATHINFO_EXTENSION);
+							$scormFoldername = basename($scormData->package, '.' . $ext);
+
+							$scormParseData            = new stdClass;
+							$scormParseData->lesson_id = $lessonId;
+							$scormParseData->id        = $scormId;
+
+							(new tjlmsscormlib)->scorm_parse($scormParseData, $scormFoldername);
+						}
+					}
+				}
 			} else {
 				echo 'Source folder does not exist.';
 			}
-	
+
 		}
 			
 		return $lessonId;

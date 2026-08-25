@@ -1751,7 +1751,10 @@ class ComtjlmsScormHelper
 		$scorm = self::getScormData($scorm_id);
 		$lesson_id = $scorm->lesson_id;
 
-		if ($scorm->scormtype == 'native')
+		// 'aiscorm' is a genuine, gradeable SCORM package (see plugins/tjaiscorm/aiscorm) - kept as
+		// its own distinct scormtype value rather than reusing 'native', but it needs the same
+		// SCO->lesson_track rollup as native SCORM.
+		if ($scorm->scormtype == 'native' || $scorm->scormtype == 'aiscorm')
 		{
 			$scoes	=	self::getScormScoes($scorm_id);
 

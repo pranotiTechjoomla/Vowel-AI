@@ -182,20 +182,24 @@ class ComtjlmstrackingHelper
 				$TjlmsLessonHelper = new TjlmsLessonHelper;
 				$lessonFormat      = $TjlmsLessonHelper->getLessonColumn($lesson_id, 'format');
 
-				if ($lessonFormat->format == 'scorm' && $prev_status == 'passed')
+				// 'aiscorm' lessons are played/tracked exactly like 'scorm' ones (see
+				// plugins/tjaiscorm/aiscorm) and need the same attempt-status protection.
+				$isScormFormat = in_array($lessonFormat->format, array('scorm', 'aiscorm'));
+
+				if ($isScormFormat && $prev_status == 'passed')
 				{
 					$object->lesson_status = $prev_status;
 				}
-				elseif ($lessonFormat->format == 'scorm' && $prev_status == 'incomplete' && $object->lesson_status == 'started')
+				elseif ($isScormFormat && $prev_status == 'incomplete' && $object->lesson_status == 'started')
 				{
 					$object->lesson_status = $prev_status;
 				}
-				elseif ($lessonFormat->format == 'scorm' && $prev_status == 'failed' && $object->lesson_status == 'incomplete')
+				elseif ($isScormFormat && $prev_status == 'failed' && $object->lesson_status == 'incomplete')
 				{
 					$object->lesson_status = $prev_status;
 				}
 
-				if ($prev_status == 'completed' && $lessonFormat->format != 'scorm')
+				if ($prev_status == 'completed' && !$isScormFormat)
 				{
 					$object->lesson_status = $prev_status;
 				}

@@ -54,7 +54,7 @@ $tjlmsdbhelperObj	=	new tjlmsdbhelper();
 										<th width="20%" class="center border-top-blue greyish"><?php echo JText::_( 'COM_TJLMS_AT_NO' ); ?></th>
 										<th class="center border-top-red greyish"><?php echo JText::_( 'COM_TJLMS_START_DATE' ); ?></th>
 										<th class="center border-top-green greyish"><?php echo JText::_( 'COM_TJLMS_LAST_ACCESS' ); ?></th>
-									<?php if( $this->format == 'scorm' || $this->format == 'quiz' || $this->format == 'exercise'){ ?>
+									<?php if( $this->format == 'scorm' || $this->format == 'aiscorm' || $this->format == 'quiz' || $this->format == 'exercise'){ ?>
 										<th width="20%" class="center border-top-red greyish"><?php echo JText::_( 'COM_TJLMS_SCORE' ); ?></th>
 									<?php } ?>
 										<th class="center border-top-red greyish"><?php echo JText::_( 'COM_TJLMS_CERTIFICATES_TIME_SPENT' ); ?></th>
@@ -91,7 +91,7 @@ $tjlmsdbhelperObj	=	new tjlmsdbhelper();
 												</td>
 			<?php
 
-				if( $this->format == 'scorm' || $this->format == 'quiz' || $this->format == 'exercise')
+				if( $this->format == 'scorm' || $this->format == 'aiscorm' || $this->format == 'quiz' || $this->format == 'exercise')
 				{ ?>
 					<td class=center>
 					<?php if (($this->showAnswerSheet == 1) &&  ($this->format == 'quiz' || $this->format == 'exercise')  && ($attempt->lesson_status != 'started' &&  $attempt->lesson_status != 'incomplete'))
